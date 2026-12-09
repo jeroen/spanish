@@ -1,0 +1,1270 @@
+{
+  "id": "opinion-duda",
+  "title": "Opinión, duda y probabilidad",
+  "description": "Indicativo o subjuntivo con verbos de opinión (creo que / no creo que), duda (dudo que), negación y probabilidad (puede que, quizás, a lo mejor).",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/presente#a-la-percepcion-subjetiva",
+  "rules": [
+    {
+      "title": "Opinión afirmativa: indicativo",
+      "intro": "Cuando afirmamos lo que pensamos o creemos, presentamos la información como real: indicativo.",
+      "items": [
+        {
+          "rule": "**creo / pienso / opino que** + indicativo",
+          "examples": [
+            "Creo que **tienes** razón.",
+            "Pienso que **es** caro."
+          ]
+        },
+        {
+          "rule": "**me parece / supongo / estoy seguro de que** + indicativo",
+          "examples": [
+            "Me parece que **va** a llover.",
+            "Estoy seguro de que **vendrá**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Opinión negada: subjuntivo",
+      "intro": "Si negamos la opinión, ya no afirmamos nada: subjuntivo.",
+      "items": [
+        {
+          "rule": "**no creo / no pienso / no me parece que** + subjuntivo",
+          "examples": [
+            "No creo que **tengas** razón.",
+            "No me parece que **sea** caro."
+          ]
+        },
+        {
+          "rule": "**no estoy seguro de que** + subjuntivo",
+          "examples": [
+            "No estoy seguro de que **venga**."
+          ]
+        },
+        {
+          "rule": "**no es que** + subjuntivo: rechazamos una explicación",
+          "examples": [
+            "No es que no **quiera**, es que no puedo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Duda y negación",
+      "items": [
+        {
+          "rule": "**dudo que** + subjuntivo",
+          "examples": [
+            "Dudo que **lleguen** a tiempo."
+          ]
+        },
+        {
+          "rule": "**no dudo que** + indicativo: estamos seguros",
+          "examples": [
+            "No dudo que **eres** capaz."
+          ]
+        },
+        {
+          "rule": "**negar que** + subjuntivo",
+          "examples": [
+            "Niega que **sepa** nada."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Posibilidad y probabilidad",
+      "items": [
+        {
+          "rule": "**puede que / puede ser que** + subjuntivo",
+          "examples": [
+            "Puede que **llueva** mañana."
+          ]
+        },
+        {
+          "rule": "**es posible / es probable / es imposible que** + subjuntivo",
+          "examples": [
+            "Es probable que **suban** los precios.",
+            "Es imposible que **sea** tan tarde."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quizás, tal vez, a lo mejor",
+      "items": [
+        {
+          "rule": "**quizás / tal vez / posiblemente / probablemente** + indicativo o subjuntivo; el subjuntivo marca más duda",
+          "examples": [
+            "Quizás **venga** mañana.",
+            "Tal vez **tienes** razón."
+          ]
+        },
+        {
+          "rule": "**a lo mejor / igual** + indicativo, siempre",
+          "examples": [
+            "A lo mejor **llego** tarde.",
+            "Igual **vamos** al cine."
+          ]
+        },
+        {
+          "rule": "Si **quizás** va detrás del verbo, indicativo",
+          "examples": [
+            "**Es** demasiado tarde, quizás."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preguntas con creer",
+      "items": [
+        {
+          "rule": "**¿crees que…?** + indicativo, lo normal; con subjuntivo, más duda",
+          "examples": [
+            "¿Crees que **vendrá**?",
+            "¿Crees que **venga**?"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "opinion-duda-001",
+      "sentence": "No creo que Luis ___ a tiempo; acaba de salir de casa.",
+      "hint": "llegar",
+      "answers": [
+        "llegue"
+      ],
+      "trigger": "no creo que",
+      "explanation": "no creo que + subjuntivo: opinión negada"
+    },
+    {
+      "id": "opinion-duda-002",
+      "sentence": "Creo que el museo ___ los lunes; mejor vamos el martes.",
+      "hint": "cerrar",
+      "answers": [
+        "cierra"
+      ],
+      "trigger": "creo que",
+      "explanation": "creo que + indicativo: opinión afirmativa"
+    },
+    {
+      "id": "opinion-duda-003",
+      "sentence": "No pienso que ___ buena idea vender el piso ahora.",
+      "hint": "ser",
+      "answers": [
+        "sea"
+      ],
+      "trigger": "no pienso que",
+      "explanation": "no pienso que + subjuntivo: opinión negada"
+    },
+    {
+      "id": "opinion-duda-004",
+      "sentence": "Pienso que ___ demasiado; deberías descansar más.",
+      "hint": "trabajar, tú",
+      "answers": [
+        "trabajas"
+      ],
+      "trigger": "pienso que",
+      "explanation": "pienso que + indicativo: opinión afirmativa"
+    },
+    {
+      "id": "opinion-duda-005",
+      "sentence": "No me parece que tus amigos ___ mala intención.",
+      "hint": "tener",
+      "answers": [
+        "tengan"
+      ],
+      "trigger": "no me parece que",
+      "explanation": "no me parece que + subjuntivo: opinión negada"
+    },
+    {
+      "id": "opinion-duda-006",
+      "sentence": "Me parece que ___ a llover esta tarde.",
+      "hint": "ir",
+      "answers": [
+        "va"
+      ],
+      "trigger": "me parece que",
+      "explanation": "me parece que + indicativo: opinión afirmativa"
+    },
+    {
+      "id": "opinion-duda-007",
+      "sentence": "Supongo que ya ___ la noticia, ¿no?",
+      "hint": "saber, vosotros",
+      "answers": [
+        "sabéis"
+      ],
+      "trigger": "supongo que",
+      "explanation": "supongo que + indicativo: suposición afirmativa"
+    },
+    {
+      "id": "opinion-duda-008",
+      "sentence": "Estoy seguro de que mi hermana ___ el examen de conducir.",
+      "hint": "aprobar",
+      "answers": [
+        "aprobará",
+        "aprueba"
+      ],
+      "trigger": "estoy seguro de que",
+      "explanation": "estar seguro de que + indicativo: certeza"
+    },
+    {
+      "id": "opinion-duda-009",
+      "sentence": "No estoy segura de que ___ suficiente dinero para el viaje.",
+      "hint": "tener, nosotros",
+      "answers": [
+        "tengamos"
+      ],
+      "trigger": "no estoy segura de que",
+      "explanation": "no estar seguro de que + subjuntivo: duda"
+    },
+    {
+      "id": "opinion-duda-010",
+      "sentence": "Dudo que el jefe nos ___ el viernes libre.",
+      "hint": "dar",
+      "answers": [
+        "dé"
+      ],
+      "trigger": "dudo que",
+      "explanation": "dudar que + subjuntivo: duda"
+    },
+    {
+      "id": "opinion-duda-011",
+      "sentence": "No dudo que ___ buenas intenciones, pero lo has hecho fatal.",
+      "hint": "tener, tú",
+      "answers": [
+        "tienes",
+        "tengas"
+      ],
+      "trigger": "no dudo que",
+      "explanation": "no dudo que + indicativo: certeza (subjuntivo también posible)"
+    },
+    {
+      "id": "opinion-duda-012",
+      "sentence": "El ministro niega que el gobierno ___ subir los impuestos.",
+      "hint": "querer",
+      "answers": [
+        "quiera"
+      ],
+      "trigger": "negar que",
+      "explanation": "negar que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-013",
+      "sentence": "No es que no me ___ bien tu novio, es que es un poco pesado.",
+      "hint": "caer",
+      "answers": [
+        "caiga"
+      ],
+      "trigger": "no es que",
+      "explanation": "no es que + subjuntivo: se rechaza una explicación"
+    },
+    {
+      "id": "opinion-duda-014",
+      "sentence": "Quizás ___ a la playa el domingo, si hace bueno.",
+      "hint": "ir, nosotros",
+      "answers": [
+        "vayamos",
+        "vamos"
+      ],
+      "trigger": "quizás",
+      "explanation": "quizás + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-015",
+      "sentence": "Tal vez Marta ___ razón y deberíamos esperar un poco.",
+      "hint": "tener",
+      "answers": [
+        "tenga",
+        "tiene"
+      ],
+      "trigger": "tal vez",
+      "explanation": "tal vez + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-016",
+      "sentence": "A lo mejor ___ el tren de las ocho; todavía no lo sé.",
+      "hint": "coger, yo",
+      "answers": [
+        "cojo"
+      ],
+      "trigger": "a lo mejor",
+      "explanation": "a lo mejor + indicativo, siempre"
+    },
+    {
+      "id": "opinion-duda-017",
+      "sentence": "Igual ___ un poco tarde, que hay mucho tráfico.",
+      "hint": "llegar, nosotros",
+      "answers": [
+        "llegamos"
+      ],
+      "trigger": "igual (= a lo mejor)",
+      "explanation": "igual + indicativo, siempre"
+    },
+    {
+      "id": "opinion-duda-018",
+      "sentence": "Puede que mañana ___; llévate el paraguas.",
+      "hint": "llover",
+      "answers": [
+        "llueva"
+      ],
+      "trigger": "puede que",
+      "explanation": "puede que + subjuntivo: posibilidad"
+    },
+    {
+      "id": "opinion-duda-019",
+      "sentence": "Puede ser que los vecinos no ___ en casa; no se oye nada.",
+      "hint": "estar",
+      "answers": [
+        "estén"
+      ],
+      "trigger": "puede ser que",
+      "explanation": "puede ser que + subjuntivo: posibilidad"
+    },
+    {
+      "id": "opinion-duda-020",
+      "sentence": "Es posible que ___ que trabajar el sábado, así que no cuentes conmigo.",
+      "hint": "tener, yo",
+      "answers": [
+        "tenga"
+      ],
+      "trigger": "es posible que",
+      "explanation": "es posible que + subjuntivo: posibilidad"
+    },
+    {
+      "id": "opinion-duda-021",
+      "sentence": "Es probable que el precio de la gasolina ___ otra vez este mes.",
+      "hint": "subir",
+      "answers": [
+        "suba"
+      ],
+      "trigger": "es probable que",
+      "explanation": "es probable que + subjuntivo: probabilidad"
+    },
+    {
+      "id": "opinion-duda-022",
+      "sentence": "Es imposible que ___ todo el informe en una hora, chicos.",
+      "hint": "hacer, vosotros",
+      "answers": [
+        "hagáis"
+      ],
+      "trigger": "es imposible que",
+      "explanation": "es imposible que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-023",
+      "sentence": "Probablemente ___ en casa de mis padres en Navidad.",
+      "hint": "estar, nosotros",
+      "answers": [
+        "estemos",
+        "estaremos",
+        "estamos"
+      ],
+      "trigger": "probablemente",
+      "explanation": "probablemente + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-024",
+      "sentence": "Posiblemente ___ de trabajo el año que viene.",
+      "hint": "cambiar, yo",
+      "answers": [
+        "cambie",
+        "cambiaré",
+        "cambio"
+      ],
+      "trigger": "posiblemente",
+      "explanation": "posiblemente + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-025",
+      "sentence": "¿Crees que ___ buen tiempo el fin de semana?",
+      "hint": "hacer",
+      "answers": [
+        "hará",
+        "hace",
+        "haga",
+        "va a hacer"
+      ],
+      "trigger": "¿crees que…?",
+      "explanation": "pregunta con creer: indicativo normalmente, subjuntivo posible"
+    },
+    {
+      "id": "opinion-duda-026",
+      "sentence": "No creo que mis padres me ___ ir al concierto.",
+      "hint": "dejar",
+      "answers": [
+        "dejen"
+      ],
+      "trigger": "no creo que",
+      "explanation": "no creo que + subjuntivo: opinión negada"
+    },
+    {
+      "id": "opinion-duda-027",
+      "sentence": "No pensamos que la tienda ___ abierta a estas horas.",
+      "hint": "estar",
+      "answers": [
+        "esté"
+      ],
+      "trigger": "no pensamos que",
+      "explanation": "no pensar que + subjuntivo: opinión negada"
+    },
+    {
+      "id": "opinion-duda-028",
+      "sentence": "Dudo que ___ entradas para el concierto; se agotaron en una hora.",
+      "hint": "quedar",
+      "answers": [
+        "queden"
+      ],
+      "trigger": "dudo que",
+      "explanation": "dudar que + subjuntivo: duda"
+    },
+    {
+      "id": "opinion-duda-029",
+      "sentence": "Dudo mucho que Pedro te ___ la verdad.",
+      "hint": "decir",
+      "answers": [
+        "diga"
+      ],
+      "trigger": "dudo que",
+      "explanation": "dudar que + subjuntivo: duda"
+    },
+    {
+      "id": "opinion-duda-030",
+      "sentence": "Es posible que el médico ___ más tarde de lo previsto.",
+      "hint": "venir",
+      "answers": [
+        "venga"
+      ],
+      "trigger": "es posible que",
+      "explanation": "es posible que + subjuntivo: posibilidad"
+    },
+    {
+      "id": "opinion-duda-031",
+      "sentence": "No estoy seguro de que la reunión ___ a las diez.",
+      "hint": "empezar",
+      "answers": [
+        "empiece"
+      ],
+      "trigger": "no estoy seguro de que",
+      "explanation": "no estar seguro de que + subjuntivo: duda"
+    },
+    {
+      "id": "opinion-duda-032",
+      "sentence": "Es imposible que ya ___ las doce; ¡si acabamos de cenar!",
+      "hint": "ser",
+      "answers": [
+        "sean"
+      ],
+      "trigger": "es imposible que",
+      "explanation": "es imposible que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-033",
+      "sentence": "No es que ___ mal inglés, es que me da vergüenza hablarlo.",
+      "hint": "hablar, yo",
+      "answers": [
+        "hable"
+      ],
+      "trigger": "no es que",
+      "explanation": "no es que + subjuntivo: se rechaza una explicación"
+    },
+    {
+      "id": "opinion-duda-034",
+      "sentence": "Opino que los políticos ___ escuchar más a los jóvenes.",
+      "hint": "deber",
+      "answers": [
+        "deben",
+        "deberían"
+      ],
+      "trigger": "opino que",
+      "explanation": "opinar que + indicativo: opinión afirmativa"
+    },
+    {
+      "id": "opinion-duda-035",
+      "sentence": "Supongo que ___ cansados después de un viaje tan largo.",
+      "hint": "estar, vosotros",
+      "answers": [
+        "estáis"
+      ],
+      "trigger": "supongo que",
+      "explanation": "supongo que + indicativo: suposición afirmativa"
+    },
+    {
+      "id": "opinion-duda-036",
+      "sentence": "Tal vez ___ mejor esperar a mañana para decidirlo.",
+      "hint": "ser",
+      "answers": [
+        "sea",
+        "es"
+      ],
+      "trigger": "tal vez",
+      "explanation": "tal vez + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-037",
+      "sentence": "No creo que ___ hacer nada más por él, la verdad.",
+      "hint": "poder, nosotros",
+      "answers": [
+        "podamos"
+      ],
+      "trigger": "no creo que",
+      "explanation": "no creo que + subjuntivo: opinión negada"
+    },
+    {
+      "id": "opinion-duda-038",
+      "sentence": "Los vecinos niegan que su perro ___ por las noches.",
+      "hint": "ladrar",
+      "answers": [
+        "ladre"
+      ],
+      "trigger": "negar que",
+      "explanation": "negar que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-039",
+      "sentence": "Quizás ___ un piso más barato si esperáis unos meses.",
+      "hint": "encontrar, vosotros",
+      "answers": [
+        "encontréis",
+        "encontraréis",
+        "encontráis"
+      ],
+      "trigger": "quizás",
+      "explanation": "quizás + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-040",
+      "sentence": "No me parece que ___ justo pagar tanto por un café.",
+      "hint": "ser",
+      "answers": [
+        "sea"
+      ],
+      "trigger": "no me parece que",
+      "explanation": "no me parece que + subjuntivo: opinión negada"
+    }
+  ],
+  "translations": [
+    {
+      "id": "opinion-duda-t001",
+      "en": "I don't think he's coming tonight.",
+      "answers": [
+        "no creo que venga esta noche",
+        "no creo que vaya a venir esta noche",
+        "no pienso que venga esta noche",
+        "no pienso que vaya a venir esta noche"
+      ],
+      "forms": [
+        "venga",
+        "vaya a venir"
+      ],
+      "hints": [
+        {
+          "word": "coming",
+          "es": "venir"
+        }
+      ],
+      "focus": "no creo que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t002",
+      "en": "I think you're right.",
+      "answers": [
+        "creo que tienes razón",
+        "creo que tiene razón",
+        "creo que tenéis razón",
+        "creo que tienen razón",
+        "pienso que tienes razón",
+        "pienso que tiene razón",
+        "pienso que tenéis razón",
+        "pienso que tienen razón",
+        "me parece que tienes razón",
+        "me parece que tiene razón",
+        "me parece que tenéis razón",
+        "me parece que tienen razón"
+      ],
+      "forms": [
+        "tienes",
+        "tiene",
+        "tenéis",
+        "tienen"
+      ],
+      "hints": [
+        {
+          "word": "right",
+          "es": "tener razón"
+        }
+      ],
+      "focus": "creo que + indicativo"
+    },
+    {
+      "id": "opinion-duda-t003",
+      "en": "I doubt they'll find a cheaper flat.",
+      "answers": [
+        "dudo que encuentren un piso más barato",
+        "dudo que vayan a encontrar un piso más barato"
+      ],
+      "forms": [
+        "encuentren",
+        "vayan a encontrar"
+      ],
+      "hints": [
+        {
+          "word": "find",
+          "es": "encontrar"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "dudar que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t004",
+      "en": "Maybe we'll go to Portugal this summer.",
+      "answers": [
+        "quizás vayamos a portugal este verano",
+        "quizás vamos a portugal este verano",
+        "quizás iremos a portugal este verano",
+        "quizá vayamos a portugal este verano",
+        "quizá vamos a portugal este verano",
+        "quizá iremos a portugal este verano",
+        "tal vez vayamos a portugal este verano",
+        "tal vez vamos a portugal este verano",
+        "tal vez iremos a portugal este verano",
+        "a lo mejor vamos a portugal este verano",
+        "igual vamos a portugal este verano"
+      ],
+      "forms": [
+        "vayamos",
+        "vamos",
+        "iremos"
+      ],
+      "hints": [
+        {
+          "word": "go",
+          "es": "ir"
+        }
+      ],
+      "focus": "quizás / tal vez + subjuntivo o indicativo; a lo mejor + indicativo"
+    },
+    {
+      "id": "opinion-duda-t005",
+      "en": "It's possible that the shop is closed.",
+      "answers": [
+        "es posible que la tienda esté cerrada",
+        "puede que la tienda esté cerrada",
+        "puede ser que la tienda esté cerrada"
+      ],
+      "forms": [
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "is closed",
+          "es": "estar cerrado"
+        }
+      ],
+      "focus": "es posible que / puede que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t006",
+      "en": "I'm sure she knows the answer.",
+      "answers": [
+        "estoy seguro de que sabe la respuesta",
+        "estoy seguro de que ella sabe la respuesta",
+        "estoy segura de que sabe la respuesta",
+        "estoy segura de que ella sabe la respuesta"
+      ],
+      "forms": [
+        "sabe"
+      ],
+      "hints": [
+        {
+          "word": "knows",
+          "es": "saber"
+        },
+        {
+          "word": "answer",
+          "es": "la respuesta"
+        }
+      ],
+      "focus": "estar seguro de que + indicativo"
+    },
+    {
+      "id": "opinion-duda-t007",
+      "en": "It's not that I don't like you, it's that I'm tired.",
+      "answers": [
+        "no es que no me gustes, es que estoy cansado",
+        "no es que no me gustes, es que estoy cansada",
+        "no es que no me caigas bien, es que estoy cansado",
+        "no es que no me caigas bien, es que estoy cansada"
+      ],
+      "forms": [
+        "gustes",
+        "caigas"
+      ],
+      "hints": [
+        {
+          "word": "like",
+          "es": "gustar / caer bien"
+        },
+        {
+          "word": "tired",
+          "es": "cansado"
+        }
+      ],
+      "focus": "no es que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t008",
+      "en": "I don't think it's a good idea.",
+      "answers": [
+        "no creo que sea una buena idea",
+        "no creo que sea buena idea",
+        "no pienso que sea una buena idea",
+        "no pienso que sea buena idea",
+        "no me parece que sea una buena idea",
+        "no me parece que sea buena idea"
+      ],
+      "forms": [
+        "sea"
+      ],
+      "hints": [
+        {
+          "word": "it's",
+          "es": "ser"
+        }
+      ],
+      "focus": "no creo que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t009",
+      "en": "Maybe she's ill.",
+      "answers": [
+        "a lo mejor está enferma",
+        "igual está enferma",
+        "quizás esté enferma",
+        "quizás está enferma",
+        "tal vez esté enferma",
+        "tal vez está enferma",
+        "puede que esté enferma"
+      ],
+      "forms": [
+        "está",
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "ill",
+          "es": "enfermo"
+        }
+      ],
+      "focus": "a lo mejor + indicativo; quizás + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-t010",
+      "en": "I don't doubt that you're telling the truth.",
+      "answers": [
+        "no dudo que dices la verdad",
+        "no dudo que dice la verdad",
+        "no dudo que digas la verdad",
+        "no dudo que diga la verdad",
+        "no dudo de que dices la verdad",
+        "no dudo de que dice la verdad",
+        "no dudo de que digas la verdad",
+        "no dudo de que diga la verdad"
+      ],
+      "forms": [
+        "dices",
+        "dice",
+        "digas",
+        "diga"
+      ],
+      "hints": [
+        {
+          "word": "telling",
+          "es": "decir"
+        },
+        {
+          "word": "truth",
+          "es": "la verdad"
+        }
+      ],
+      "focus": "no dudo que + indicativo (subjuntivo también posible)"
+    },
+    {
+      "id": "opinion-duda-t011",
+      "en": "He denies knowing her.",
+      "answers": [
+        "niega conocerla",
+        "niega que la conozca"
+      ],
+      "forms": [
+        "conocerla",
+        "conozca"
+      ],
+      "hints": [
+        {
+          "word": "knowing",
+          "es": "conocer"
+        }
+      ],
+      "focus": "negar + infinitivo o que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t012",
+      "en": "It's very likely that it'll snow tomorrow.",
+      "answers": [
+        "es muy probable que nieve mañana",
+        "es muy probable que mañana nieve"
+      ],
+      "forms": [
+        "nieve"
+      ],
+      "hints": [
+        {
+          "word": "snow",
+          "es": "nevar"
+        }
+      ],
+      "focus": "es probable que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t013",
+      "en": "Do you think the train will arrive on time?",
+      "answers": [
+        "crees que el tren llegará a tiempo",
+        "crees que el tren llega a tiempo",
+        "crees que el tren va a llegar a tiempo",
+        "crees que el tren llegue a tiempo",
+        "cree que el tren llegará a tiempo",
+        "cree que el tren llega a tiempo",
+        "cree que el tren va a llegar a tiempo",
+        "cree que el tren llegue a tiempo",
+        "creéis que el tren llegará a tiempo",
+        "creéis que el tren llega a tiempo",
+        "creéis que el tren va a llegar a tiempo",
+        "creéis que el tren llegue a tiempo"
+      ],
+      "forms": [
+        "llegará",
+        "llega",
+        "va a llegar",
+        "llegue"
+      ],
+      "hints": [
+        {
+          "word": "arrive",
+          "es": "llegar"
+        },
+        {
+          "word": "on time",
+          "es": "a tiempo"
+        }
+      ],
+      "focus": "¿crees que…? + indicativo (subjuntivo también posible)"
+    },
+    {
+      "id": "opinion-duda-t014",
+      "en": "It's impossible for them to finish today.",
+      "answers": [
+        "es imposible que terminen hoy",
+        "es imposible que acaben hoy",
+        "es imposible que hoy terminen",
+        "es imposible que hoy acaben"
+      ],
+      "forms": [
+        "terminen",
+        "acaben"
+      ],
+      "hints": [
+        {
+          "word": "finish",
+          "es": "terminar"
+        }
+      ],
+      "focus": "es imposible que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t015",
+      "en": "Perhaps I'll call you tomorrow.",
+      "answers": [
+        "quizás te llame mañana",
+        "quizás te llamo mañana",
+        "quizás te llamaré mañana",
+        "quizá te llame mañana",
+        "quizá te llamo mañana",
+        "quizá te llamaré mañana",
+        "tal vez te llame mañana",
+        "tal vez te llamo mañana",
+        "tal vez te llamaré mañana",
+        "a lo mejor te llamo mañana",
+        "igual te llamo mañana"
+      ],
+      "forms": [
+        "llame",
+        "llamo",
+        "llamaré"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "quizás + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-t016",
+      "en": "I'm not sure the restaurant is open on Mondays.",
+      "answers": [
+        "no estoy seguro de que el restaurante abra los lunes",
+        "no estoy seguro de que el restaurante esté abierto los lunes",
+        "no estoy segura de que el restaurante abra los lunes",
+        "no estoy segura de que el restaurante esté abierto los lunes"
+      ],
+      "forms": [
+        "abra",
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "is open",
+          "es": "estar abierto / abrir"
+        }
+      ],
+      "focus": "no estar seguro de que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t017",
+      "en": "I suppose you're hungry.",
+      "answers": [
+        "supongo que tienes hambre",
+        "supongo que tiene hambre",
+        "supongo que tenéis hambre",
+        "supongo que tienen hambre"
+      ],
+      "forms": [
+        "tienes",
+        "tiene",
+        "tenéis",
+        "tienen"
+      ],
+      "hints": [
+        {
+          "word": "hungry",
+          "es": "tener hambre"
+        }
+      ],
+      "focus": "suponer que + indicativo"
+    },
+    {
+      "id": "opinion-duda-t018",
+      "en": "We don't think they can come.",
+      "answers": [
+        "no creemos que puedan venir",
+        "no pensamos que puedan venir"
+      ],
+      "forms": [
+        "puedan"
+      ],
+      "hints": [
+        {
+          "word": "can",
+          "es": "poder"
+        }
+      ],
+      "focus": "no creer que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t019",
+      "en": "I doubt there's enough food for everyone.",
+      "answers": [
+        "dudo que haya suficiente comida para todos",
+        "dudo que haya bastante comida para todos"
+      ],
+      "forms": [
+        "haya"
+      ],
+      "hints": [
+        {
+          "word": "there's",
+          "es": "haber"
+        }
+      ],
+      "focus": "dudar que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t020",
+      "en": "He may not remember us.",
+      "answers": [
+        "puede que no se acuerde de nosotros",
+        "puede que no nos recuerde",
+        "puede ser que no se acuerde de nosotros",
+        "puede ser que no nos recuerde",
+        "es posible que no se acuerde de nosotros",
+        "es posible que no nos recuerde"
+      ],
+      "forms": [
+        "acuerde",
+        "recuerde"
+      ],
+      "hints": [
+        {
+          "word": "remember",
+          "es": "acordarse de / recordar"
+        }
+      ],
+      "focus": "puede que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t021",
+      "en": "It seems to me that you work too much.",
+      "answers": [
+        "me parece que trabajas demasiado",
+        "me parece que trabaja demasiado",
+        "me parece que trabajáis demasiado",
+        "me parece que trabajan demasiado"
+      ],
+      "forms": [
+        "trabajas",
+        "trabaja",
+        "trabajáis",
+        "trabajan"
+      ],
+      "hints": [
+        {
+          "word": "work",
+          "es": "trabajar"
+        }
+      ],
+      "focus": "me parece que + indicativo"
+    },
+    {
+      "id": "opinion-duda-t022",
+      "en": "I don't think you know him.",
+      "answers": [
+        "no creo que lo conozcas",
+        "no creo que lo conozca",
+        "no creo que lo conozcáis",
+        "no creo que lo conozcan",
+        "no creo que le conozcas",
+        "no creo que le conozca",
+        "no creo que le conozcáis",
+        "no creo que le conozcan"
+      ],
+      "forms": [
+        "conozcas",
+        "conozca",
+        "conozcáis",
+        "conozcan"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "conocer"
+        }
+      ],
+      "focus": "no creo que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t023",
+      "en": "He'll probably stay at home.",
+      "answers": [
+        "probablemente se quede en casa",
+        "probablemente se quedará en casa",
+        "probablemente se queda en casa",
+        "seguramente se quede en casa",
+        "seguramente se quedará en casa",
+        "seguramente se queda en casa",
+        "lo más probable es que se quede en casa",
+        "es probable que se quede en casa"
+      ],
+      "forms": [
+        "quede",
+        "quedará",
+        "queda"
+      ],
+      "hints": [
+        {
+          "word": "stay",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "probablemente + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-t024",
+      "en": "I don't think it's going to rain.",
+      "answers": [
+        "no creo que vaya a llover",
+        "no creo que llueva",
+        "no pienso que vaya a llover",
+        "no pienso que llueva"
+      ],
+      "forms": [
+        "vaya a llover",
+        "llueva"
+      ],
+      "hints": [
+        {
+          "word": "rain",
+          "es": "llover"
+        }
+      ],
+      "focus": "no creo que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t025",
+      "en": "I'm convinced that we'll win.",
+      "answers": [
+        "estoy convencido de que vamos a ganar",
+        "estoy convencido de que ganaremos",
+        "estoy convencida de que vamos a ganar",
+        "estoy convencida de que ganaremos",
+        "estoy seguro de que vamos a ganar",
+        "estoy seguro de que ganaremos",
+        "estoy segura de que vamos a ganar",
+        "estoy segura de que ganaremos"
+      ],
+      "forms": [
+        "vamos a ganar",
+        "ganaremos"
+      ],
+      "hints": [
+        {
+          "word": "win",
+          "es": "ganar"
+        }
+      ],
+      "focus": "estar convencido de que + indicativo"
+    },
+    {
+      "id": "opinion-duda-t026",
+      "en": "Maybe you're right.",
+      "answers": [
+        "quizás tengas razón",
+        "quizás tienes razón",
+        "quizá tengas razón",
+        "quizá tienes razón",
+        "tal vez tengas razón",
+        "tal vez tienes razón",
+        "a lo mejor tienes razón",
+        "igual tienes razón",
+        "puede que tengas razón"
+      ],
+      "forms": [
+        "tengas",
+        "tienes"
+      ],
+      "hints": [
+        {
+          "word": "right",
+          "es": "tener razón"
+        }
+      ],
+      "focus": "quizás + subjuntivo o indicativo; a lo mejor + indicativo"
+    },
+    {
+      "id": "opinion-duda-t027",
+      "en": "My boss doesn't believe I'm ill.",
+      "answers": [
+        "mi jefe no cree que esté enfermo",
+        "mi jefe no cree que esté enferma"
+      ],
+      "forms": [
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "boss",
+          "es": "el jefe"
+        },
+        {
+          "word": "ill",
+          "es": "enfermo"
+        }
+      ],
+      "focus": "no creer que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t028",
+      "en": "It's not that we don't want to help, it's that we can't.",
+      "answers": [
+        "no es que no queramos ayudar, es que no podemos",
+        "no es que no queramos ayudarte, es que no podemos",
+        "no es que no queramos ayudaros, es que no podemos",
+        "no es que no queramos ayudarle, es que no podemos",
+        "no es que no queramos ayudarles, es que no podemos"
+      ],
+      "forms": [
+        "queramos"
+      ],
+      "hints": [
+        {
+          "word": "want",
+          "es": "querer"
+        },
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "no es que + subjuntivo"
+    },
+    {
+      "id": "opinion-duda-t029",
+      "en": "Perhaps they don't know where we live.",
+      "answers": [
+        "quizás no sepan dónde vivimos",
+        "quizás no saben dónde vivimos",
+        "quizá no sepan dónde vivimos",
+        "quizá no saben dónde vivimos",
+        "tal vez no sepan dónde vivimos",
+        "tal vez no saben dónde vivimos",
+        "a lo mejor no saben dónde vivimos",
+        "igual no saben dónde vivimos"
+      ],
+      "forms": [
+        "sepan",
+        "saben"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "saber"
+        }
+      ],
+      "focus": "quizás + subjuntivo o indicativo"
+    },
+    {
+      "id": "opinion-duda-t030",
+      "en": "Do you think she likes me?",
+      "answers": [
+        "crees que le gusto",
+        "crees que le guste",
+        "piensas que le gusto",
+        "piensas que le guste"
+      ],
+      "forms": [
+        "gusto",
+        "guste"
+      ],
+      "hints": [
+        {
+          "word": "likes",
+          "es": "gustar"
+        }
+      ],
+      "focus": "¿crees que…? + indicativo (subjuntivo también posible)"
+    }
+  ],
+  "video": {
+    "src": "video/opinion-duda.mp4",
+    "captions": "video/opinion-duda.vtt",
+    "poster": "video/opinion-duda-poster.png"
+  }
+}

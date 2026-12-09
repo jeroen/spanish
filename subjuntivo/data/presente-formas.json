@@ -1,0 +1,1314 @@
+{
+  "id": "presente-formas",
+  "title": "Presente de subjuntivo: las formas",
+  "description": "Cómo se forma el presente de subjuntivo: verbos regulares, raíz irregular de la forma yo, cambios de raíz, cambios ortográficos y verbos totalmente irregulares.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/presente#a-la-conjugacion-en-presente-de",
+  "rules": [
+    {
+      "title": "Verbos regulares",
+      "intro": "Se parte de la forma **yo** del presente, se quita la **-o** y se añaden las terminaciones «cruzadas».",
+      "items": [
+        {
+          "rule": "**-ar** → -e, -es, -e, -emos, -éis, -en",
+          "examples": [
+            "hablar: Espero que **hables** con ella.",
+            "Es importante que **estudiemos** cada día."
+          ]
+        },
+        {
+          "rule": "**-er / -ir** → -a, -as, -a, -amos, -áis, -an",
+          "examples": [
+            "comer: Quiero que **comáis** fruta.",
+            "vivir: Ojalá **vivan** cerca."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Raíz irregular de la forma yo",
+      "intro": "Si la forma **yo** del presente es irregular, todo el subjuntivo conserva esa raíz.",
+      "items": [
+        {
+          "rule": "**-go**: tengo → **tenga**, hago → **haga**, digo → **diga**, pongo → **ponga**, salgo → **salga**, vengo → **venga**, traigo → **traiga**, oigo → **oiga**",
+          "examples": [
+            "Espero que **tengas** suerte.",
+            "Quiero que me **digáis** la verdad."
+          ]
+        },
+        {
+          "rule": "**-zco**: conozco → **conozca**, conduzco → **conduzca**, parezco → **parezca**",
+          "examples": [
+            "Ojalá **conozcas** a gente simpática."
+          ]
+        },
+        {
+          "rule": "La raíz se mantiene también en nosotros y vosotros",
+          "examples": [
+            "Es necesario que **hagamos** la compra.",
+            "Para que **salgáis** a tiempo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con cambio de raíz",
+      "items": [
+        {
+          "rule": "**-ar / -er**: e → ie, o → ue, menos en nosotros y vosotros",
+          "examples": [
+            "querer: **quiera**, pero **queramos**.",
+            "poder: **pueda**, pero **podamos**; volver: **vuelva**, **volvamos**."
+          ]
+        },
+        {
+          "rule": "**-ir**: e → ie / o → ue, y en nosotros y vosotros e → i, o → u",
+          "examples": [
+            "sentir: **sienta**, **sintamos**.",
+            "dormir: **duerma**, **durmamos**."
+          ]
+        },
+        {
+          "rule": "**-ir** con e → i: cambia en todas las personas",
+          "examples": [
+            "pedir: **pida**, **pidamos**; seguir: **siga**, **sigamos**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cambios ortográficos",
+      "intro": "La consonante cambia para conservar el sonido.",
+      "items": [
+        {
+          "rule": "**-car** → -que, **-gar** → -gue, **-zar** → -ce",
+          "examples": [
+            "buscar: **busque**; llegar: **llegue**; empezar: **empiece**."
+          ]
+        },
+        {
+          "rule": "**-ger / -gir** → -ja, **-guir** → -ga",
+          "examples": [
+            "coger: **coja**; elegir: **elija**; seguir: **siga**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos irregulares",
+      "items": [
+        {
+          "rule": "**ser** → sea, **ir** → vaya, **saber** → sepa, **haber** → haya",
+          "examples": [
+            "Ojalá **haya** entradas.",
+            "Quiero que **vayamos** juntos."
+          ]
+        },
+        {
+          "rule": "**estar** → esté, estés, esté, estemos, estéis, estén; **dar** → dé, des, dé, demos, deis, den",
+          "examples": [
+            "Espero que **estés** bien.",
+            "Quiero que me **dé** su opinión."
+          ]
+        },
+        {
+          "rule": "**ver** → vea, veas, vea, veamos, veáis, vean",
+          "examples": [
+            "Espero que **veáis** la película."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuándo usarlo y cuándo no",
+      "items": [
+        {
+          "rule": "**espero que, quiero que, es importante que, ojalá, para que** + subjuntivo",
+          "examples": [
+            "Es importante que **lleguemos** pronto.",
+            "Ojalá no **llueva**."
+          ]
+        },
+        {
+          "rule": "**cuando** + subjuntivo: acción futura",
+          "examples": [
+            "Cuando **llegues** a casa, llámame."
+          ]
+        },
+        {
+          "rule": "Contraste: mismo sujeto o frase general → **infinitivo**; hecho habitual → **indicativo**",
+          "examples": [
+            "Quiero **ir**. Es importante **beber** agua.",
+            "Cuando **llego** a casa, me ducho."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "presente-formas-001",
+      "sentence": "Espero que ___ un buen fin de semana con tus primos.",
+      "hint": "tener, tú",
+      "answers": [
+        "tengas"
+      ],
+      "trigger": "esperar que",
+      "explanation": "tener → tengo → tenga: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-002",
+      "sentence": "Con este calor, es mejor que ___ a caminar temprano.",
+      "hint": "empezar, nosotros",
+      "answers": [
+        "empecemos"
+      ],
+      "trigger": "es mejor que",
+      "explanation": "empezar: -zar → -ce; sin diptongo en nosotros"
+    },
+    {
+      "id": "presente-formas-003",
+      "sentence": "¿Quieres que te ___ algo del supermercado?",
+      "hint": "traer, yo",
+      "answers": [
+        "traiga"
+      ],
+      "trigger": "querer que",
+      "explanation": "traer → traigo → traiga: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-004",
+      "sentence": "Mis amigos quieren que ___ con ellos a Granada en Semana Santa.",
+      "hint": "ir, yo",
+      "answers": [
+        "vaya"
+      ],
+      "trigger": "querer que",
+      "explanation": "ir → vaya: irregular"
+    },
+    {
+      "id": "presente-formas-005",
+      "sentence": "Espero que no ___ mucho dolor después de la operación.",
+      "hint": "sentir, tú",
+      "answers": [
+        "sientas"
+      ],
+      "trigger": "esperar que",
+      "explanation": "sentir: e → ie en el subjuntivo"
+    },
+    {
+      "id": "presente-formas-006",
+      "sentence": "Es importante que ___ puntual el primer día.",
+      "hint": "ser, tú",
+      "answers": [
+        "seas"
+      ],
+      "trigger": "es importante que",
+      "explanation": "ser → sea: irregular"
+    },
+    {
+      "id": "presente-formas-007",
+      "sentence": "Espero que ___ todas las instrucciones del profesor.",
+      "hint": "seguir, vosotros",
+      "answers": [
+        "sigáis"
+      ],
+      "trigger": "esperar que",
+      "explanation": "seguir: -guir → -ga y e → i"
+    },
+    {
+      "id": "presente-formas-008",
+      "sentence": "Es necesario que ___ de casa antes de las ocho si queréis coger el tren.",
+      "hint": "salir, vosotros",
+      "answers": [
+        "salgáis"
+      ],
+      "trigger": "es necesario que",
+      "explanation": "salir → salgo → salgáis: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-009",
+      "sentence": "Estoy muy cansado, así que prefiero que ___ tú.",
+      "hint": "conducir",
+      "answers": [
+        "conduzcas"
+      ],
+      "trigger": "preferir que",
+      "explanation": "conducir → conduzco → conduzcas: -zco"
+    },
+    {
+      "id": "presente-formas-010",
+      "sentence": "Ojalá ___ todos bien después del accidente.",
+      "hint": "estar",
+      "answers": [
+        "estén"
+      ],
+      "trigger": "ojalá",
+      "explanation": "estar → esté, estén: con tilde"
+    },
+    {
+      "id": "presente-formas-011",
+      "sentence": "Es necesario que el nuevo empleado ___ hablar inglés.",
+      "hint": "saber",
+      "answers": [
+        "sepa"
+      ],
+      "trigger": "es necesario que",
+      "explanation": "saber → sepa: irregular"
+    },
+    {
+      "id": "presente-formas-012",
+      "sentence": "Este verano quiero ___ inglés en Irlanda.",
+      "hint": "estudiar, yo",
+      "answers": [
+        "estudiar"
+      ],
+      "trigger": "querer + infinitivo",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "presente-formas-013",
+      "sentence": "Mañana tenéis el examen, así que quiero que ___ bien esta noche.",
+      "hint": "dormir, vosotros",
+      "answers": [
+        "durmáis"
+      ],
+      "trigger": "querer que",
+      "explanation": "dormir: o → u en vosotros"
+    },
+    {
+      "id": "presente-formas-014",
+      "sentence": "Cuando ___ a casa por la noche, siempre me ducho.",
+      "hint": "llegar, yo",
+      "answers": [
+        "llego"
+      ],
+      "trigger": "cuando + hábito",
+      "explanation": "cuando con hecho habitual: indicativo"
+    },
+    {
+      "id": "presente-formas-015",
+      "sentence": "Habla más alto, que quiero que todos te ___ bien.",
+      "hint": "oír",
+      "answers": [
+        "oigan"
+      ],
+      "trigger": "querer que",
+      "explanation": "oír → oigo → oigan: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-016",
+      "sentence": "Ojalá mi hermano ___ volver pronto de Londres.",
+      "hint": "querer",
+      "answers": [
+        "quiera"
+      ],
+      "trigger": "ojalá",
+      "explanation": "querer: e → ie en el subjuntivo"
+    },
+    {
+      "id": "presente-formas-017",
+      "sentence": "Mi jefe quiere que ___ el informe antes del viernes.",
+      "hint": "hacer, yo",
+      "answers": [
+        "haga"
+      ],
+      "trigger": "querer que",
+      "explanation": "hacer → hago → haga: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-018",
+      "sentence": "Ojalá ___ entradas todavía para el concierto.",
+      "hint": "haber",
+      "answers": [
+        "haya"
+      ],
+      "trigger": "ojalá",
+      "explanation": "haber → haya: irregular"
+    },
+    {
+      "id": "presente-formas-019",
+      "sentence": "Cuando hace tanto calor, es importante ___ mucha agua.",
+      "hint": "beber",
+      "answers": [
+        "beber"
+      ],
+      "trigger": "es importante + infinitivo",
+      "explanation": "frase general sin sujeto: infinitivo"
+    },
+    {
+      "id": "presente-formas-020",
+      "sentence": "No sé qué menú pedir; prefiero que ___ tú.",
+      "hint": "elegir",
+      "answers": [
+        "elijas"
+      ],
+      "trigger": "preferir que",
+      "explanation": "elegir: -gir → -ja y e → i"
+    },
+    {
+      "id": "presente-formas-021",
+      "sentence": "Es importante que nos ___ la verdad, aunque duela.",
+      "hint": "decir, vosotros",
+      "answers": [
+        "digáis"
+      ],
+      "trigger": "es importante que",
+      "explanation": "decir → digo → digáis: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-022",
+      "sentence": "Es importante que los niños ___ fruta todos los días.",
+      "hint": "comer",
+      "answers": [
+        "coman"
+      ],
+      "trigger": "es importante que",
+      "explanation": "verbo regular en -er: -an"
+    },
+    {
+      "id": "presente-formas-023",
+      "sentence": "El médico quiere que usted ___ cita para la semana que viene.",
+      "hint": "pedir",
+      "answers": [
+        "pida"
+      ],
+      "trigger": "querer que",
+      "explanation": "pedir: e → i en todas las personas"
+    },
+    {
+      "id": "presente-formas-024",
+      "sentence": "Ojalá no ___ mañana, que vamos de excursión a la sierra.",
+      "hint": "llover",
+      "answers": [
+        "llueva"
+      ],
+      "trigger": "ojalá",
+      "explanation": "llover: o → ue en el subjuntivo"
+    },
+    {
+      "id": "presente-formas-025",
+      "sentence": "Quiero que ___ la mesa mientras yo termino la cena.",
+      "hint": "poner, tú",
+      "answers": [
+        "pongas"
+      ],
+      "trigger": "querer que",
+      "explanation": "poner → pongo → ponga: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-026",
+      "sentence": "Ojalá ___ a gente simpática en tu nuevo trabajo.",
+      "hint": "conocer, tú",
+      "answers": [
+        "conozcas"
+      ],
+      "trigger": "ojalá",
+      "explanation": "conocer → conozco → conozcas: -zco"
+    },
+    {
+      "id": "presente-formas-027",
+      "sentence": "Cuando ___ del viaje, te lo cuento todo.",
+      "hint": "volver, yo",
+      "answers": [
+        "vuelva"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "volver: o → ue en el subjuntivo"
+    },
+    {
+      "id": "presente-formas-028",
+      "sentence": "Cuando ___ a casa, mándame un mensaje.",
+      "hint": "llegar, tú",
+      "answers": [
+        "llegues"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "llegar: -gar → -gue"
+    },
+    {
+      "id": "presente-formas-029",
+      "sentence": "Mis padres esperan que ___ a cenar el domingo.",
+      "hint": "venir, nosotros",
+      "answers": [
+        "vengamos"
+      ],
+      "trigger": "esperar que",
+      "explanation": "venir → vengo → vengamos: raíz de la forma yo"
+    },
+    {
+      "id": "presente-formas-030",
+      "sentence": "Quiero que me ___ tu opinión sincera.",
+      "hint": "dar, tú",
+      "answers": [
+        "des"
+      ],
+      "trigger": "querer que",
+      "explanation": "dar → dé, des: irregular"
+    },
+    {
+      "id": "presente-formas-031",
+      "sentence": "Es mejor que ___ piso en otro barrio; este es carísimo.",
+      "hint": "buscar, vosotros",
+      "answers": [
+        "busquéis"
+      ],
+      "trigger": "es mejor que",
+      "explanation": "buscar: -car → -que"
+    },
+    {
+      "id": "presente-formas-032",
+      "sentence": "Para que no ___ frío, ponte el abrigo.",
+      "hint": "coger, tú",
+      "answers": [
+        "cojas"
+      ],
+      "trigger": "para que",
+      "explanation": "coger: -ger → -ja"
+    },
+    {
+      "id": "presente-formas-033",
+      "sentence": "Cuando ___ mayor, quiero ser médica.",
+      "hint": "ser, yo",
+      "answers": [
+        "sea"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "ser → sea: irregular"
+    },
+    {
+      "id": "presente-formas-034",
+      "sentence": "Espero que ___ venir a mi cumpleaños el sábado.",
+      "hint": "poder, vosotros",
+      "answers": [
+        "podáis"
+      ],
+      "trigger": "esperar que",
+      "explanation": "poder: sin cambio de raíz en vosotros"
+    },
+    {
+      "id": "presente-formas-035",
+      "sentence": "Mis padres prefieren que ___ cerca de ellos.",
+      "hint": "vivir, nosotros",
+      "answers": [
+        "vivamos"
+      ],
+      "trigger": "preferir que",
+      "explanation": "verbo regular en -ir: -amos"
+    },
+    {
+      "id": "presente-formas-036",
+      "sentence": "El profesor quiere que ___ más en clase.",
+      "hint": "hablar, nosotros",
+      "answers": [
+        "hablemos"
+      ],
+      "trigger": "querer que",
+      "explanation": "verbo regular en -ar: -emos"
+    },
+    {
+      "id": "presente-formas-037",
+      "sentence": "Sé que ___ razón, pero me cuesta admitirlo.",
+      "hint": "tener, tú",
+      "answers": [
+        "tienes"
+      ],
+      "trigger": "saber que",
+      "explanation": "saber que: información, indicativo"
+    },
+    {
+      "id": "presente-formas-038",
+      "sentence": "Para que el profesor nos ___, tenemos que hablar más claro.",
+      "hint": "entender",
+      "answers": [
+        "entienda"
+      ],
+      "trigger": "para que",
+      "explanation": "entender: e → ie en el subjuntivo"
+    },
+    {
+      "id": "presente-formas-039",
+      "sentence": "Espero ___ el tren de las ocho; si no, llegaré tarde a la reunión.",
+      "hint": "coger, yo",
+      "answers": [
+        "coger"
+      ],
+      "trigger": "esperar + infinitivo",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "presente-formas-040",
+      "sentence": "Espero que ___ la nueva película de Almodóvar; os va a encantar.",
+      "hint": "ver, vosotros",
+      "answers": [
+        "veáis"
+      ],
+      "trigger": "esperar que",
+      "explanation": "ver → vea, veáis"
+    }
+  ],
+  "translations": [
+    {
+      "id": "presente-formas-t001",
+      "en": "I hope you have a good trip.",
+      "answers": [
+        "espero que tengas un buen viaje",
+        "espero que tengas buen viaje",
+        "espero que tenga un buen viaje",
+        "espero que tenga buen viaje",
+        "espero que tengáis un buen viaje",
+        "espero que tengáis buen viaje",
+        "espero que tengan un buen viaje",
+        "espero que tengan buen viaje",
+        "ojalá tengas un buen viaje",
+        "ojalá tengas buen viaje",
+        "ojalá tenga un buen viaje",
+        "ojalá tenga buen viaje",
+        "ojalá tengáis un buen viaje",
+        "ojalá tengáis buen viaje",
+        "ojalá tengan un buen viaje",
+        "ojalá tengan buen viaje"
+      ],
+      "forms": [
+        "tengas",
+        "tenga",
+        "tengáis",
+        "tengan"
+      ],
+      "hints": [
+        {
+          "word": "have",
+          "es": "tener"
+        },
+        {
+          "word": "trip",
+          "es": "el viaje"
+        }
+      ],
+      "focus": "tener → tenga (raíz de la forma yo)"
+    },
+    {
+      "id": "presente-formas-t002",
+      "en": "I want you to give me your phone number.",
+      "answers": [
+        "quiero que me des tu número de teléfono",
+        "quiero que me des tu número de móvil",
+        "quiero que me des tu número",
+        "quiero que me dé su número de teléfono",
+        "quiero que me dé su número de móvil",
+        "quiero que me dé su número",
+        "quiero que me deis vuestro número de teléfono",
+        "quiero que me deis vuestro número de móvil",
+        "quiero que me deis vuestro número",
+        "quiero que me den su número de teléfono",
+        "quiero que me den su número de móvil",
+        "quiero que me den su número"
+      ],
+      "forms": [
+        "des",
+        "dé",
+        "deis",
+        "den"
+      ],
+      "hints": [
+        {
+          "word": "give",
+          "es": "dar"
+        }
+      ],
+      "focus": "dar → dé (irregular)"
+    },
+    {
+      "id": "presente-formas-t003",
+      "en": "I hope you sleep well tonight.",
+      "answers": [
+        "espero que duermas bien esta noche",
+        "espero que duerma bien esta noche",
+        "espero que durmáis bien esta noche",
+        "espero que duerman bien esta noche",
+        "ojalá duermas bien esta noche",
+        "ojalá duerma bien esta noche",
+        "ojalá durmáis bien esta noche",
+        "ojalá duerman bien esta noche"
+      ],
+      "forms": [
+        "duermas",
+        "duerma",
+        "durmáis",
+        "duerman"
+      ],
+      "hints": [
+        {
+          "word": "sleep",
+          "es": "dormir"
+        }
+      ],
+      "focus": "dormir → duerma, durmáis"
+    },
+    {
+      "id": "presente-formas-t004",
+      "en": "My boss wants me to drive the van.",
+      "answers": [
+        "mi jefe quiere que conduzca la furgoneta",
+        "mi jefa quiere que conduzca la furgoneta"
+      ],
+      "forms": [
+        "conduzca"
+      ],
+      "hints": [
+        {
+          "word": "drive",
+          "es": "conducir"
+        },
+        {
+          "word": "van",
+          "es": "la furgoneta"
+        }
+      ],
+      "focus": "conducir → conduzca (-zco)"
+    },
+    {
+      "id": "presente-formas-t005",
+      "en": "It's necessary for you to come tomorrow.",
+      "answers": [
+        "es necesario que vengas mañana",
+        "es necesario que venga mañana",
+        "es necesario que vengáis mañana",
+        "es necesario que vengan mañana",
+        "hace falta que vengas mañana",
+        "hace falta que venga mañana",
+        "hace falta que vengáis mañana",
+        "hace falta que vengan mañana"
+      ],
+      "forms": [
+        "vengas",
+        "venga",
+        "vengáis",
+        "vengan"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "venir → venga (raíz de la forma yo)"
+    },
+    {
+      "id": "presente-formas-t006",
+      "en": "We want you to meet our friends.",
+      "answers": [
+        "queremos que conozcas a nuestros amigos",
+        "queremos que conozca a nuestros amigos",
+        "queremos que conozcáis a nuestros amigos",
+        "queremos que conozcan a nuestros amigos"
+      ],
+      "forms": [
+        "conozcas",
+        "conozca",
+        "conozcáis",
+        "conozcan"
+      ],
+      "hints": [
+        {
+          "word": "meet",
+          "es": "conocer"
+        }
+      ],
+      "focus": "conocer → conozca (-zco)"
+    },
+    {
+      "id": "presente-formas-t007",
+      "en": "I hope to see you soon.",
+      "answers": [
+        "espero verte pronto",
+        "espero verle pronto",
+        "espero verla pronto",
+        "espero veros pronto",
+        "espero verlos pronto",
+        "espero verlas pronto"
+      ],
+      "forms": [
+        "verte",
+        "verle",
+        "verla",
+        "veros",
+        "verlos",
+        "verlas"
+      ],
+      "hints": [
+        {
+          "word": "see",
+          "es": "ver"
+        }
+      ],
+      "focus": "mismo sujeto: esperar + infinitivo"
+    },
+    {
+      "id": "presente-formas-t008",
+      "en": "I hope you follow the doctor's advice.",
+      "answers": [
+        "espero que sigas los consejos del médico",
+        "espero que sigas los consejos de la médica",
+        "espero que sigas el consejo del médico",
+        "espero que sigas el consejo de la médica",
+        "espero que siga los consejos del médico",
+        "espero que siga los consejos de la médica",
+        "espero que siga el consejo del médico",
+        "espero que siga el consejo de la médica",
+        "espero que sigáis los consejos del médico",
+        "espero que sigáis los consejos de la médica",
+        "espero que sigáis el consejo del médico",
+        "espero que sigáis el consejo de la médica",
+        "espero que sigan los consejos del médico",
+        "espero que sigan los consejos de la médica",
+        "espero que sigan el consejo del médico",
+        "espero que sigan el consejo de la médica"
+      ],
+      "forms": [
+        "sigas",
+        "siga",
+        "sigáis",
+        "sigan"
+      ],
+      "hints": [
+        {
+          "word": "follow",
+          "es": "seguir"
+        },
+        {
+          "word": "advice",
+          "es": "el consejo"
+        }
+      ],
+      "focus": "seguir → siga (e → i, -guir → -ga)"
+    },
+    {
+      "id": "presente-formas-t009",
+      "en": "The teacher wants us to do the exercises at home.",
+      "answers": [
+        "el profesor quiere que hagamos los ejercicios en casa",
+        "la profesora quiere que hagamos los ejercicios en casa"
+      ],
+      "forms": [
+        "hagamos"
+      ],
+      "hints": [
+        {
+          "word": "do",
+          "es": "hacer"
+        }
+      ],
+      "focus": "hacer → hagamos (raíz de la forma yo)"
+    },
+    {
+      "id": "presente-formas-t010",
+      "en": "It's important that we arrive on time.",
+      "answers": [
+        "es importante que lleguemos a tiempo",
+        "es importante que lleguemos puntuales",
+        "es importante que lleguemos a la hora",
+        "es importante que lleguemos con puntualidad"
+      ],
+      "forms": [
+        "lleguemos"
+      ],
+      "hints": [
+        {
+          "word": "arrive",
+          "es": "llegar"
+        }
+      ],
+      "focus": "llegar → lleguemos (-gar → -gue)"
+    },
+    {
+      "id": "presente-formas-t011",
+      "en": "It's important to drink plenty of water.",
+      "answers": [
+        "es importante beber mucha agua",
+        "es importante beber bastante agua"
+      ],
+      "forms": [
+        "beber"
+      ],
+      "hints": [
+        {
+          "word": "drink",
+          "es": "beber"
+        }
+      ],
+      "focus": "frase general sin sujeto: infinitivo"
+    },
+    {
+      "id": "presente-formas-t012",
+      "en": "I want to go to the beach this weekend.",
+      "answers": [
+        "quiero ir a la playa este fin de semana",
+        "este fin de semana quiero ir a la playa"
+      ],
+      "forms": [
+        "ir"
+      ],
+      "hints": [
+        {
+          "word": "go",
+          "es": "ir"
+        }
+      ],
+      "focus": "mismo sujeto: querer + infinitivo"
+    },
+    {
+      "id": "presente-formas-t013",
+      "en": "When I get home, I always have a shower.",
+      "answers": [
+        "cuando llego a casa siempre me ducho",
+        "siempre me ducho cuando llego a casa"
+      ],
+      "forms": [
+        "llego"
+      ],
+      "hints": [
+        {
+          "word": "get",
+          "es": "llegar"
+        },
+        {
+          "word": "have a shower",
+          "es": "ducharse"
+        }
+      ],
+      "focus": "cuando con hecho habitual: indicativo"
+    },
+    {
+      "id": "presente-formas-t014",
+      "en": "Hopefully she knows the answer.",
+      "answers": [
+        "ojalá que ella sepa la respuesta",
+        "ojalá que sepa la respuesta",
+        "ojalá ella sepa la respuesta",
+        "ojalá sepa la respuesta",
+        "espero que sepa la respuesta"
+      ],
+      "forms": [
+        "sepa"
+      ],
+      "hints": [
+        {
+          "word": "knows",
+          "es": "saber"
+        },
+        {
+          "word": "answer",
+          "es": "la respuesta"
+        }
+      ],
+      "focus": "saber → sepa (irregular)"
+    },
+    {
+      "id": "presente-formas-t015",
+      "en": "It's important that you are patient.",
+      "answers": [
+        "es importante que seas paciente",
+        "es importante que sea paciente",
+        "es importante que seáis pacientes",
+        "es importante que sean pacientes",
+        "es importante que tengas paciencia",
+        "es importante que tenga paciencia",
+        "es importante que tengáis paciencia",
+        "es importante que tengan paciencia"
+      ],
+      "forms": [
+        "seas",
+        "sea",
+        "seáis",
+        "sean",
+        "tengas",
+        "tenga",
+        "tengáis",
+        "tengan"
+      ],
+      "hints": [
+        {
+          "word": "patient",
+          "es": "paciente"
+        }
+      ],
+      "focus": "ser → sea (irregular)"
+    },
+    {
+      "id": "presente-formas-t016",
+      "en": "My parents want me to study medicine.",
+      "answers": [
+        "mis padres quieren que estudie medicina",
+        "mis padres quieren que haga medicina"
+      ],
+      "forms": [
+        "estudie",
+        "haga"
+      ],
+      "hints": [
+        {
+          "word": "study",
+          "es": "estudiar"
+        }
+      ],
+      "focus": "estudiar → estudie (regular en -ar)"
+    },
+    {
+      "id": "presente-formas-t017",
+      "en": "It's better that we go by train.",
+      "answers": [
+        "es mejor que vayamos en tren",
+        "mejor que vayamos en tren"
+      ],
+      "forms": [
+        "vayamos"
+      ],
+      "hints": [
+        {
+          "word": "go",
+          "es": "ir"
+        }
+      ],
+      "focus": "ir → vayamos (irregular)"
+    },
+    {
+      "id": "presente-formas-t018",
+      "en": "Hopefully he can come to the wedding.",
+      "answers": [
+        "ojalá que pueda venir a la boda",
+        "ojalá pueda venir a la boda",
+        "espero que pueda venir a la boda"
+      ],
+      "forms": [
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "can",
+          "es": "poder"
+        },
+        {
+          "word": "wedding",
+          "es": "la boda"
+        }
+      ],
+      "focus": "poder → pueda (o → ue)"
+    },
+    {
+      "id": "presente-formas-t019",
+      "en": "I want to know the truth.",
+      "answers": [
+        "quiero saber la verdad",
+        "quiero conocer la verdad"
+      ],
+      "forms": [
+        "saber",
+        "conocer"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "saber"
+        }
+      ],
+      "focus": "mismo sujeto: querer + infinitivo"
+    },
+    {
+      "id": "presente-formas-t020",
+      "en": "Call me when you get home.",
+      "answers": [
+        "llámame cuando llegues a casa",
+        "llámeme cuando llegue a casa",
+        "llamadme cuando lleguéis a casa",
+        "llámenme cuando lleguen a casa"
+      ],
+      "forms": [
+        "llegues",
+        "llegue",
+        "lleguéis",
+        "lleguen"
+      ],
+      "hints": [
+        {
+          "word": "Call",
+          "es": "llamar"
+        },
+        {
+          "word": "get",
+          "es": "llegar"
+        }
+      ],
+      "focus": "cuando + futuro: llegar → llegue"
+    },
+    {
+      "id": "presente-formas-t021",
+      "en": "Hopefully there are still tickets left.",
+      "answers": [
+        "ojalá que todavía haya entradas",
+        "ojalá que todavía queden entradas",
+        "ojalá que aún haya entradas",
+        "ojalá que aún queden entradas",
+        "ojalá todavía haya entradas",
+        "ojalá todavía queden entradas",
+        "ojalá aún haya entradas",
+        "ojalá aún queden entradas",
+        "ojalá que haya entradas todavía",
+        "ojalá que queden entradas todavía",
+        "ojalá haya entradas todavía",
+        "ojalá queden entradas todavía",
+        "ojalá que haya entradas aún",
+        "ojalá que queden entradas aún",
+        "ojalá haya entradas aún",
+        "ojalá queden entradas aún"
+      ],
+      "forms": [
+        "haya",
+        "queden"
+      ],
+      "hints": [
+        {
+          "word": "tickets",
+          "es": "las entradas"
+        }
+      ],
+      "focus": "haber → haya (irregular)"
+    },
+    {
+      "id": "presente-formas-t022",
+      "en": "I hope they start the meeting soon.",
+      "answers": [
+        "espero que empiecen la reunión pronto",
+        "espero que empiecen pronto la reunión",
+        "espero que comiencen la reunión pronto",
+        "espero que comiencen pronto la reunión",
+        "ojalá empiecen la reunión pronto",
+        "ojalá empiecen pronto la reunión",
+        "ojalá comiencen la reunión pronto",
+        "ojalá comiencen pronto la reunión"
+      ],
+      "forms": [
+        "empiecen",
+        "comiencen"
+      ],
+      "hints": [
+        {
+          "word": "start",
+          "es": "empezar"
+        },
+        {
+          "word": "meeting",
+          "es": "la reunión"
+        }
+      ],
+      "focus": "empezar → empiecen (e → ie, -zar → -ce)"
+    },
+    {
+      "id": "presente-formas-t023",
+      "en": "I hope it doesn't rain tomorrow.",
+      "answers": [
+        "espero que no llueva mañana",
+        "ojalá no llueva mañana",
+        "ojalá que no llueva mañana",
+        "espero que mañana no llueva",
+        "ojalá mañana no llueva"
+      ],
+      "forms": [
+        "llueva"
+      ],
+      "hints": [
+        {
+          "word": "rain",
+          "es": "llover"
+        }
+      ],
+      "focus": "llover → llueva (o → ue)"
+    },
+    {
+      "id": "presente-formas-t024",
+      "en": "I hope you find a job soon.",
+      "answers": [
+        "espero que encuentres trabajo pronto",
+        "espero que encuentres un trabajo pronto",
+        "espero que encuentres empleo pronto",
+        "espero que encuentre trabajo pronto",
+        "espero que encuentre un trabajo pronto",
+        "espero que encuentre empleo pronto",
+        "espero que encontréis trabajo pronto",
+        "espero que encontréis un trabajo pronto",
+        "espero que encontréis empleo pronto",
+        "espero que encuentren trabajo pronto",
+        "espero que encuentren un trabajo pronto",
+        "espero que encuentren empleo pronto",
+        "espero que pronto encuentres trabajo",
+        "espero que pronto encuentres un trabajo",
+        "espero que pronto encuentres empleo",
+        "espero que pronto encuentre trabajo",
+        "espero que pronto encuentre un trabajo",
+        "espero que pronto encuentre empleo",
+        "espero que pronto encontréis trabajo",
+        "espero que pronto encontréis un trabajo",
+        "espero que pronto encontréis empleo",
+        "espero que pronto encuentren trabajo",
+        "espero que pronto encuentren un trabajo",
+        "espero que pronto encuentren empleo"
+      ],
+      "forms": [
+        "encuentres",
+        "encuentre",
+        "encontréis",
+        "encuentren"
+      ],
+      "hints": [
+        {
+          "word": "find",
+          "es": "encontrar"
+        }
+      ],
+      "focus": "encontrar → encuentre, encontréis (o → ue)"
+    },
+    {
+      "id": "presente-formas-t025",
+      "en": "I want you to tell me the truth.",
+      "answers": [
+        "quiero que me digas la verdad",
+        "quiero que me diga la verdad",
+        "quiero que me digáis la verdad",
+        "quiero que me digan la verdad"
+      ],
+      "forms": [
+        "digas",
+        "diga",
+        "digáis",
+        "digan"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        }
+      ],
+      "focus": "decir → diga (raíz de la forma yo)"
+    },
+    {
+      "id": "presente-formas-t026",
+      "en": "When I'm older, I want to live in Barcelona.",
+      "answers": [
+        "cuando sea mayor quiero vivir en barcelona",
+        "cuando sea mayor querré vivir en barcelona"
+      ],
+      "forms": [
+        "sea"
+      ],
+      "hints": [
+        {
+          "word": "older",
+          "es": "mayor"
+        }
+      ],
+      "focus": "cuando + futuro: ser → sea"
+    },
+    {
+      "id": "presente-formas-t027",
+      "en": "We want you to see our new flat.",
+      "answers": [
+        "queremos que veas nuestro nuevo piso",
+        "queremos que veas nuestro piso nuevo",
+        "queremos que vea nuestro nuevo piso",
+        "queremos que vea nuestro piso nuevo",
+        "queremos que veáis nuestro nuevo piso",
+        "queremos que veáis nuestro piso nuevo",
+        "queremos que vean nuestro nuevo piso",
+        "queremos que vean nuestro piso nuevo"
+      ],
+      "forms": [
+        "veas",
+        "vea",
+        "veáis",
+        "vean"
+      ],
+      "hints": [
+        {
+          "word": "see",
+          "es": "ver"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "ver → vea"
+    },
+    {
+      "id": "presente-formas-t028",
+      "en": "They want us to put the boxes in the garage.",
+      "answers": [
+        "quieren que pongamos las cajas en el garaje",
+        "quieren que dejemos las cajas en el garaje",
+        "quieren que metamos las cajas en el garaje"
+      ],
+      "forms": [
+        "pongamos",
+        "dejemos",
+        "metamos"
+      ],
+      "hints": [
+        {
+          "word": "put",
+          "es": "poner"
+        },
+        {
+          "word": "boxes",
+          "es": "las cajas"
+        }
+      ],
+      "focus": "poner → pongamos (raíz de la forma yo)"
+    },
+    {
+      "id": "presente-formas-t029",
+      "en": "I hope you're well.",
+      "answers": [
+        "espero que estés bien",
+        "espero que esté bien",
+        "espero que estéis bien",
+        "espero que estén bien",
+        "ojalá estés bien",
+        "ojalá esté bien",
+        "ojalá estéis bien",
+        "ojalá estén bien"
+      ],
+      "forms": [
+        "estés",
+        "esté",
+        "estéis",
+        "estén"
+      ],
+      "hints": [],
+      "focus": "estar → esté (con tilde)"
+    },
+    {
+      "id": "presente-formas-t030",
+      "en": "Do you want me to bring something?",
+      "answers": [
+        "quieres que traiga algo",
+        "quiere que traiga algo",
+        "queréis que traiga algo",
+        "quieren que traiga algo"
+      ],
+      "forms": [
+        "traiga"
+      ],
+      "hints": [
+        {
+          "word": "bring",
+          "es": "traer"
+        }
+      ],
+      "focus": "traer → traiga (raíz de la forma yo)"
+    }
+  ],
+  "video": {
+    "src": "video/presente-formas.mp4",
+    "captions": "video/presente-formas.vtt",
+    "poster": "video/presente-formas-poster.png"
+  }
+}

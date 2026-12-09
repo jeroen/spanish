@@ -1,21 +1,34 @@
 #!/usr/bin/env python3
-"""Check every data/<id>.json listed in data/categories.json against data/SCHEMA.md."""
+"""Check every topic of both courses against <course>/data/SCHEMA.md.
+
+    python3 validate.py              # both courses
+    python3 validate.py subjuntivo   # one course
+"""
 import json
 import re
 import sys
 from pathlib import Path
 
-root = Path(__file__).parent / "data"
+HERE = Path(__file__).parent
+COURSES = {"preposiciones": HERE / "preposiciones" / "data", "subjuntivo": HERE / "subjuntivo" / "data"}
 errors = []
-total = 0
+topic_ids = set()
 
-for cid in json.loads((root / "categories.json").read_text()):
+
+def lower_strings(xs):
+    return bool(xs) and all(isinstance(a, str) and a and a == a.strip().lower() for a in xs)
+
+
+def check_topic(root, cid, subj):
     path = root / f"{cid}.json"
     try:
         d = json.loads(path.read_text())
     except Exception as e:
         errors.append(f"{path.name}: {e}")
-        continue
+        return 0
+    if cid in topic_ids:
+        errors.append(f"{path.name}: topic id {cid} is used by both courses")
+    topic_ids.add(cid)
     if d.get("id") != cid:
         errors.append(f"{path.name}: id is {d.get('id')!r}")
     for key in ("title", "rules", "exercises"):
@@ -24,16 +37,15 @@ for cid in json.loads((root / "categories.json").read_text()):
     seen = set()
     for i, x in enumerate(d.get("exercises", []), 1):
         where = f"{path.name} #{i} ({x.get('id')})"
+        s = x.get("sentence", "")
         if x.get("id") != f"{cid}-{i:03d}":
             errors.append(f"{where}: expected id {cid}-{i:03d}")
-        if x.get("sentence", "").count("___") != 1:
+        if s.count("___") != 1 or re.search(r"_{4,}", s):
             errors.append(f"{where}: sentence must have exactly one ___")
-        ans = x.get("answers")
-        if not ans or not all(isinstance(a, str) and a == a.strip().lower() and a for a in ans):
+        if not lower_strings(x.get("answers")):
             errors.append(f"{where}: answers must be non-empty lowercase strings")
-        if re.search(r"_{4,}", x.get("sentence", "")):
-            errors.append(f"{where}: too many underscores")
-        s = x.get("sentence")
+        if subj and not x.get("hint"):
+            errors.append(f"{where}: missing hint (the infinitive)")
         if s in seen:
             errors.append(f"{where}: duplicate sentence")
         seen.add(s)
@@ -43,21 +55,40 @@ for cid in json.loads((root / "categories.json").read_text()):
             errors.append(f"{where}: expected id {cid}-t{i:03d}")
         if not x.get("en"):
             errors.append(f"{where}: missing en")
-        ans = x.get("answers")
-        if not ans or not all(isinstance(a, str) and a == a.strip().lower() and a for a in ans):
+        ans = x.get("answers") or []
+        if not lower_strings(ans):
             errors.append(f"{where}: answers must be non-empty lowercase strings")
+        if any(re.search(r"[.¿?¡!]$|^[¿¡]", a) for a in ans):
+            errors.append(f"{where}: answers must not have ¿¡ or final punctuation")
+        if len(set(ans)) != len(ans):
+            errors.append(f"{where}: duplicate answers")
         for h in x.get("hints", []):
             if h.get("word") not in x.get("en", ""):
                 errors.append(f"{where}: hint word {h.get('word')!r} not in sentence")
-        prep = x.get("prep") or []
-        if prep and not any(f" {p} " in f" {a} " for a in ans or [] for p in prep):
-            errors.append(f"{where}: no answer contains any of {prep}")
-    n = len(d.get("exercises", []))
-    t = len(d.get("translations", []))
-    total += n + t
-    print(f"{cid:24} {n:3} exercises, {t:3} translations, {len(d.get('rules', []))} rule sections")
+        key = "forms" if subj else "prep"
+        keys = x.get(key) or []
+        if subj and not keys:
+            errors.append(f"{where}: missing forms")
+        # Subjunctive: every answer must contain a key form; prepositions: at least one answer.
+        # Punctuation is ignored, as in the app (commas are allowed in answers).
+        words = lambda t: " " + re.sub(r"\s+", " ", re.sub(r"[.,;:!?¿¡\"«»“”()…—]", " ", t)).strip() + " "
+        has = [any(words(p) in words(a) for p in keys) for a in ans]
+        if keys and not (all(has) if subj else any(has)):
+            bad = [a for a, h in zip(ans, has) if not h]
+            errors.append(f"{where}: answers without any of {keys}: {bad[:3]}")
+    n, t = len(d.get("exercises", [])), len(d.get("translations", []))
+    print(f"{cid:26} {n:3} exercises, {t:3} translations, {len(d.get('rules', []))} rule sections")
+    return n + t
 
-print(f"{'total':24} {total:3} items")
+
+total = 0
+for course in sys.argv[1:] or COURSES:
+    root = COURSES[course]
+    print(f"== {course}")
+    for cid in json.loads((root / "categories.json").read_text()):
+        total += check_topic(root, cid, course == "subjuntivo")
+
+print(f"{'total':26} {total:3} items")
 for e in errors:
     print("ERROR", e)
 sys.exit(1 if errors else 0)

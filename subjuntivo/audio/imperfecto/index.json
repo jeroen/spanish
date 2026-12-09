@@ -1,0 +1,282 @@
+{
+  "imperfecto-001": {
+    "text": "Mi madre quería que estudiara Medicina, pero yo elegí Bellas Artes.",
+    "speaker": "alvaro"
+  },
+  "imperfecto-002": {
+    "text": "El jefe nos pidió que termináramos el informe antes del viernes.",
+    "speaker": "aquila"
+  },
+  "imperfecto-003": {
+    "text": "Me sorprendió que Raúl no me llamara por mi cumpleaños.",
+    "speaker": "selena"
+  },
+  "imperfecto-004": {
+    "text": "Era importante que todos estuvieran puntuales a la reunión.",
+    "speaker": "alvaro"
+  },
+  "imperfecto-005": {
+    "text": "No creía que el examen fuera tan difícil.",
+    "speaker": "celeste"
+  },
+  "imperfecto-006": {
+    "text": "Buscábamos a alguien que supiera programar en Python.",
+    "speaker": "javier"
+  },
+  "imperfecto-007": {
+    "text": "Se fue de la fiesta sin que nadie lo viera.",
+    "speaker": "javier"
+  },
+  "imperfecto-008": {
+    "text": "Me gustaría que vinierais más a menudo; os echamos de menos.",
+    "speaker": "estrella"
+  },
+  "imperfecto-009": {
+    "text": "Ojalá tuviera más tiempo libre, pero este año trabajo los fines de semana.",
+    "speaker": "diana"
+  },
+  "imperfecto-010": {
+    "text": "Quisiera que me diera un poco más de información sobre el curso.",
+    "speaker": "selena"
+  },
+  "imperfecto-011": {
+    "text": "Mi hermana siempre quiere que le prepare la cena cuando llega tarde.",
+    "speaker": "javier"
+  },
+  "imperfecto-012": {
+    "text": "Sabía que Elena vivía en Berlín, pero no tenía su dirección.",
+    "speaker": "sirio"
+  },
+  "imperfecto-013": {
+    "text": "Les dije a los niños que recogieran la habitación antes de cenar.",
+    "speaker": "javier"
+  },
+  "imperfecto-014": {
+    "text": "El médico me aconsejó que tomara menos café.",
+    "speaker": "javier"
+  },
+  "imperfecto-015": {
+    "text": "Me molestaba que mis compañeros de piso pusieran la música tan alta.",
+    "speaker": "aquila"
+  },
+  "imperfecto-016": {
+    "text": "Te lo expliqué para que lo entendieras, no para que te enfadaras.",
+    "speaker": "diana"
+  },
+  "imperfecto-017": {
+    "text": "Quería ir a Granada en tren, pero no quedaban billetes.",
+    "speaker": "aquila"
+  },
+  "imperfecto-018": {
+    "text": "Nos pareció raro que el camarero no nos trajera la carta.",
+    "speaker": "diana"
+  },
+  "imperfecto-019": {
+    "text": "Mis padres no me dejaban que saliera solo por la noche.",
+    "speaker": "selena"
+  },
+  "imperfecto-020": {
+    "text": "Creía que tenía razón, pero me equivocaba.",
+    "speaker": "estrella"
+  },
+  "imperfecto-021": {
+    "text": "Fue una pena que no pudierais venir a la boda de Carmen.",
+    "speaker": "sirio"
+  },
+  "imperfecto-022": {
+    "text": "Le pedí a mi hermano que me dejara el coche para la mudanza.",
+    "speaker": "nestor"
+  },
+  "imperfecto-023": {
+    "text": "Antes de que empezara la película, ya nos habíamos comido todas las palomitas.",
+    "speaker": "nestor"
+  },
+  "imperfecto-024": {
+    "text": "Me encantaría que fueras conmigo a Lisboa este verano.",
+    "speaker": "sirio"
+  },
+  "imperfecto-025": {
+    "text": "Es necesario que rellenen el formulario antes del jueves.",
+    "speaker": "carina"
+  },
+  "imperfecto-026": {
+    "text": "En el pueblo había un señor que hablaba inglés perfectamente.",
+    "speaker": "carina"
+  },
+  "imperfecto-027": {
+    "text": "Le prohibieron que hiciera declaraciones a la prensa.",
+    "speaker": "selena"
+  },
+  "imperfecto-028": {
+    "text": "Ojalá estuvieras aquí ahora; te echo mucho de menos.",
+    "speaker": "celeste"
+  },
+  "imperfecto-029": {
+    "text": "Era evidente que los niños estaban muy cansados.",
+    "speaker": "carina"
+  },
+  "imperfecto-030": {
+    "text": "Dudábamos que el autobús llegara a tiempo con tanta nieve.",
+    "speaker": "javier"
+  },
+  "imperfecto-031": {
+    "text": "Te llamé para que me contaras qué había pasado.",
+    "speaker": "carina"
+  },
+  "imperfecto-032": {
+    "text": "Nos alegró mucho que ganarais el primer premio.",
+    "speaker": "nestor"
+  },
+  "imperfecto-033": {
+    "text": "Me dijo que no le dijera nada a nadie de la sorpresa.",
+    "speaker": "selena"
+  },
+  "imperfecto-034": {
+    "text": "Me dijo que estaba cansado y que se iba a casa.",
+    "speaker": "carina"
+  },
+  "imperfecto-035": {
+    "text": "Necesitaban un piso que quedara cerca del hospital.",
+    "speaker": "alvaro"
+  },
+  "imperfecto-036": {
+    "text": "Nos alegramos mucho de llegar a tiempo para la cena.",
+    "speaker": "diana"
+  },
+  "imperfecto-037": {
+    "text": "Me extrañó que Andrea no dijera nada en toda la tarde.",
+    "speaker": "javier"
+  },
+  "imperfecto-038": {
+    "text": "Hablamos en voz baja para que el bebé no se despertara.",
+    "speaker": "celeste"
+  },
+  "imperfecto-039": {
+    "text": "Los vecinos no creen que vayamos a vender la casa este año.",
+    "speaker": "estrella"
+  },
+  "imperfecto-040": {
+    "text": "Mi abuela siempre nos daba dinero para que compráramos caramelos.",
+    "speaker": "celeste"
+  },
+  "imperfecto-t001": {
+    "text": "Me pidió que la ayudara.",
+    "speaker": "aquila"
+  },
+  "imperfecto-t002": {
+    "text": "No creía que fuera tan caro.",
+    "speaker": "nestor"
+  },
+  "imperfecto-t003": {
+    "text": "Fue raro que no llamara.",
+    "speaker": "selena"
+  },
+  "imperfecto-t004": {
+    "text": "Ojalá tuviera más tiempo.",
+    "speaker": "estrella"
+  },
+  "imperfecto-t005": {
+    "text": "Mis padres querían que estudiara derecho.",
+    "speaker": "selena"
+  },
+  "imperfecto-t006": {
+    "text": "Sabía que venías.",
+    "speaker": "alvaro"
+  },
+  "imperfecto-t007": {
+    "text": "Buscábamos un piso que tuviera terraza.",
+    "speaker": "selena"
+  },
+  "imperfecto-t008": {
+    "text": "Se fue sin que nadie lo viera.",
+    "speaker": "javier"
+  },
+  "imperfecto-t009": {
+    "text": "Me gustaría que vinieras con nosotros.",
+    "speaker": "diana"
+  },
+  "imperfecto-t010": {
+    "text": "Quiere que la llame esta noche.",
+    "speaker": "javier"
+  },
+  "imperfecto-t011": {
+    "text": "El profesor nos dijo que nos calláramos.",
+    "speaker": "aquila"
+  },
+  "imperfecto-t012": {
+    "text": "Era importante que todos supieran la verdad.",
+    "speaker": "nestor"
+  },
+  "imperfecto-t013": {
+    "text": "Creía que tenías razón.",
+    "speaker": "alvaro"
+  },
+  "imperfecto-t014": {
+    "text": "Nos sorprendió que no vinieran.",
+    "speaker": "javier"
+  },
+  "imperfecto-t015": {
+    "text": "No quería que te preocuparas.",
+    "speaker": "estrella"
+  },
+  "imperfecto-t016": {
+    "text": "Quería irme pronto.",
+    "speaker": "sirio"
+  },
+  "imperfecto-t017": {
+    "text": "¿Querías que trajera algo?",
+    "speaker": "carina"
+  },
+  "imperfecto-t018": {
+    "text": "Le dieron las llaves para que pudiera entrar.",
+    "speaker": "selena"
+  },
+  "imperfecto-t019": {
+    "text": "¿Te gustaría que te ayudara?",
+    "speaker": "carina"
+  },
+  "imperfecto-t020": {
+    "text": "Dijo que estaba cansada.",
+    "speaker": "estrella"
+  },
+  "imperfecto-t021": {
+    "text": "No conocía a nadie que hablara chino.",
+    "speaker": "estrella"
+  },
+  "imperfecto-t022": {
+    "text": "Ojalá fuera viernes ya.",
+    "speaker": "sirio"
+  },
+  "imperfecto-t023": {
+    "text": "Es normal que estés nervioso.",
+    "speaker": "celeste"
+  },
+  "imperfecto-t024": {
+    "text": "Nos fuimos antes de que empezara a llover.",
+    "speaker": "alvaro"
+  },
+  "imperfecto-t025": {
+    "text": "Preferiría que no se lo dijeras a nadie.",
+    "speaker": "carina"
+  },
+  "imperfecto-t026": {
+    "text": "Todos sabían que era mentira.",
+    "speaker": "nestor"
+  },
+  "imperfecto-t027": {
+    "text": "El médico me aconsejó que descansara.",
+    "speaker": "carina"
+  },
+  "imperfecto-t028": {
+    "text": "Fue una pena que no pudieras venir.",
+    "speaker": "estrella"
+  },
+  "imperfecto-t029": {
+    "text": "Dile que me llame.",
+    "speaker": "javier"
+  },
+  "imperfecto-t030": {
+    "text": "Necesitábamos a alguien que supiera conducir.",
+    "speaker": "selena"
+  }
+}

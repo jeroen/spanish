@@ -1,0 +1,1272 @@
+{
+  "id": "temporales",
+  "title": "Cuando, en cuanto, hasta que…",
+  "description": "Conectores temporales: subjuntivo para acciones futuras, indicativo para acciones habituales o pasadas, infinitivo con el mismo sujeto.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo#a-conjunciones-que-admiten-subjuntivo",
+  "rules": [
+    {
+      "title": "Acción futura: cuando + subjuntivo",
+      "intro": "La pregunta clave: ¿la acción ya ocurre o ocurrió, o todavía **no ha pasado**? Si es futura, va en **subjuntivo**.",
+      "items": [
+        {
+          "rule": "**cuando** + subjuntivo: acción futura; la frase principal en futuro, ir a + infinitivo, imperativo o presente",
+          "examples": [
+            "Cuando **llegues** a casa, llámame.",
+            "Cuando **tenga** tiempo, iré a verte."
+          ]
+        },
+        {
+          "rule": "Nunca futuro después de **cuando**",
+          "examples": [
+            "Cuando **sea** mayor, seré médico. (no: cuando seré)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Acción habitual o pasada: indicativo",
+      "items": [
+        {
+          "rule": "**cuando** + indicativo: lo que pasa normalmente",
+          "examples": [
+            "Cuando **llego** a casa, siempre llamo a mi madre."
+          ]
+        },
+        {
+          "rule": "**cuando** + indicativo: lo que pasó",
+          "examples": [
+            "Cuando **llegué**, ya no había nadie.",
+            "Cuando **era** pequeña, vivía en el pueblo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Otros conectores temporales",
+      "intro": "Funcionan igual que cuando: **subjuntivo** si la acción es futura, **indicativo** si es habitual o pasada.",
+      "items": [
+        {
+          "rule": "**en cuanto / tan pronto como**: inmediatamente después",
+          "examples": [
+            "En cuanto **sepa** algo, te lo digo.",
+            "En cuanto **oí** la noticia, te llamé."
+          ]
+        },
+        {
+          "rule": "**hasta que**: límite final",
+          "examples": [
+            "No me voy hasta que me **digas** la verdad.",
+            "Esperamos hasta que **salió** el último cliente."
+          ]
+        },
+        {
+          "rule": "**mientras**: al mismo tiempo; con subjuntivo también = mientras dure",
+          "examples": [
+            "Mientras **vivas** en esta casa, seguirás mis normas.",
+            "Mientras yo **cocino**, tú pones la mesa."
+          ]
+        },
+        {
+          "rule": "**después de que / una vez que**: acción anterior",
+          "examples": [
+            "Una vez que **firmes** el contrato, podrás empezar."
+          ]
+        },
+        {
+          "rule": "**siempre que** = cada vez que",
+          "examples": [
+            "Siempre que **vengas** por aquí, pásate a verme.",
+            "Siempre que **voy** a Sevilla, visito a mi tía."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "antes de que: siempre subjuntivo",
+      "items": [
+        {
+          "rule": "**antes de que** + subjuntivo, aunque la acción sea habitual",
+          "examples": [
+            "Avisadme antes de que **compréis** los billetes.",
+            "Salimos antes de que **salga** el sol."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mismo sujeto: infinitivo",
+      "items": [
+        {
+          "rule": "**antes de / después de / hasta** + infinitivo: el mismo sujeto hace las dos acciones",
+          "examples": [
+            "Siempre leo antes de **dormir**.",
+            "Después de **comer**, fuimos a pasear."
+          ]
+        },
+        {
+          "rule": "**al** + infinitivo = cuando / en el momento en que",
+          "examples": [
+            "Al **llegar** a casa, me encontré la puerta abierta."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preguntas con ¿cuándo?",
+      "items": [
+        {
+          "rule": "**¿cuándo?** en preguntas: indicativo, también futuro",
+          "examples": [
+            "¿Cuándo **vendrás** a vernos?",
+            "No sé cuándo **vuelve** Marta."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "temporales-001",
+      "sentence": "Cuando ___ a casa, llámame, que me quedo más tranquila.",
+      "hint": "llegar, tú",
+      "answers": [
+        "llegues"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-002",
+      "sentence": "Cuando ___ pequeña, pasaba los veranos en el pueblo de mis abuelos.",
+      "hint": "ser, yo",
+      "answers": [
+        "era"
+      ],
+      "trigger": "cuando + pasado",
+      "explanation": "cuando + indicativo: acción pasada"
+    },
+    {
+      "id": "temporales-003",
+      "sentence": "En cuanto ___ el informe, te lo mando por correo.",
+      "hint": "terminar, yo",
+      "answers": [
+        "termine"
+      ],
+      "trigger": "en cuanto + futuro",
+      "explanation": "en cuanto + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-004",
+      "sentence": "Mi madre siempre me llama en cuanto ___ del trabajo.",
+      "hint": "salir",
+      "answers": [
+        "sale"
+      ],
+      "trigger": "en cuanto + habitual",
+      "explanation": "en cuanto + indicativo: acción habitual"
+    },
+    {
+      "id": "temporales-005",
+      "sentence": "Tan pronto como ___ los resultados, os avisaremos.",
+      "hint": "tener, nosotros",
+      "answers": [
+        "tengamos"
+      ],
+      "trigger": "tan pronto como + futuro",
+      "explanation": "tan pronto como + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-006",
+      "sentence": "No me voy a mover de aquí hasta que me ___ la verdad.",
+      "hint": "decir, tú",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "hasta que + futuro",
+      "explanation": "hasta que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-007",
+      "sentence": "Ayer esperamos en la puerta hasta que ___ el último cliente.",
+      "hint": "salir",
+      "answers": [
+        "salió"
+      ],
+      "trigger": "hasta que + pasado",
+      "explanation": "hasta que + indicativo: acción pasada"
+    },
+    {
+      "id": "temporales-008",
+      "sentence": "Mientras ___ en este piso, no podéis tener perro.",
+      "hint": "vivir, vosotros",
+      "answers": [
+        "viváis"
+      ],
+      "trigger": "mientras + futuro",
+      "explanation": "mientras + subjuntivo: mientras dure esa situación"
+    },
+    {
+      "id": "temporales-009",
+      "sentence": "Mientras ___ fiebre, no vayas al colegio.",
+      "hint": "tener",
+      "answers": [
+        "tengas"
+      ],
+      "trigger": "mientras + futuro",
+      "explanation": "mientras + subjuntivo: mientras dure esa situación"
+    },
+    {
+      "id": "temporales-010",
+      "sentence": "Después de que se ___ los invitados, recogeremos la cocina.",
+      "hint": "irse",
+      "answers": [
+        "vayan"
+      ],
+      "trigger": "después de que + futuro",
+      "explanation": "después de que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-011",
+      "sentence": "Una vez que ___ el contrato, podrás empezar a trabajar.",
+      "hint": "firmar, tú",
+      "answers": [
+        "firmes"
+      ],
+      "trigger": "una vez que + futuro",
+      "explanation": "una vez que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-012",
+      "sentence": "Desde hace años, siempre que ___ a Sevilla, visito a mi tía.",
+      "hint": "ir, yo",
+      "answers": [
+        "voy"
+      ],
+      "trigger": "siempre que + habitual",
+      "explanation": "siempre que = cada vez que, habitual → indicativo"
+    },
+    {
+      "id": "temporales-013",
+      "sentence": "Siempre que ___ por aquí, pásate a tomar un café.",
+      "hint": "venir",
+      "answers": [
+        "vengas"
+      ],
+      "trigger": "siempre que + futuro",
+      "explanation": "siempre que + subjuntivo: cada vez que, en el futuro"
+    },
+    {
+      "id": "temporales-014",
+      "sentence": "Antes de que ___ el sol, ya estaremos en la montaña.",
+      "hint": "salir",
+      "answers": [
+        "salga"
+      ],
+      "trigger": "antes de que",
+      "explanation": "antes de que + subjuntivo, siempre"
+    },
+    {
+      "id": "temporales-015",
+      "sentence": "¿Cuándo ___ las notas del examen?",
+      "hint": "saber, nosotros",
+      "answers": [
+        "sabremos",
+        "sabemos"
+      ],
+      "trigger": "¿cuándo? (pregunta)",
+      "explanation": "pregunta con ¿cuándo? → indicativo"
+    },
+    {
+      "id": "temporales-016",
+      "sentence": "Siempre leo un rato antes de ___.",
+      "hint": "dormir",
+      "answers": [
+        "dormir"
+      ],
+      "trigger": "antes de + infinitivo",
+      "explanation": "mismo sujeto: antes de + infinitivo"
+    },
+    {
+      "id": "temporales-017",
+      "sentence": "Después de ___, fuimos a dar un paseo por el puerto.",
+      "hint": "comer",
+      "answers": [
+        "comer"
+      ],
+      "trigger": "después de + infinitivo",
+      "explanation": "mismo sujeto: después de + infinitivo"
+    },
+    {
+      "id": "temporales-018",
+      "sentence": "Al ___ del cine, nos encontramos con mis primos.",
+      "hint": "salir",
+      "answers": [
+        "salir"
+      ],
+      "trigger": "al + infinitivo",
+      "explanation": "al + infinitivo = cuando"
+    },
+    {
+      "id": "temporales-019",
+      "sentence": "Cuando ___ mayores, entenderéis a vuestros padres.",
+      "hint": "ser, vosotros",
+      "answers": [
+        "seáis"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-020",
+      "sentence": "Cuando ___ el máster, buscaré trabajo en el extranjero.",
+      "hint": "acabar, yo",
+      "answers": [
+        "acabe"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-021",
+      "sentence": "En cuanto se ___ verde el semáforo, cruzad.",
+      "hint": "ponerse",
+      "answers": [
+        "ponga"
+      ],
+      "trigger": "en cuanto + futuro",
+      "explanation": "en cuanto + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-022",
+      "sentence": "Te lo explico cuando ___ más tranquilos.",
+      "hint": "estar, nosotros",
+      "answers": [
+        "estemos"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-023",
+      "sentence": "Cuando mi padre ___ el telediario, no deja hablar a nadie.",
+      "hint": "ver",
+      "answers": [
+        "ve"
+      ],
+      "trigger": "cuando + habitual",
+      "explanation": "cuando + indicativo: acción habitual"
+    },
+    {
+      "id": "temporales-024",
+      "sentence": "No pienso contestarle hasta que me ___ perdón.",
+      "hint": "pedir, él",
+      "answers": [
+        "pida"
+      ],
+      "trigger": "hasta que + futuro",
+      "explanation": "hasta que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-025",
+      "sentence": "Hasta que no ___ los papeles, no podréis abrir la cuenta.",
+      "hint": "traer, vosotros",
+      "answers": [
+        "traigáis"
+      ],
+      "trigger": "hasta que + futuro",
+      "explanation": "hasta que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-026",
+      "sentence": "Ayer, en cuanto ___ la noticia, llamé a mi hermana.",
+      "hint": "oír, yo",
+      "answers": [
+        "oí"
+      ],
+      "trigger": "en cuanto + pasado",
+      "explanation": "en cuanto + indicativo: acción pasada"
+    },
+    {
+      "id": "temporales-027",
+      "sentence": "Llamadme tan pronto como ___ al aeropuerto.",
+      "hint": "llegar",
+      "answers": [
+        "lleguéis"
+      ],
+      "trigger": "tan pronto como + futuro",
+      "explanation": "tan pronto como + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-028",
+      "sentence": "Podrás volver al trabajo después de que el médico te ___ el alta.",
+      "hint": "dar",
+      "answers": [
+        "dé"
+      ],
+      "trigger": "después de que + futuro",
+      "explanation": "después de que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-029",
+      "sentence": "Una vez que ___ las maletas, bajad a desayunar.",
+      "hint": "hacer",
+      "answers": [
+        "hagáis"
+      ],
+      "trigger": "una vez que + futuro",
+      "explanation": "una vez que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-030",
+      "sentence": "Cuando ___ los resultados, me los enseñas.",
+      "hint": "recibir, tú",
+      "answers": [
+        "recibas"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-031",
+      "sentence": "Mientras ___ en Londres, trabajé de camarera en un pub.",
+      "hint": "vivir, yo",
+      "answers": [
+        "vivía",
+        "viví"
+      ],
+      "trigger": "mientras + pasado",
+      "explanation": "mientras + indicativo: acción pasada"
+    },
+    {
+      "id": "temporales-032",
+      "sentence": "Cuando ___ el verano, iremos a Asturias.",
+      "hint": "llegar",
+      "answers": [
+        "llegue"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-033",
+      "sentence": "Mañana, cuando ___ de clase, ¿vamos al cine?",
+      "hint": "salir, nosotros",
+      "answers": [
+        "salgamos"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-034",
+      "sentence": "No vamos a cenar hasta que ___ papá.",
+      "hint": "volver",
+      "answers": [
+        "vuelva"
+      ],
+      "trigger": "hasta que + futuro",
+      "explanation": "hasta que + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-035",
+      "sentence": "Cuando ___ las obras del piso, os invitaremos a cenar.",
+      "hint": "terminar",
+      "answers": [
+        "terminen"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-036",
+      "sentence": "Cuando ___ la hora de irnos, os aviso.",
+      "hint": "ser",
+      "answers": [
+        "sea"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-037",
+      "sentence": "En cuanto ___ algo del hospital, te lo digo.",
+      "hint": "saber, yo",
+      "answers": [
+        "sepa"
+      ],
+      "trigger": "en cuanto + futuro",
+      "explanation": "en cuanto + subjuntivo: acción futura → subjuntivo"
+    },
+    {
+      "id": "temporales-038",
+      "sentence": "Avisadme antes de que ___ los billetes, que quiero ir yo también.",
+      "hint": "comprar, vosotros",
+      "answers": [
+        "compréis"
+      ],
+      "trigger": "antes de que",
+      "explanation": "antes de que + subjuntivo, siempre"
+    },
+    {
+      "id": "temporales-039",
+      "sentence": "Cuando ___ a sus padres en el aeropuerto, Lucía se echó a llorar.",
+      "hint": "ver",
+      "answers": [
+        "vio"
+      ],
+      "trigger": "cuando + pasado",
+      "explanation": "cuando + indicativo: acción pasada"
+    },
+    {
+      "id": "temporales-040",
+      "sentence": "¿Qué vas a hacer cuando te ___?",
+      "hint": "jubilarse",
+      "answers": [
+        "jubiles"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción futura → subjuntivo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "temporales-t001",
+      "en": "Call me when you get home.",
+      "answers": [
+        "llámame cuando llegues a casa",
+        "cuando llegues a casa llámame",
+        "llámeme cuando llegue a casa",
+        "llamadme cuando lleguéis a casa",
+        "llámenme cuando lleguen a casa"
+      ],
+      "forms": [
+        "llegues",
+        "llegue",
+        "lleguéis",
+        "lleguen"
+      ],
+      "hints": [
+        {
+          "word": "get home",
+          "es": "llegar a casa"
+        }
+      ],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t002",
+      "en": "When I was a child, I lived in Bilbao.",
+      "answers": [
+        "cuando era niño vivía en bilbao",
+        "cuando era niña vivía en bilbao",
+        "cuando era pequeño vivía en bilbao",
+        "cuando era pequeña vivía en bilbao"
+      ],
+      "forms": [
+        "era"
+      ],
+      "hints": [],
+      "focus": "cuando + indicativo (acción pasada)"
+    },
+    {
+      "id": "temporales-t003",
+      "en": "As soon as I know something, I'll tell you.",
+      "answers": [
+        "en cuanto sepa algo te lo diré",
+        "en cuanto sepa algo te lo digo",
+        "en cuanto sepa algo te avisaré",
+        "en cuanto sepa algo te aviso",
+        "tan pronto como sepa algo te lo diré",
+        "tan pronto como sepa algo te lo digo",
+        "tan pronto como sepa algo te avisaré",
+        "tan pronto como sepa algo te aviso",
+        "en cuanto sepa algo se lo diré",
+        "en cuanto sepa algo os lo diré"
+      ],
+      "forms": [
+        "sepa"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "saber"
+        }
+      ],
+      "focus": "en cuanto / tan pronto como + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t004",
+      "en": "We'll wait here until the rain stops.",
+      "answers": [
+        "esperaremos aquí hasta que pare de llover",
+        "esperaremos aquí hasta que deje de llover",
+        "esperaremos aquí hasta que pare la lluvia",
+        "vamos a esperar aquí hasta que pare de llover",
+        "vamos a esperar aquí hasta que deje de llover",
+        "vamos a esperar aquí hasta que pare la lluvia",
+        "esperamos aquí hasta que pare de llover",
+        "esperamos aquí hasta que deje de llover",
+        "esperamos aquí hasta que pare la lluvia"
+      ],
+      "forms": [
+        "pare",
+        "deje"
+      ],
+      "hints": [
+        {
+          "word": "stops",
+          "es": "parar / dejar de"
+        }
+      ],
+      "focus": "hasta que + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t005",
+      "en": "Every time I go to Paris, I visit the Louvre.",
+      "answers": [
+        "siempre que voy a parís visito el louvre",
+        "cada vez que voy a parís visito el louvre",
+        "siempre que voy a parís voy al louvre",
+        "cada vez que voy a parís voy al louvre"
+      ],
+      "forms": [
+        "voy"
+      ],
+      "hints": [],
+      "focus": "siempre que = cada vez que + indicativo (habitual)"
+    },
+    {
+      "id": "temporales-t006",
+      "en": "While you live here, you'll follow my rules.",
+      "answers": [
+        "mientras vivas aquí seguirás mis normas",
+        "mientras vivas aquí vas a seguir mis normas",
+        "mientras vivas en esta casa seguirás mis normas",
+        "mientras vivas aquí cumplirás mis normas",
+        "mientras vivas aquí seguirás mis reglas",
+        "mientras viva aquí seguirá mis normas",
+        "mientras viváis aquí seguiréis mis normas"
+      ],
+      "forms": [
+        "vivas",
+        "viva",
+        "viváis"
+      ],
+      "hints": [
+        {
+          "word": "follow",
+          "es": "seguir / cumplir"
+        },
+        {
+          "word": "rules",
+          "es": "las normas"
+        }
+      ],
+      "focus": "mientras + subjuntivo (futuro: mientras dure)"
+    },
+    {
+      "id": "temporales-t007",
+      "en": "After the guests leave, we'll clean up.",
+      "answers": [
+        "después de que se vayan los invitados recogeremos",
+        "después de que se vayan los invitados vamos a recoger",
+        "después de que se vayan los invitados limpiaremos",
+        "después de que los invitados se vayan recogeremos",
+        "después de que los invitados se vayan vamos a recoger",
+        "después de que los invitados se vayan limpiaremos",
+        "cuando se vayan los invitados recogeremos",
+        "cuando se vayan los invitados vamos a recoger",
+        "cuando se vayan los invitados limpiaremos"
+      ],
+      "forms": [
+        "vayan"
+      ],
+      "hints": [
+        {
+          "word": "guests",
+          "es": "los invitados"
+        },
+        {
+          "word": "leave",
+          "es": "irse"
+        },
+        {
+          "word": "clean up",
+          "es": "recoger"
+        }
+      ],
+      "focus": "después de que + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t008",
+      "en": "When will you come back?",
+      "answers": [
+        "cuándo volverás",
+        "cuándo vas a volver",
+        "cuándo vuelves",
+        "cuándo volverá",
+        "cuándo va a volver",
+        "cuándo vuelve",
+        "cuándo volveréis",
+        "cuándo vais a volver",
+        "cuándo volvéis",
+        "cuándo regresarás"
+      ],
+      "forms": [
+        "volverás",
+        "volver",
+        "vuelves",
+        "volverá",
+        "vuelve",
+        "volveréis",
+        "volvéis",
+        "regresarás"
+      ],
+      "hints": [
+        {
+          "word": "come back",
+          "es": "volver"
+        }
+      ],
+      "focus": "¿cuándo? en preguntas + indicativo"
+    },
+    {
+      "id": "temporales-t009",
+      "en": "I always read before going to sleep.",
+      "answers": [
+        "siempre leo antes de dormir",
+        "siempre leo antes de dormirme",
+        "leo siempre antes de dormir",
+        "siempre leo antes de acostarme"
+      ],
+      "forms": [
+        "dormir",
+        "dormirme",
+        "acostarme"
+      ],
+      "hints": [
+        {
+          "word": "going to sleep",
+          "es": "dormir(se)"
+        }
+      ],
+      "focus": "mismo sujeto: antes de + infinitivo"
+    },
+    {
+      "id": "temporales-t010",
+      "en": "We'll go out as soon as the kids fall asleep.",
+      "answers": [
+        "saldremos en cuanto se duerman los niños",
+        "saldremos en cuanto los niños se duerman",
+        "saldremos tan pronto como se duerman los niños",
+        "saldremos tan pronto como los niños se duerman",
+        "vamos a salir en cuanto se duerman los niños",
+        "vamos a salir en cuanto los niños se duerman",
+        "vamos a salir tan pronto como se duerman los niños",
+        "vamos a salir tan pronto como los niños se duerman"
+      ],
+      "forms": [
+        "duerman"
+      ],
+      "hints": [
+        {
+          "word": "fall asleep",
+          "es": "dormirse"
+        }
+      ],
+      "focus": "en cuanto + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t011",
+      "en": "When I arrived, everyone had already left.",
+      "answers": [
+        "cuando llegué todos se habían ido ya",
+        "cuando llegué ya se habían ido todos",
+        "cuando llegué todos ya se habían ido",
+        "cuando llegué todo el mundo se había ido ya",
+        "cuando llegué ya se había ido todo el mundo",
+        "cuando llegué ya se habían marchado todos"
+      ],
+      "forms": [
+        "llegué"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "irse"
+        }
+      ],
+      "focus": "cuando + indicativo (acción pasada)"
+    },
+    {
+      "id": "temporales-t012",
+      "en": "Don't touch anything until I come back.",
+      "answers": [
+        "no toques nada hasta que vuelva",
+        "no toques nada hasta que yo vuelva",
+        "no toques nada hasta que regrese",
+        "no toque nada hasta que vuelva",
+        "no toquéis nada hasta que vuelva",
+        "no toquen nada hasta que vuelva"
+      ],
+      "forms": [
+        "vuelva",
+        "regrese"
+      ],
+      "hints": [
+        {
+          "word": "come back",
+          "es": "volver"
+        }
+      ],
+      "focus": "hasta que + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t013",
+      "en": "Once you have the keys, you can move in.",
+      "answers": [
+        "una vez que tengas las llaves podrás mudarte",
+        "una vez que tengas las llaves puedes mudarte",
+        "una vez que tengas las llaves te podrás mudar",
+        "cuando tengas las llaves podrás mudarte",
+        "cuando tengas las llaves puedes mudarte",
+        "cuando tengas las llaves te podrás mudar",
+        "en cuanto tengas las llaves podrás mudarte",
+        "en cuanto tengas las llaves puedes mudarte",
+        "en cuanto tengas las llaves te podrás mudar"
+      ],
+      "forms": [
+        "tengas"
+      ],
+      "hints": [
+        {
+          "word": "keys",
+          "es": "las llaves"
+        },
+        {
+          "word": "move in",
+          "es": "mudarse"
+        }
+      ],
+      "focus": "una vez que / cuando + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t014",
+      "en": "I'll call you as soon as I land.",
+      "answers": [
+        "te llamaré en cuanto aterrice",
+        "te llamaré tan pronto como aterrice",
+        "te llamo en cuanto aterrice",
+        "te llamo tan pronto como aterrice",
+        "le llamaré en cuanto aterrice",
+        "os llamaré en cuanto aterrice"
+      ],
+      "forms": [
+        "aterrice"
+      ],
+      "hints": [
+        {
+          "word": "land",
+          "es": "aterrizar"
+        }
+      ],
+      "focus": "en cuanto / tan pronto como + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t015",
+      "en": "What will you do when you finish university?",
+      "answers": [
+        "qué harás cuando termines la universidad",
+        "qué harás cuando termines la carrera",
+        "qué harás cuando acabes la universidad",
+        "qué harás cuando acabes la carrera",
+        "qué vas a hacer cuando termines la universidad",
+        "qué vas a hacer cuando termines la carrera",
+        "qué vas a hacer cuando acabes la universidad",
+        "qué vas a hacer cuando acabes la carrera"
+      ],
+      "forms": [
+        "termines",
+        "acabes"
+      ],
+      "hints": [
+        {
+          "word": "finish",
+          "es": "terminar / acabar"
+        }
+      ],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t016",
+      "en": "I'll tell you everything when we see each other.",
+      "answers": [
+        "te lo contaré todo cuando nos veamos",
+        "te lo cuento todo cuando nos veamos",
+        "ya te lo contaré todo cuando nos veamos",
+        "cuando nos veamos te lo contaré todo",
+        "te lo voy a contar todo cuando nos veamos",
+        "se lo contaré todo cuando nos veamos",
+        "os lo contaré todo cuando nos veamos"
+      ],
+      "forms": [
+        "veamos"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "contar"
+        },
+        {
+          "word": "see each other",
+          "es": "verse"
+        }
+      ],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t017",
+      "en": "Let's have dinner before the film starts.",
+      "answers": [
+        "cenemos antes de que empiece la película",
+        "cenemos antes de que la película empiece",
+        "cenemos antes de que comience la película",
+        "vamos a cenar antes de que empiece la película",
+        "vamos a cenar antes de que la película empiece",
+        "vamos a cenar antes de que comience la película"
+      ],
+      "forms": [
+        "empiece",
+        "comience"
+      ],
+      "hints": [
+        {
+          "word": "have dinner",
+          "es": "cenar"
+        },
+        {
+          "word": "starts",
+          "es": "empezar"
+        }
+      ],
+      "focus": "antes de que + subjuntivo (siempre)"
+    },
+    {
+      "id": "temporales-t018",
+      "en": "After eating, we went for a walk on the beach.",
+      "answers": [
+        "después de comer fuimos a dar un paseo por la playa",
+        "después de comer dimos un paseo por la playa",
+        "después de comer paseamos por la playa",
+        "después de comer fuimos a pasear por la playa"
+      ],
+      "forms": [
+        "comer"
+      ],
+      "hints": [
+        {
+          "word": "went for a walk",
+          "es": "dar un paseo"
+        }
+      ],
+      "focus": "mismo sujeto: después de + infinitivo"
+    },
+    {
+      "id": "temporales-t019",
+      "en": "Give him my regards when you see him.",
+      "answers": [
+        "dale recuerdos de mi parte cuando lo veas",
+        "dale recuerdos cuando lo veas",
+        "dale recuerdos de mi parte cuando le veas",
+        "cuando lo veas dale recuerdos de mi parte",
+        "dele recuerdos de mi parte cuando lo vea",
+        "dadle recuerdos de mi parte cuando lo veáis"
+      ],
+      "forms": [
+        "veas",
+        "vea",
+        "veáis"
+      ],
+      "hints": [
+        {
+          "word": "Give him my regards",
+          "es": "dar recuerdos"
+        }
+      ],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t020",
+      "en": "When it's warmer, we'll eat on the terrace.",
+      "answers": [
+        "cuando haga más calor comeremos en la terraza",
+        "cuando haga más calor vamos a comer en la terraza",
+        "comeremos en la terraza cuando haga más calor",
+        "vamos a comer en la terraza cuando haga más calor"
+      ],
+      "forms": [
+        "haga"
+      ],
+      "hints": [],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t021",
+      "en": "I'll keep working here until I find something better.",
+      "answers": [
+        "seguiré trabajando aquí hasta que encuentre algo mejor",
+        "voy a seguir trabajando aquí hasta que encuentre algo mejor",
+        "seguiré trabajando aquí hasta encontrar algo mejor",
+        "voy a seguir trabajando aquí hasta encontrar algo mejor"
+      ],
+      "forms": [
+        "encuentre",
+        "encontrar"
+      ],
+      "hints": [
+        {
+          "word": "keep",
+          "es": "seguir"
+        },
+        {
+          "word": "find",
+          "es": "encontrar"
+        }
+      ],
+      "focus": "hasta que + subjuntivo (futuro) / hasta + infinitivo"
+    },
+    {
+      "id": "temporales-t022",
+      "en": "When you're ready, let me know.",
+      "answers": [
+        "cuando estés listo avísame",
+        "cuando estés lista avísame",
+        "avísame cuando estés listo",
+        "avísame cuando estés lista",
+        "cuando estés listo dímelo",
+        "cuando esté listo avíseme",
+        "cuando esté lista avíseme",
+        "cuando estéis listos avisadme"
+      ],
+      "forms": [
+        "estés",
+        "esté",
+        "estéis"
+      ],
+      "hints": [
+        {
+          "word": "let me know",
+          "es": "avisar"
+        }
+      ],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t023",
+      "en": "Let me know as soon as they send you the tickets.",
+      "answers": [
+        "avísame en cuanto te manden las entradas",
+        "avísame en cuanto te envíen las entradas",
+        "avísame tan pronto como te manden las entradas",
+        "avísame tan pronto como te envíen las entradas",
+        "avíseme en cuanto le manden las entradas",
+        "avisadme en cuanto os manden las entradas"
+      ],
+      "forms": [
+        "manden",
+        "envíen"
+      ],
+      "hints": [
+        {
+          "word": "Let me know",
+          "es": "avisar"
+        },
+        {
+          "word": "send",
+          "es": "mandar / enviar"
+        },
+        {
+          "word": "tickets",
+          "es": "las entradas"
+        }
+      ],
+      "focus": "en cuanto + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t024",
+      "en": "We'll talk about it when we have more time.",
+      "answers": [
+        "lo hablaremos cuando tengamos más tiempo",
+        "hablaremos de ello cuando tengamos más tiempo",
+        "ya lo hablaremos cuando tengamos más tiempo",
+        "hablaremos de eso cuando tengamos más tiempo",
+        "vamos a hablarlo cuando tengamos más tiempo",
+        "lo hablamos cuando tengamos más tiempo"
+      ],
+      "forms": [
+        "tengamos"
+      ],
+      "hints": [],
+      "focus": "cuando + subjuntivo (acción futura)"
+    },
+    {
+      "id": "temporales-t025",
+      "en": "When I got home, I found the door open.",
+      "answers": [
+        "al llegar a casa me encontré la puerta abierta",
+        "al llegar a casa encontré la puerta abierta",
+        "cuando llegué a casa me encontré la puerta abierta",
+        "cuando llegué a casa encontré la puerta abierta",
+        "al llegar a casa vi que la puerta estaba abierta"
+      ],
+      "forms": [
+        "llegar",
+        "llegué"
+      ],
+      "hints": [
+        {
+          "word": "found",
+          "es": "encontrar(se)"
+        }
+      ],
+      "focus": "al + infinitivo = cuando (acción pasada)"
+    },
+    {
+      "id": "temporales-t026",
+      "en": "Stay in bed until the fever goes down.",
+      "answers": [
+        "quédate en la cama hasta que te baje la fiebre",
+        "quédate en la cama hasta que baje la fiebre",
+        "quédate en la cama hasta que se te pase la fiebre",
+        "quédese en la cama hasta que le baje la fiebre",
+        "quédese en la cama hasta que baje la fiebre",
+        "quedaos en la cama hasta que os baje la fiebre"
+      ],
+      "forms": [
+        "baje",
+        "pase"
+      ],
+      "hints": [
+        {
+          "word": "fever",
+          "es": "la fiebre"
+        },
+        {
+          "word": "goes down",
+          "es": "bajar"
+        }
+      ],
+      "focus": "hasta que + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t027",
+      "en": "Every time we meet, we argue.",
+      "answers": [
+        "siempre que nos vemos discutimos",
+        "cada vez que nos vemos discutimos",
+        "siempre que quedamos discutimos",
+        "cada vez que quedamos discutimos",
+        "siempre que nos encontramos discutimos"
+      ],
+      "forms": [
+        "vemos",
+        "quedamos",
+        "encontramos"
+      ],
+      "hints": [
+        {
+          "word": "meet",
+          "es": "verse / quedar"
+        },
+        {
+          "word": "argue",
+          "es": "discutir"
+        }
+      ],
+      "focus": "siempre que = cada vez que + indicativo (habitual)"
+    },
+    {
+      "id": "temporales-t028",
+      "en": "Before you leave, give me your new address.",
+      "answers": [
+        "antes de irte dame tu nueva dirección",
+        "dame tu nueva dirección antes de irte",
+        "antes de marcharte dame tu nueva dirección",
+        "antes de que te vayas dame tu nueva dirección",
+        "dame tu nueva dirección antes de que te vayas",
+        "antes de irse deme su nueva dirección",
+        "antes de iros dadme vuestra nueva dirección"
+      ],
+      "forms": [
+        "irte",
+        "marcharte",
+        "vayas",
+        "irse",
+        "iros"
+      ],
+      "hints": [
+        {
+          "word": "address",
+          "es": "la dirección"
+        }
+      ],
+      "focus": "mismo sujeto: antes de + infinitivo"
+    },
+    {
+      "id": "temporales-t029",
+      "en": "I'm going to save until I can buy a flat.",
+      "answers": [
+        "voy a ahorrar hasta que pueda comprarme un piso",
+        "voy a ahorrar hasta que me pueda comprar un piso",
+        "voy a ahorrar hasta que pueda comprar un piso",
+        "ahorraré hasta que pueda comprarme un piso",
+        "ahorraré hasta que me pueda comprar un piso",
+        "ahorraré hasta que pueda comprar un piso"
+      ],
+      "forms": [
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "save",
+          "es": "ahorrar"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "hasta que + subjuntivo (futuro)"
+    },
+    {
+      "id": "temporales-t030",
+      "en": "While you're cooking, I'll set the table.",
+      "answers": [
+        "mientras cocinas pongo la mesa",
+        "mientras cocinas yo pongo la mesa",
+        "mientras tú cocinas yo pongo la mesa",
+        "mientras cocinas voy poniendo la mesa",
+        "mientras cocinas pondré la mesa",
+        "mientras usted cocina yo pongo la mesa",
+        "mientras cocináis pongo la mesa"
+      ],
+      "forms": [
+        "cocinas",
+        "cocina",
+        "cocináis"
+      ],
+      "hints": [
+        {
+          "word": "set the table",
+          "es": "poner la mesa"
+        }
+      ],
+      "focus": "mientras + indicativo (acción simultánea en curso)"
+    }
+  ],
+  "video": {
+    "src": "video/temporales.mp4",
+    "captions": "video/temporales.vtt",
+    "poster": "video/temporales-poster.png"
+  }
+}

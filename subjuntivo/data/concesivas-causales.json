@@ -1,0 +1,1252 @@
+{
+  "id": "concesivas-causales",
+  "title": "Aunque, por mucho que, no porque…",
+  "description": "Oraciones concesivas y causales: aunque con indicativo o subjuntivo, por mucho que, no porque, como + subjuntivo y de ahí que.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo#a-conjunciones-que-admiten-subjuntivo",
+  "rules": [
+    {
+      "title": "aunque / a pesar de que: indicativo o subjuntivo",
+      "intro": "El modo depende de cómo presenta el hablante la información.",
+      "items": [
+        {
+          "rule": "**aunque** + indicativo: un hecho real que el hablante afirma o comunica",
+          "examples": [
+            "Aunque **llueve**, salgo a correr.",
+            "Aunque **vive** en Madrid, no conoce el Prado."
+          ]
+        },
+        {
+          "rule": "**aunque** + subjuntivo: una hipótesis, algo que no sabemos aún (= even if)",
+          "examples": [
+            "Aunque **llueva** mañana, saldremos."
+          ]
+        },
+        {
+          "rule": "**aunque** + subjuntivo: un hecho conocido que no nos importa",
+          "examples": [
+            "—Es carísimo. —Ya, pero aunque **sea** caro, me lo compro."
+          ]
+        },
+        {
+          "rule": "**a pesar de que** funciona igual que aunque",
+          "examples": [
+            "A pesar de que **está** cansada, sigue trabajando."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "por mucho que / por más que",
+      "items": [
+        {
+          "rule": "**por mucho que / por más que** + subjuntivo: no importa cuánto",
+          "examples": [
+            "Por mucho que **insistas**, no voy a ir.",
+            "Por más que **corráis**, no llegáis al tren."
+          ]
+        },
+        {
+          "rule": "**por mucho / más** + sustantivo + **que** + subjuntivo",
+          "examples": [
+            "Por mucho dinero que **ganes**, no serás más feliz."
+          ]
+        },
+        {
+          "rule": "Con un hecho real y repetido también se usa el indicativo",
+          "examples": [
+            "Por más que lo **intento**, no consigo dejar de fumar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Causa: porque, ya que, puesto que, como",
+      "items": [
+        {
+          "rule": "**porque / ya que / puesto que** + indicativo: la causa es un hecho",
+          "examples": [
+            "No voy porque **tengo** un examen.",
+            "Ya que **estás** aquí, ayúdame."
+          ]
+        },
+        {
+          "rule": "**como** causal va al principio de la frase + indicativo",
+          "examples": [
+            "Como **llegaste** tarde, empezamos sin ti.",
+            "Como no **hay** leche, bajo al súper."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "no porque… sino porque / no es que… es que",
+      "items": [
+        {
+          "rule": "**no porque** + subjuntivo: la causa que se niega",
+          "examples": [
+            "Lo hago no porque **quiera**, sino porque **tengo** que hacerlo."
+          ]
+        },
+        {
+          "rule": "**sino porque** + indicativo: la causa real",
+          "examples": [
+            "Te llamo no porque **necesite** nada, sino porque te **echo** de menos."
+          ]
+        },
+        {
+          "rule": "**no es que** + subjuntivo, **es que** + indicativo",
+          "examples": [
+            "No es que no **quiera**, es que no **puedo**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "como + subjuntivo: amenaza o advertencia",
+      "items": [
+        {
+          "rule": "**como** + subjuntivo al principio: amenaza o condición (= si + indicativo)",
+          "examples": [
+            "Como **llegues** tarde otra vez, me enfado.",
+            "Como se lo **digas** a alguien, te mato."
+          ]
+        },
+        {
+          "rule": "Compara: **como** + indicativo = causa",
+          "examples": [
+            "Como **llegaste** tarde, empezamos sin ti."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "de ahí que + subjuntivo",
+      "items": [
+        {
+          "rule": "**de ahí que** + subjuntivo: presenta una consecuencia ya conocida",
+          "examples": [
+            "Ha llovido mucho; de ahí que el río **esté** tan alto."
+          ]
+        },
+        {
+          "rule": "Compara: **por eso / así que** + indicativo",
+          "examples": [
+            "Ha llovido mucho; por eso el río **está** tan alto."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "concesivas-causales-001",
+      "sentence": "Aunque mañana ___, iremos de excursión a la sierra.",
+      "hint": "llover",
+      "answers": [
+        "llueva"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: no sabemos si lloverá"
+    },
+    {
+      "id": "concesivas-causales-002",
+      "sentence": "—Este piso es muy pequeño. —Ya, pero aunque ___ pequeño, me encanta la luz que tiene.",
+      "hint": "ser",
+      "answers": [
+        "sea"
+      ],
+      "trigger": "aunque + hecho sin importancia",
+      "explanation": "aunque + subjuntivo: hecho conocido que no importa"
+    },
+    {
+      "id": "concesivas-causales-003",
+      "sentence": "No sé si lo sabías, pero aunque Pedro ___ en Madrid desde hace diez años, todavía no conoce el Prado.",
+      "hint": "vivir",
+      "answers": [
+        "vive"
+      ],
+      "trigger": "aunque + hecho comunicado",
+      "explanation": "aunque + indicativo: informo de un hecho real"
+    },
+    {
+      "id": "concesivas-causales-004",
+      "sentence": "Por mucho que ___, no vas a convencerme de que vaya a esa boda.",
+      "hint": "insistir, tú",
+      "answers": [
+        "insistas"
+      ],
+      "trigger": "por mucho que",
+      "explanation": "por mucho que + subjuntivo: no importa cuánto"
+    },
+    {
+      "id": "concesivas-causales-005",
+      "sentence": "Por más que ___, no vais a llegar al tren de las ocho.",
+      "hint": "correr, vosotros",
+      "answers": [
+        "corráis"
+      ],
+      "trigger": "por más que",
+      "explanation": "por más que + subjuntivo: no importa cuánto"
+    },
+    {
+      "id": "concesivas-causales-006",
+      "sentence": "Por mucho dinero que ___, no podrás comprar la felicidad.",
+      "hint": "ganar, tú",
+      "answers": [
+        "ganes"
+      ],
+      "trigger": "por mucho + sustantivo + que",
+      "explanation": "por mucho dinero que + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-007",
+      "sentence": "Aunque ___ la verdad, nadie te va a creer.",
+      "hint": "decir, tú",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: hipótesis (even if)"
+    },
+    {
+      "id": "concesivas-causales-008",
+      "sentence": "Fíjate: aunque Lucía ___ médica, nunca va al médico cuando se pone enferma.",
+      "hint": "ser",
+      "answers": [
+        "es"
+      ],
+      "trigger": "aunque + hecho comunicado",
+      "explanation": "aunque + indicativo: hecho real que se comunica"
+    },
+    {
+      "id": "concesivas-causales-009",
+      "sentence": "No voy a la cena porque ___ un examen mañana a primera hora.",
+      "hint": "tener, yo",
+      "answers": [
+        "tengo"
+      ],
+      "trigger": "porque",
+      "explanation": "porque + indicativo: causa real"
+    },
+    {
+      "id": "concesivas-causales-010",
+      "sentence": "Como no ___ leche en la nevera, voy a bajar un momento al súper.",
+      "hint": "haber",
+      "answers": [
+        "hay"
+      ],
+      "trigger": "como causal",
+      "explanation": "como + indicativo al principio: causa"
+    },
+    {
+      "id": "concesivas-causales-011",
+      "sentence": "Como ___ tarde otra vez, te quedas sin cena.",
+      "hint": "llegar, tú",
+      "answers": [
+        "llegues"
+      ],
+      "trigger": "como + amenaza",
+      "explanation": "como + subjuntivo: amenaza (= si llegas tarde)"
+    },
+    {
+      "id": "concesivas-causales-012",
+      "sentence": "Como ___ a tocar mi ordenador, se lo digo a mamá.",
+      "hint": "volver, tú",
+      "answers": [
+        "vuelvas"
+      ],
+      "trigger": "como + amenaza",
+      "explanation": "como + subjuntivo: amenaza o advertencia"
+    },
+    {
+      "id": "concesivas-causales-013",
+      "sentence": "Estudio Derecho no porque me ___, sino porque mis padres insisten.",
+      "hint": "gustar",
+      "answers": [
+        "guste"
+      ],
+      "trigger": "no porque",
+      "explanation": "no porque + subjuntivo: causa negada"
+    },
+    {
+      "id": "concesivas-causales-014",
+      "sentence": "Os ayudo no porque ___ que hacerlo, sino porque me apetece.",
+      "hint": "tener, yo",
+      "answers": [
+        "tenga"
+      ],
+      "trigger": "no porque",
+      "explanation": "no porque + subjuntivo: causa negada"
+    },
+    {
+      "id": "concesivas-causales-015",
+      "sentence": "No es que no ___ ir, es que no podemos permitírnoslo.",
+      "hint": "querer, nosotros",
+      "answers": [
+        "queramos"
+      ],
+      "trigger": "no es que",
+      "explanation": "no es que + subjuntivo: se niega la causa"
+    },
+    {
+      "id": "concesivas-causales-016",
+      "sentence": "El jefe está de vacaciones; de ahí que nadie ___ decidir nada esta semana.",
+      "hint": "poder",
+      "answers": [
+        "pueda"
+      ],
+      "trigger": "de ahí que",
+      "explanation": "de ahí que + subjuntivo: consecuencia"
+    },
+    {
+      "id": "concesivas-causales-017",
+      "sentence": "Ha llovido muchísimo este invierno; de ahí que los embalses ___ llenos.",
+      "hint": "estar",
+      "answers": [
+        "estén"
+      ],
+      "trigger": "de ahí que",
+      "explanation": "de ahí que + subjuntivo: consecuencia"
+    },
+    {
+      "id": "concesivas-causales-018",
+      "sentence": "Ya que ___ aquí, ¿me ayudas a mover el sofá?",
+      "hint": "estar, tú",
+      "answers": [
+        "estás"
+      ],
+      "trigger": "ya que",
+      "explanation": "ya que + indicativo: causa conocida"
+    },
+    {
+      "id": "concesivas-causales-019",
+      "sentence": "Puesto que nadie ___ la respuesta, pasamos a la siguiente pregunta.",
+      "hint": "saber",
+      "answers": [
+        "sabe"
+      ],
+      "trigger": "puesto que",
+      "explanation": "puesto que + indicativo: causa"
+    },
+    {
+      "id": "concesivas-causales-020",
+      "sentence": "Aunque me lo ___, no me lo creo.",
+      "hint": "jurar, tú",
+      "answers": [
+        "jures"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: incluso si lo haces"
+    },
+    {
+      "id": "concesivas-causales-021",
+      "sentence": "Aunque ___ frío el sábado, la boda será en el jardín.",
+      "hint": "hacer",
+      "answers": [
+        "haga"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: futuro no sabido"
+    },
+    {
+      "id": "concesivas-causales-022",
+      "sentence": "Por más que se lo ___, mi abuela nunca va a entender cómo funciona el móvil.",
+      "hint": "explicar, nosotros",
+      "answers": [
+        "expliquemos"
+      ],
+      "trigger": "por más que",
+      "explanation": "por más que + subjuntivo: no importa cuánto"
+    },
+    {
+      "id": "concesivas-causales-023",
+      "sentence": "A pesar de que ___ muy cansada, Elena sigue en la oficina terminando el informe.",
+      "hint": "estar",
+      "answers": [
+        "está"
+      ],
+      "trigger": "a pesar de que + hecho",
+      "explanation": "a pesar de que + indicativo: hecho real"
+    },
+    {
+      "id": "concesivas-causales-024",
+      "sentence": "Aunque ___ muy tarde, llamad al timbre, que estaremos despiertos.",
+      "hint": "venir, vosotros",
+      "answers": [
+        "vengáis"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: hipótesis"
+    },
+    {
+      "id": "concesivas-causales-025",
+      "sentence": "Por mucho que ___, mi hermano siempre se levanta cansado.",
+      "hint": "dormir, él",
+      "answers": [
+        "duerma",
+        "duerme"
+      ],
+      "trigger": "por mucho que",
+      "explanation": "por mucho que + subjuntivo; indicativo posible: hecho habitual"
+    },
+    {
+      "id": "concesivas-causales-026",
+      "sentence": "Como ___ una palabra de esto a alguien, no te vuelvo a contar nada.",
+      "hint": "decir, tú",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "como + amenaza",
+      "explanation": "como + subjuntivo: amenaza"
+    },
+    {
+      "id": "concesivas-causales-027",
+      "sentence": "Como ayer ___ sin paraguas, hoy estoy resfriado.",
+      "hint": "salir, yo",
+      "answers": [
+        "salí"
+      ],
+      "trigger": "como causal",
+      "explanation": "como + indicativo: causa real"
+    },
+    {
+      "id": "concesivas-causales-028",
+      "sentence": "No lo digo porque ___ celoso, sino porque me preocupo por ti.",
+      "hint": "estar, yo",
+      "answers": [
+        "esté"
+      ],
+      "trigger": "no porque",
+      "explanation": "no porque + subjuntivo, sino porque + indicativo"
+    },
+    {
+      "id": "concesivas-causales-029",
+      "sentence": "Te llamo no porque ___ nada, sino porque hace mucho que no hablamos.",
+      "hint": "necesitar, yo",
+      "answers": [
+        "necesite"
+      ],
+      "trigger": "no porque",
+      "explanation": "no porque + subjuntivo: causa negada"
+    },
+    {
+      "id": "concesivas-causales-030",
+      "sentence": "Mañana hay huelga de metro; de ahí que mucha gente ___ al trabajo en bici.",
+      "hint": "ir",
+      "answers": [
+        "vaya"
+      ],
+      "trigger": "de ahí que",
+      "explanation": "de ahí que + subjuntivo: consecuencia"
+    },
+    {
+      "id": "concesivas-causales-031",
+      "sentence": "Aunque mis amigos se ___ de mí, pienso presentarme al concurso de talentos.",
+      "hint": "reír",
+      "answers": [
+        "rían"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: aunque ocurra, no importa"
+    },
+    {
+      "id": "concesivas-causales-032",
+      "sentence": "Por mucho que ___ la calefacción, este salón nunca se calienta.",
+      "hint": "poner, tú",
+      "answers": [
+        "pongas"
+      ],
+      "trigger": "por mucho que",
+      "explanation": "por mucho que + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-033",
+      "sentence": "Aunque ___ la respuesta, dejad que conteste Pablo.",
+      "hint": "saber, vosotros",
+      "answers": [
+        "sepáis"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: incluso si la sabéis"
+    },
+    {
+      "id": "concesivas-causales-034",
+      "sentence": "Me quedo en casa este finde, ya que no ___ nada interesante en el cine.",
+      "hint": "haber",
+      "answers": [
+        "hay"
+      ],
+      "trigger": "ya que",
+      "explanation": "ya que + indicativo: causa"
+    },
+    {
+      "id": "concesivas-causales-035",
+      "sentence": "Aunque ellos ___ el vino, compraremos un par de botellas más por si acaso.",
+      "hint": "traer",
+      "answers": [
+        "traigan"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: incluso si lo traen"
+    },
+    {
+      "id": "concesivas-causales-036",
+      "sentence": "Aunque ___ en el puerto, el autobús saldrá a su hora.",
+      "hint": "nevar",
+      "answers": [
+        "nieve"
+      ],
+      "trigger": "aunque + hipótesis",
+      "explanation": "aunque + subjuntivo: hipótesis"
+    },
+    {
+      "id": "concesivas-causales-037",
+      "sentence": "Por más que lo ___, no consigo dejar de fumar.",
+      "hint": "intentar, yo",
+      "answers": [
+        "intento",
+        "intente"
+      ],
+      "trigger": "por más que + hecho real",
+      "explanation": "hecho real y repetido: indicativo (subjuntivo también posible)"
+    },
+    {
+      "id": "concesivas-causales-038",
+      "sentence": "Como no ___ a nadie en esta ciudad, vamos a apuntarnos a un intercambio de idiomas.",
+      "hint": "conocer, nosotros",
+      "answers": [
+        "conocemos"
+      ],
+      "trigger": "como causal",
+      "explanation": "como + indicativo al principio: causa"
+    },
+    {
+      "id": "concesivas-causales-039",
+      "sentence": "El vuelo sale a las seis de la mañana; de ahí que ___ que levantarnos a las tres.",
+      "hint": "tener, nosotros",
+      "answers": [
+        "tengamos"
+      ],
+      "trigger": "de ahí que",
+      "explanation": "de ahí que + subjuntivo: consecuencia"
+    },
+    {
+      "id": "concesivas-causales-040",
+      "sentence": "Como no me ___ la contraseña antes del viernes, cierro la cuenta.",
+      "hint": "dar, vosotros",
+      "answers": [
+        "deis"
+      ],
+      "trigger": "como + amenaza",
+      "explanation": "como + subjuntivo: advertencia (= si no me la dais)"
+    }
+  ],
+  "translations": [
+    {
+      "id": "concesivas-causales-t001",
+      "en": "Even if it rains tomorrow, we'll go to the beach.",
+      "answers": [
+        "aunque llueva mañana iremos a la playa",
+        "aunque llueva mañana vamos a ir a la playa",
+        "aunque mañana llueva iremos a la playa",
+        "aunque mañana llueva vamos a ir a la playa",
+        "iremos a la playa aunque llueva mañana",
+        "vamos a ir a la playa aunque llueva mañana"
+      ],
+      "forms": [
+        "llueva"
+      ],
+      "hints": [
+        {
+          "word": "rains",
+          "es": "llover"
+        },
+        {
+          "word": "beach",
+          "es": "la playa"
+        }
+      ],
+      "focus": "aunque + subjuntivo: hipótesis (even if)"
+    },
+    {
+      "id": "concesivas-causales-t002",
+      "en": "Although it's raining, the kids are playing outside.",
+      "answers": [
+        "aunque llueve los niños están jugando fuera",
+        "aunque llueve los niños juegan fuera",
+        "aunque está lloviendo los niños están jugando fuera",
+        "aunque está lloviendo los niños juegan fuera",
+        "a pesar de que llueve los niños están jugando fuera",
+        "a pesar de que llueve los niños juegan fuera",
+        "a pesar de que está lloviendo los niños están jugando fuera",
+        "a pesar de que está lloviendo los niños juegan fuera"
+      ],
+      "forms": [
+        "llueve",
+        "está lloviendo"
+      ],
+      "hints": [
+        {
+          "word": "raining",
+          "es": "llover"
+        }
+      ],
+      "focus": "aunque + indicativo: hecho real"
+    },
+    {
+      "id": "concesivas-causales-t003",
+      "en": "Even if it's expensive, I'm buying it.",
+      "answers": [
+        "aunque sea caro me lo compro",
+        "aunque sea caro lo compro",
+        "aunque sea caro me lo voy a comprar",
+        "aunque sea caro voy a comprármelo",
+        "aunque sea caro lo voy a comprar"
+      ],
+      "forms": [
+        "sea"
+      ],
+      "hints": [
+        {
+          "word": "expensive",
+          "es": "caro"
+        }
+      ],
+      "focus": "aunque + subjuntivo: no importa si es caro"
+    },
+    {
+      "id": "concesivas-causales-t004",
+      "en": "No matter how much you insist, I'm not going.",
+      "answers": [
+        "por mucho que insistas no voy a ir",
+        "por mucho que insistas no iré",
+        "por mucho que insista no voy a ir",
+        "por mucho que insista no iré",
+        "por mucho que insistáis no voy a ir",
+        "por mucho que insistáis no iré",
+        "por más que insistas no voy a ir",
+        "por más que insistas no iré",
+        "por más que insista no voy a ir",
+        "por más que insista no iré",
+        "por más que insistáis no voy a ir",
+        "por más que insistáis no iré"
+      ],
+      "forms": [
+        "insistas",
+        "insista",
+        "insistáis"
+      ],
+      "hints": [
+        {
+          "word": "insist",
+          "es": "insistir"
+        }
+      ],
+      "focus": "por mucho que / por más que + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-t005",
+      "en": "I'm doing it not because I want to, but because I have to.",
+      "answers": [
+        "lo hago no porque quiera sino porque tengo que",
+        "lo hago no porque quiera sino porque tengo que hacerlo",
+        "no lo hago porque quiera sino porque tengo que",
+        "no lo hago porque quiera sino porque tengo que hacerlo"
+      ],
+      "forms": [
+        "quiera"
+      ],
+      "hints": [],
+      "focus": "no porque + subjuntivo, sino porque + indicativo"
+    },
+    {
+      "id": "concesivas-causales-t006",
+      "en": "If you're late again, I'm leaving without you.",
+      "answers": [
+        "como llegues tarde otra vez me voy sin ti",
+        "como llegues tarde otra vez me iré sin ti",
+        "si llegas tarde otra vez me voy sin ti",
+        "si llegas tarde otra vez me iré sin ti",
+        "como vuelvas a llegar tarde me voy sin ti",
+        "como vuelvas a llegar tarde me iré sin ti"
+      ],
+      "forms": [
+        "llegues",
+        "llegas",
+        "vuelvas"
+      ],
+      "hints": [
+        {
+          "word": "leaving",
+          "es": "irse"
+        }
+      ],
+      "focus": "como + subjuntivo: amenaza (= si + indicativo)"
+    },
+    {
+      "id": "concesivas-causales-t007",
+      "en": "Since you're here, can you help me with the sofa?",
+      "answers": [
+        "ya que estás aquí me ayudas con el sofá",
+        "ya que estás aquí me puedes ayudar con el sofá",
+        "ya que estás aquí puedes ayudarme con el sofá",
+        "como estás aquí me ayudas con el sofá",
+        "como estás aquí me puedes ayudar con el sofá",
+        "como estás aquí puedes ayudarme con el sofá"
+      ],
+      "forms": [
+        "estás"
+      ],
+      "hints": [
+        {
+          "word": "sofa",
+          "es": "el sofá"
+        }
+      ],
+      "focus": "ya que / como + indicativo: causa"
+    },
+    {
+      "id": "concesivas-causales-t008",
+      "en": "We're going out even though it's snowing.",
+      "answers": [
+        "salimos aunque nieva",
+        "salimos aunque está nevando",
+        "salimos a pesar de que nieva",
+        "salimos a pesar de que está nevando",
+        "vamos a salir aunque nieva",
+        "vamos a salir aunque está nevando",
+        "vamos a salir a pesar de que nieva",
+        "vamos a salir a pesar de que está nevando"
+      ],
+      "forms": [
+        "nieva",
+        "está nevando"
+      ],
+      "hints": [
+        {
+          "word": "snowing",
+          "es": "nevar"
+        }
+      ],
+      "focus": "aunque + indicativo: hecho real"
+    },
+    {
+      "id": "concesivas-causales-t009",
+      "en": "No matter how hard he tries, he never wins.",
+      "answers": [
+        "por mucho que lo intenta nunca gana",
+        "por mucho que lo intente nunca gana",
+        "por más que lo intenta nunca gana",
+        "por más que lo intente nunca gana",
+        "por mucho que se esfuerza nunca gana",
+        "por mucho que se esfuerce nunca gana",
+        "por más que se esfuerza nunca gana",
+        "por más que se esfuerce nunca gana"
+      ],
+      "forms": [
+        "intenta",
+        "intente",
+        "esfuerza",
+        "esfuerce"
+      ],
+      "hints": [
+        {
+          "word": "tries",
+          "es": "intentar"
+        },
+        {
+          "word": "wins",
+          "es": "ganar"
+        }
+      ],
+      "focus": "por más que: hecho habitual, indicativo o subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-t010",
+      "en": "The boss is ill, which is why nobody can sign the contract.",
+      "answers": [
+        "el jefe está enfermo de ahí que nadie pueda firmar el contrato",
+        "el jefe está enfermo por eso nadie puede firmar el contrato",
+        "el jefe está malo de ahí que nadie pueda firmar el contrato",
+        "el jefe está malo por eso nadie puede firmar el contrato"
+      ],
+      "forms": [
+        "pueda",
+        "puede"
+      ],
+      "hints": [
+        {
+          "word": "ill",
+          "es": "enfermo"
+        },
+        {
+          "word": "sign",
+          "es": "firmar"
+        }
+      ],
+      "focus": "de ahí que + subjuntivo (por eso + indicativo)"
+    },
+    {
+      "id": "concesivas-causales-t011",
+      "en": "Even if you tell me the truth, I won't believe you.",
+      "answers": [
+        "aunque me digas la verdad no te voy a creer",
+        "aunque me digas la verdad no te creeré",
+        "aunque me digáis la verdad no os voy a creer",
+        "aunque me digáis la verdad no os creeré"
+      ],
+      "forms": [
+        "digas",
+        "digáis"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        },
+        {
+          "word": "believe",
+          "es": "creer"
+        }
+      ],
+      "focus": "aunque + subjuntivo: hipótesis"
+    },
+    {
+      "id": "concesivas-causales-t012",
+      "en": "It's not that I don't want to; it's that I can't.",
+      "answers": [
+        "no es que no quiera es que no puedo",
+        "no es que no quiera sino que no puedo",
+        "no es que no quiera es que no puedo hacerlo"
+      ],
+      "forms": [
+        "quiera"
+      ],
+      "hints": [],
+      "focus": "no es que + subjuntivo, es que + indicativo"
+    },
+    {
+      "id": "concesivas-causales-t013",
+      "en": "As we didn't know anyone, we went to bed early.",
+      "answers": [
+        "como no conocíamos a nadie nos fuimos a la cama pronto",
+        "como no conocíamos a nadie nos fuimos a la cama temprano",
+        "como no conocíamos a nadie nos acostamos pronto",
+        "como no conocíamos a nadie nos acostamos temprano"
+      ],
+      "forms": [
+        "conocíamos"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "conocer"
+        },
+        {
+          "word": "went to bed",
+          "es": "acostarse"
+        }
+      ],
+      "focus": "como + indicativo al principio: causa"
+    },
+    {
+      "id": "concesivas-causales-t014",
+      "en": "However much he asks me, I won't lend him my car.",
+      "answers": [
+        "por mucho que me lo pida no le voy a dejar mi coche",
+        "por mucho que me lo pida no le dejaré mi coche",
+        "por mucho que me lo pida no le voy a prestar mi coche",
+        "por mucho que me lo pida no le prestaré mi coche",
+        "por más que me lo pida no le voy a dejar mi coche",
+        "por más que me lo pida no le dejaré mi coche",
+        "por más que me lo pida no le voy a prestar mi coche",
+        "por más que me lo pida no le prestaré mi coche"
+      ],
+      "forms": [
+        "pida"
+      ],
+      "hints": [
+        {
+          "word": "asks",
+          "es": "pedir"
+        },
+        {
+          "word": "lend",
+          "es": "dejar"
+        }
+      ],
+      "focus": "por mucho que + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-t015",
+      "en": "I'm calling you not because I need anything, but because I miss you.",
+      "answers": [
+        "te llamo no porque necesite nada sino porque te echo de menos",
+        "no te llamo porque necesite nada sino porque te echo de menos"
+      ],
+      "forms": [
+        "necesite"
+      ],
+      "hints": [
+        {
+          "word": "need",
+          "es": "necesitar"
+        },
+        {
+          "word": "miss",
+          "es": "echar de menos"
+        }
+      ],
+      "focus": "no porque + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-t016",
+      "en": "If you tell anyone, I'll kill you.",
+      "answers": [
+        "como se lo digas a alguien te mato",
+        "como se lo cuentes a alguien te mato",
+        "si se lo dices a alguien te mato",
+        "si se lo cuentas a alguien te mato",
+        "como se lo digas a alguien te mataré",
+        "si se lo dices a alguien te mataré"
+      ],
+      "forms": [
+        "digas",
+        "cuentes",
+        "dices",
+        "cuentas"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        }
+      ],
+      "focus": "como + subjuntivo: amenaza (= si + indicativo)"
+    },
+    {
+      "id": "concesivas-causales-t017",
+      "en": "Although she's only sixteen, she already speaks four languages.",
+      "answers": [
+        "aunque solo tiene dieciséis años ya habla cuatro idiomas",
+        "a pesar de que solo tiene dieciséis años ya habla cuatro idiomas"
+      ],
+      "forms": [
+        "tiene"
+      ],
+      "hints": [
+        {
+          "word": "languages",
+          "es": "los idiomas"
+        }
+      ],
+      "focus": "aunque + indicativo: informo de un hecho"
+    },
+    {
+      "id": "concesivas-causales-t018",
+      "en": "Even if they come late, we'll wait for them.",
+      "answers": [
+        "aunque vengan tarde los esperaremos",
+        "aunque vengan tarde los vamos a esperar",
+        "aunque vengan tarde vamos a esperarlos",
+        "aunque lleguen tarde los esperaremos",
+        "aunque lleguen tarde los vamos a esperar",
+        "aunque lleguen tarde vamos a esperarlos"
+      ],
+      "forms": [
+        "vengan",
+        "lleguen"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        },
+        {
+          "word": "wait",
+          "es": "esperar"
+        }
+      ],
+      "focus": "aunque + subjuntivo: hipótesis"
+    },
+    {
+      "id": "concesivas-causales-t019",
+      "en": "No matter how much you complain, nothing will change.",
+      "answers": [
+        "por mucho que te quejes nada va a cambiar",
+        "por mucho que te quejes no va a cambiar nada",
+        "por mucho que te quejes nada cambiará",
+        "por mucho que os quejéis nada va a cambiar",
+        "por mucho que os quejéis no va a cambiar nada",
+        "por mucho que os quejéis nada cambiará",
+        "por más que te quejes nada va a cambiar",
+        "por más que te quejes no va a cambiar nada",
+        "por más que te quejes nada cambiará",
+        "por más que os quejéis nada va a cambiar",
+        "por más que os quejéis no va a cambiar nada",
+        "por más que os quejéis nada cambiará"
+      ],
+      "forms": [
+        "quejes",
+        "quejéis"
+      ],
+      "hints": [
+        {
+          "word": "complain",
+          "es": "quejarse"
+        }
+      ],
+      "focus": "por mucho que + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-t020",
+      "en": "We're selling the flat because we need the money.",
+      "answers": [
+        "vendemos el piso porque necesitamos el dinero",
+        "vendemos el piso ya que necesitamos el dinero",
+        "vamos a vender el piso porque necesitamos el dinero",
+        "vamos a vender el piso ya que necesitamos el dinero"
+      ],
+      "forms": [
+        "necesitamos"
+      ],
+      "hints": [
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "porque / ya que + indicativo: causa"
+    },
+    {
+      "id": "concesivas-causales-t021",
+      "en": "I'm learning Spanish not because I have to, but because I love it.",
+      "answers": [
+        "estudio español no porque tenga que sino porque me encanta",
+        "aprendo español no porque tenga que sino porque me encanta",
+        "no estudio español porque tenga que sino porque me encanta",
+        "no aprendo español porque tenga que sino porque me encanta"
+      ],
+      "forms": [
+        "tenga"
+      ],
+      "hints": [],
+      "focus": "no porque + subjuntivo, sino porque + indicativo"
+    },
+    {
+      "id": "concesivas-causales-t022",
+      "en": "Even if it's true, I don't care.",
+      "answers": [
+        "aunque sea verdad no me importa",
+        "aunque sea verdad me da igual",
+        "aunque sea cierto no me importa",
+        "aunque sea cierto me da igual"
+      ],
+      "forms": [
+        "sea"
+      ],
+      "hints": [
+        {
+          "word": "care",
+          "es": "importar"
+        }
+      ],
+      "focus": "aunque + subjuntivo: no sé si es verdad / no importa"
+    },
+    {
+      "id": "concesivas-causales-t023",
+      "en": "Today is a public holiday, so the shops are closed.",
+      "answers": [
+        "hoy es festivo de ahí que las tiendas estén cerradas",
+        "hoy es festivo así que las tiendas están cerradas",
+        "hoy es festivo por eso las tiendas están cerradas",
+        "hoy es fiesta de ahí que las tiendas estén cerradas",
+        "hoy es fiesta así que las tiendas están cerradas",
+        "hoy es fiesta por eso las tiendas están cerradas"
+      ],
+      "forms": [
+        "estén",
+        "están"
+      ],
+      "hints": [
+        {
+          "word": "public holiday",
+          "es": "festivo"
+        },
+        {
+          "word": "closed",
+          "es": "cerrado"
+        }
+      ],
+      "focus": "de ahí que + subjuntivo (así que / por eso + indicativo)"
+    },
+    {
+      "id": "concesivas-causales-t024",
+      "en": "Even if you don't like it, you have to eat it.",
+      "answers": [
+        "aunque no te guste tienes que comértelo",
+        "aunque no te guste te lo tienes que comer",
+        "aunque no os guste tenéis que coméroslo",
+        "aunque no os guste os lo tenéis que comer"
+      ],
+      "forms": [
+        "guste"
+      ],
+      "hints": [
+        {
+          "word": "like",
+          "es": "gustar"
+        }
+      ],
+      "focus": "aunque + subjuntivo: incluso si no te gusta"
+    },
+    {
+      "id": "concesivas-causales-t025",
+      "en": "As it's late, I'm going to call a taxi.",
+      "answers": [
+        "como es tarde voy a llamar a un taxi",
+        "como es tarde voy a pedir un taxi",
+        "como es tarde llamaré a un taxi",
+        "ya que es tarde voy a llamar a un taxi",
+        "ya que es tarde voy a pedir un taxi",
+        "ya que es tarde llamaré a un taxi",
+        "puesto que es tarde voy a llamar a un taxi",
+        "puesto que es tarde voy a pedir un taxi",
+        "puesto que es tarde llamaré a un taxi"
+      ],
+      "forms": [
+        "es"
+      ],
+      "hints": [],
+      "focus": "como / ya que + indicativo: causa"
+    },
+    {
+      "id": "concesivas-causales-t026",
+      "en": "If you leave the door open again, the cat will get out.",
+      "answers": [
+        "como vuelvas a dejar la puerta abierta el gato se escapará",
+        "como vuelvas a dejar la puerta abierta el gato se va a escapar",
+        "si vuelves a dejar la puerta abierta el gato se escapará",
+        "si vuelves a dejar la puerta abierta el gato se va a escapar"
+      ],
+      "forms": [
+        "vuelvas",
+        "vuelves"
+      ],
+      "hints": [
+        {
+          "word": "leave",
+          "es": "dejar"
+        },
+        {
+          "word": "get out",
+          "es": "escaparse"
+        }
+      ],
+      "focus": "como + subjuntivo: advertencia (= si + indicativo)"
+    },
+    {
+      "id": "concesivas-causales-t027",
+      "en": "Even though I've got a lot of work, I'll come to your party.",
+      "answers": [
+        "aunque tengo mucho trabajo iré a tu fiesta",
+        "aunque tengo mucho trabajo voy a ir a tu fiesta",
+        "aunque tenga mucho trabajo iré a tu fiesta",
+        "aunque tenga mucho trabajo voy a ir a tu fiesta",
+        "a pesar de que tengo mucho trabajo iré a tu fiesta",
+        "a pesar de que tengo mucho trabajo voy a ir a tu fiesta",
+        "a pesar de que tenga mucho trabajo iré a tu fiesta",
+        "a pesar de que tenga mucho trabajo voy a ir a tu fiesta"
+      ],
+      "forms": [
+        "tengo",
+        "tenga"
+      ],
+      "hints": [
+        {
+          "word": "party",
+          "es": "la fiesta"
+        }
+      ],
+      "focus": "aunque + indicativo: hecho real (subjuntivo si no importa)"
+    },
+    {
+      "id": "concesivas-causales-t028",
+      "en": "However much money they earn, they'll never be happy.",
+      "answers": [
+        "por mucho dinero que ganen nunca serán felices",
+        "por mucho dinero que ganen nunca van a ser felices",
+        "por mucho dinero que ganen no serán felices nunca",
+        "por más dinero que ganen nunca serán felices",
+        "por más dinero que ganen nunca van a ser felices",
+        "por más dinero que ganen no serán felices nunca"
+      ],
+      "forms": [
+        "ganen"
+      ],
+      "hints": [
+        {
+          "word": "earn",
+          "es": "ganar"
+        }
+      ],
+      "focus": "por mucho + sustantivo + que + subjuntivo"
+    },
+    {
+      "id": "concesivas-causales-t029",
+      "en": "We're not moving because we want to, but because the rent has gone up.",
+      "answers": [
+        "no nos mudamos porque queramos sino porque ha subido el alquiler",
+        "no nos mudamos porque queramos sino porque el alquiler ha subido",
+        "nos mudamos no porque queramos sino porque ha subido el alquiler",
+        "nos mudamos no porque queramos sino porque el alquiler ha subido"
+      ],
+      "forms": [
+        "queramos"
+      ],
+      "hints": [
+        {
+          "word": "moving",
+          "es": "mudarse"
+        },
+        {
+          "word": "rent",
+          "es": "el alquiler"
+        },
+        {
+          "word": "gone up",
+          "es": "subir"
+        }
+      ],
+      "focus": "no porque + subjuntivo, sino porque + indicativo"
+    },
+    {
+      "id": "concesivas-causales-t030",
+      "en": "Even if you don't believe me, it's the truth.",
+      "answers": [
+        "aunque no me creas es la verdad",
+        "aunque no me crea es la verdad",
+        "aunque no me creáis es la verdad",
+        "aunque no me crean es la verdad"
+      ],
+      "forms": [
+        "creas",
+        "crea",
+        "creáis",
+        "crean"
+      ],
+      "hints": [
+        {
+          "word": "believe",
+          "es": "creer"
+        }
+      ],
+      "focus": "aunque + subjuntivo: incluso si no me crees"
+    }
+  ],
+  "video": {
+    "src": "video/concesivas-causales.mp4",
+    "captions": "video/concesivas-causales.vtt",
+    "poster": "video/concesivas-causales-poster.png"
+  }
+}

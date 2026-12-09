@@ -1,0 +1,282 @@
+{
+  "presente-formas-001": {
+    "text": "Espero que tengas un buen fin de semana con tus primos.",
+    "speaker": "diana"
+  },
+  "presente-formas-002": {
+    "text": "Con este calor, es mejor que empecemos a caminar temprano.",
+    "speaker": "javier"
+  },
+  "presente-formas-003": {
+    "text": "¿Quieres que te traiga algo del supermercado?",
+    "speaker": "diana"
+  },
+  "presente-formas-004": {
+    "text": "Mis amigos quieren que vaya con ellos a Granada en Semana Santa.",
+    "speaker": "javier"
+  },
+  "presente-formas-005": {
+    "text": "Espero que no sientas mucho dolor después de la operación.",
+    "speaker": "sirio"
+  },
+  "presente-formas-006": {
+    "text": "Es importante que seas puntual el primer día.",
+    "speaker": "selena"
+  },
+  "presente-formas-007": {
+    "text": "Espero que sigáis todas las instrucciones del profesor.",
+    "speaker": "celeste"
+  },
+  "presente-formas-008": {
+    "text": "Es necesario que salgáis de casa antes de las ocho si queréis coger el tren.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-009": {
+    "text": "Estoy muy cansado, así que prefiero que conduzcas tú.",
+    "speaker": "celeste"
+  },
+  "presente-formas-010": {
+    "text": "Ojalá estén todos bien después del accidente.",
+    "speaker": "nestor"
+  },
+  "presente-formas-011": {
+    "text": "Es necesario que el nuevo empleado sepa hablar inglés.",
+    "speaker": "diana"
+  },
+  "presente-formas-012": {
+    "text": "Este verano quiero estudiar inglés en Irlanda.",
+    "speaker": "javier"
+  },
+  "presente-formas-013": {
+    "text": "Mañana tenéis el examen, así que quiero que durmáis bien esta noche.",
+    "speaker": "aquila"
+  },
+  "presente-formas-014": {
+    "text": "Cuando llego a casa por la noche, siempre me ducho.",
+    "speaker": "celeste"
+  },
+  "presente-formas-015": {
+    "text": "Habla más alto, que quiero que todos te oigan bien.",
+    "speaker": "nestor"
+  },
+  "presente-formas-016": {
+    "text": "Ojalá mi hermano quiera volver pronto de Londres.",
+    "speaker": "estrella"
+  },
+  "presente-formas-017": {
+    "text": "Mi jefe quiere que haga el informe antes del viernes.",
+    "speaker": "aquila"
+  },
+  "presente-formas-018": {
+    "text": "Ojalá haya entradas todavía para el concierto.",
+    "speaker": "diana"
+  },
+  "presente-formas-019": {
+    "text": "Cuando hace tanto calor, es importante beber mucha agua.",
+    "speaker": "javier"
+  },
+  "presente-formas-020": {
+    "text": "No sé qué menú pedir; prefiero que elijas tú.",
+    "speaker": "sirio"
+  },
+  "presente-formas-021": {
+    "text": "Es importante que nos digáis la verdad, aunque duela.",
+    "speaker": "nestor"
+  },
+  "presente-formas-022": {
+    "text": "Es importante que los niños coman fruta todos los días.",
+    "speaker": "estrella"
+  },
+  "presente-formas-023": {
+    "text": "El médico quiere que usted pida cita para la semana que viene.",
+    "speaker": "estrella"
+  },
+  "presente-formas-024": {
+    "text": "Ojalá no llueva mañana, que vamos de excursión a la sierra.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-025": {
+    "text": "Quiero que pongas la mesa mientras yo termino la cena.",
+    "speaker": "diana"
+  },
+  "presente-formas-026": {
+    "text": "Ojalá conozcas a gente simpática en tu nuevo trabajo.",
+    "speaker": "estrella"
+  },
+  "presente-formas-027": {
+    "text": "Cuando vuelva del viaje, te lo cuento todo.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-028": {
+    "text": "Cuando llegues a casa, mándame un mensaje.",
+    "speaker": "javier"
+  },
+  "presente-formas-029": {
+    "text": "Mis padres esperan que vengamos a cenar el domingo.",
+    "speaker": "carina"
+  },
+  "presente-formas-030": {
+    "text": "Quiero que me des tu opinión sincera.",
+    "speaker": "diana"
+  },
+  "presente-formas-031": {
+    "text": "Es mejor que busquéis piso en otro barrio; este es carísimo.",
+    "speaker": "carina"
+  },
+  "presente-formas-032": {
+    "text": "Para que no cojas frío, ponte el abrigo.",
+    "speaker": "estrella"
+  },
+  "presente-formas-033": {
+    "text": "Cuando sea mayor, quiero ser médica.",
+    "speaker": "selena"
+  },
+  "presente-formas-034": {
+    "text": "Espero que podáis venir a mi cumpleaños el sábado.",
+    "speaker": "aquila"
+  },
+  "presente-formas-035": {
+    "text": "Mis padres prefieren que vivamos cerca de ellos.",
+    "speaker": "sirio"
+  },
+  "presente-formas-036": {
+    "text": "El profesor quiere que hablemos más en clase.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-037": {
+    "text": "Sé que tienes razón, pero me cuesta admitirlo.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-038": {
+    "text": "Para que el profesor nos entienda, tenemos que hablar más claro.",
+    "speaker": "sirio"
+  },
+  "presente-formas-039": {
+    "text": "Espero coger el tren de las ocho; si no, llegaré tarde a la reunión.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-040": {
+    "text": "Espero que veáis la nueva película de Almodóvar; os va a encantar.",
+    "speaker": "selena"
+  },
+  "presente-formas-t001": {
+    "text": "Espero que tengas un buen viaje.",
+    "speaker": "selena"
+  },
+  "presente-formas-t002": {
+    "text": "Quiero que me des tu número de teléfono.",
+    "speaker": "nestor"
+  },
+  "presente-formas-t003": {
+    "text": "Espero que duermas bien esta noche.",
+    "speaker": "selena"
+  },
+  "presente-formas-t004": {
+    "text": "Mi jefe quiere que conduzca la furgoneta.",
+    "speaker": "aquila"
+  },
+  "presente-formas-t005": {
+    "text": "Es necesario que vengas mañana.",
+    "speaker": "aquila"
+  },
+  "presente-formas-t006": {
+    "text": "Queremos que conozcas a nuestros amigos.",
+    "speaker": "selena"
+  },
+  "presente-formas-t007": {
+    "text": "Espero verte pronto.",
+    "speaker": "nestor"
+  },
+  "presente-formas-t008": {
+    "text": "Espero que sigas los consejos del médico.",
+    "speaker": "javier"
+  },
+  "presente-formas-t009": {
+    "text": "El profesor quiere que hagamos los ejercicios en casa.",
+    "speaker": "celeste"
+  },
+  "presente-formas-t010": {
+    "text": "Es importante que lleguemos a tiempo.",
+    "speaker": "carina"
+  },
+  "presente-formas-t011": {
+    "text": "Es importante beber mucha agua.",
+    "speaker": "selena"
+  },
+  "presente-formas-t012": {
+    "text": "Quiero ir a la playa este fin de semana.",
+    "speaker": "celeste"
+  },
+  "presente-formas-t013": {
+    "text": "Cuando llego a casa siempre me ducho.",
+    "speaker": "javier"
+  },
+  "presente-formas-t014": {
+    "text": "Ojalá que ella sepa la respuesta.",
+    "speaker": "estrella"
+  },
+  "presente-formas-t015": {
+    "text": "Es importante que seas paciente.",
+    "speaker": "sirio"
+  },
+  "presente-formas-t016": {
+    "text": "Mis padres quieren que estudie medicina.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-t017": {
+    "text": "Es mejor que vayamos en tren.",
+    "speaker": "nestor"
+  },
+  "presente-formas-t018": {
+    "text": "Ojalá que pueda venir a la boda.",
+    "speaker": "aquila"
+  },
+  "presente-formas-t019": {
+    "text": "Quiero saber la verdad.",
+    "speaker": "sirio"
+  },
+  "presente-formas-t020": {
+    "text": "Llámame cuando llegues a casa.",
+    "speaker": "diana"
+  },
+  "presente-formas-t021": {
+    "text": "Ojalá que todavía haya entradas.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-t022": {
+    "text": "Espero que empiecen la reunión pronto.",
+    "speaker": "sirio"
+  },
+  "presente-formas-t023": {
+    "text": "Espero que no llueva mañana.",
+    "speaker": "alvaro"
+  },
+  "presente-formas-t024": {
+    "text": "Espero que encuentres trabajo pronto.",
+    "speaker": "carina"
+  },
+  "presente-formas-t025": {
+    "text": "Quiero que me digas la verdad.",
+    "speaker": "nestor"
+  },
+  "presente-formas-t026": {
+    "text": "Cuando sea mayor quiero vivir en barcelona.",
+    "speaker": "nestor"
+  },
+  "presente-formas-t027": {
+    "text": "Queremos que veas nuestro nuevo piso.",
+    "speaker": "diana"
+  },
+  "presente-formas-t028": {
+    "text": "Quieren que pongamos las cajas en el garaje.",
+    "speaker": "nestor"
+  },
+  "presente-formas-t029": {
+    "text": "Espero que estés bien.",
+    "speaker": "selena"
+  },
+  "presente-formas-t030": {
+    "text": "¿Quieres que traiga algo?",
+    "speaker": "javier"
+  }
+}

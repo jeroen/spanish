@@ -1,0 +1,282 @@
+{
+  "perfecto-001": {
+    "text": "Buenos días, Marta. Espero que hayas dormido bien a pesar del ruido de los vecinos.",
+    "speaker": "celeste"
+  },
+  "perfecto-002": {
+    "text": "Son las diez y Luis no contesta. No creo que haya llegado todavía; su tren llega a las once.",
+    "speaker": "nestor"
+  },
+  "perfecto-003": {
+    "text": "Me alegro mucho de que hayáis venido a la cena; hacía meses que no nos veíamos todos.",
+    "speaker": "javier"
+  },
+  "perfecto-004": {
+    "text": "No encuentro las llaves por ninguna parte. Es posible que las haya dejado en el gimnasio.",
+    "speaker": "celeste"
+  },
+  "perfecto-005": {
+    "text": "Cuando hayas terminado los deberes, podrás salir a jugar.",
+    "speaker": "javier"
+  },
+  "perfecto-006": {
+    "text": "Busco a alguien que haya vivido en Japón y me pueda dar consejos para el viaje.",
+    "speaker": "diana"
+  },
+  "perfecto-007": {
+    "text": "Es una pena que Lucía no haya podido aprobar el examen de conducir; ha estudiado muchísimo.",
+    "speaker": "alvaro"
+  },
+  "perfecto-008": {
+    "text": "Creo que Andrés ya ha visto la noticia; me ha mandado un mensaje muy raro.",
+    "speaker": "selena"
+  },
+  "perfecto-009": {
+    "text": "Me extraña que Pablo no haya preguntado nada sobre la fiesta; él siempre se apunta a todo.",
+    "speaker": "selena"
+  },
+  "perfecto-010": {
+    "text": "No te preocupes: en cuanto haya escrito el informe, te lo mando.",
+    "speaker": "celeste"
+  },
+  "perfecto-011": {
+    "text": "Dudo que los niños hayan puesto la mesa ellos solos; seguro que les ha ayudado su padre.",
+    "speaker": "estrella"
+  },
+  "perfecto-012": {
+    "text": "¿Hay alguien en la clase que haya leído Cien años de soledad?",
+    "speaker": "javier"
+  },
+  "perfecto-013": {
+    "text": "Espero que vengas a mi fiesta de cumpleaños el sábado que viene.",
+    "speaker": "estrella"
+  },
+  "perfecto-014": {
+    "text": "Es increíble que este año no haya llovido ni un solo día en Sevilla.",
+    "speaker": "aquila"
+  },
+  "perfecto-015": {
+    "text": "Es verdad que el precio del alquiler ha subido muchísimo en Madrid.",
+    "speaker": "diana"
+  },
+  "perfecto-016": {
+    "text": "Siento mucho que tu abuela haya muerto; era una mujer encantadora.",
+    "speaker": "alvaro"
+  },
+  "perfecto-017": {
+    "text": "No nos vamos a dormir hasta que hayamos hecho todas las maletas.",
+    "speaker": "sirio"
+  },
+  "perfecto-018": {
+    "text": "En la oficina no hay nadie que haya hablado todavía con la nueva directora.",
+    "speaker": "alvaro"
+  },
+  "perfecto-019": {
+    "text": "Me molesta que mi compañero de piso se haya bebido otra vez mi leche sin preguntar.",
+    "speaker": "aquila"
+  },
+  "perfecto-020": {
+    "text": "Estoy seguro de que Clara ya ha resuelto el problema; es muy lista.",
+    "speaker": "javier"
+  },
+  "perfecto-021": {
+    "text": "No es verdad que yo haya roto el jarrón. ¡Ha sido el gato!",
+    "speaker": "aquila"
+  },
+  "perfecto-022": {
+    "text": "Ojalá le haya ido bien la entrevista a Ana; está a punto de llamarnos.",
+    "speaker": "estrella"
+  },
+  "perfecto-023": {
+    "text": "Cuando vengas a Madrid el mes que viene, iremos juntos al Prado.",
+    "speaker": "sirio"
+  },
+  "perfecto-024": {
+    "text": "Puede que Javier ya haya salido de casa; no contesta al teléfono fijo.",
+    "speaker": "aquila"
+  },
+  "perfecto-025": {
+    "text": "Es una suerte que el médico haya descubierto el problema a tiempo.",
+    "speaker": "selena"
+  },
+  "perfecto-026": {
+    "text": "Me han dicho que Sergio se ha ido a vivir a Valencia.",
+    "speaker": "javier"
+  },
+  "perfecto-027": {
+    "text": "Llámame en cuanto hayas recibido los resultados del análisis.",
+    "speaker": "diana"
+  },
+  "perfecto-028": {
+    "text": "No conozco a nadie que haya hecho el Camino de Santiago entero.",
+    "speaker": "diana"
+  },
+  "perfecto-029": {
+    "text": "Tal vez ya se hayan agotado las entradas; voy a mirarlo en la web.",
+    "speaker": "javier"
+  },
+  "perfecto-030": {
+    "text": "Me alegro de haber conocido a tanta gente interesante en este viaje.",
+    "speaker": "sirio"
+  },
+  "perfecto-031": {
+    "text": "Es imposible que os hayáis comido ya toda la tarta; ¡la he comprado hace una hora!",
+    "speaker": "celeste"
+  },
+  "perfecto-032": {
+    "text": "Quiero que, cuando vuelva, hayáis limpiado toda la casa.",
+    "speaker": "diana"
+  },
+  "perfecto-033": {
+    "text": "Es importante que desayunéis bien mañana antes del examen.",
+    "speaker": "alvaro"
+  },
+  "perfecto-034": {
+    "text": "Nos sorprende que todavía no se hayan publicado los resultados de las elecciones.",
+    "speaker": "celeste"
+  },
+  "perfecto-035": {
+    "text": "Espero que usted haya disfrutado de su estancia en nuestro hotel.",
+    "speaker": "alvaro"
+  },
+  "perfecto-036": {
+    "text": "Es evidente que el equipo ha mejorado mucho esta temporada.",
+    "speaker": "nestor"
+  },
+  "perfecto-037": {
+    "text": "Me alegra que por fin hayan abierto un restaurante vegetariano en el barrio.",
+    "speaker": "celeste"
+  },
+  "perfecto-038": {
+    "text": "Aunque ya hayas visto la película, vente al cine con nosotros.",
+    "speaker": "nestor"
+  },
+  "perfecto-039": {
+    "text": "Dudo que mañana tenga tiempo de ir al banco.",
+    "speaker": "aquila"
+  },
+  "perfecto-040": {
+    "text": "Mi madre no cree que le hayamos dicho la verdad; piensa que le hemos mentido.",
+    "speaker": "javier"
+  },
+  "perfecto-t001": {
+    "text": "Espero que hayas dormido bien.",
+    "speaker": "sirio"
+  },
+  "perfecto-t002": {
+    "text": "No creo que haya llegado todavía.",
+    "speaker": "javier"
+  },
+  "perfecto-t003": {
+    "text": "Me alegro de que hayas venido.",
+    "speaker": "celeste"
+  },
+  "perfecto-t004": {
+    "text": "Es posible que lo haya perdido en el autobús.",
+    "speaker": "celeste"
+  },
+  "perfecto-t005": {
+    "text": "Llámame cuando hayas terminado.",
+    "speaker": "selena"
+  },
+  "perfecto-t006": {
+    "text": "Buscamos a alguien que haya vivido en japón.",
+    "speaker": "alvaro"
+  },
+  "perfecto-t007": {
+    "text": "Creo que ya se ha ido.",
+    "speaker": "diana"
+  },
+  "perfecto-t008": {
+    "text": "Es raro que nadie haya llamado.",
+    "speaker": "celeste"
+  },
+  "perfecto-t009": {
+    "text": "Siento que hayas tenido un día tan malo.",
+    "speaker": "aquila"
+  },
+  "perfecto-t010": {
+    "text": "Espero que vengas a mi fiesta el sábado.",
+    "speaker": "aquila"
+  },
+  "perfecto-t011": {
+    "text": "¿Conoces a alguien que haya leído este libro?",
+    "speaker": "selena"
+  },
+  "perfecto-t012": {
+    "text": "Dudo que hayan hecho los deberes.",
+    "speaker": "javier"
+  },
+  "perfecto-t013": {
+    "text": "Es verdad que los precios han subido mucho.",
+    "speaker": "celeste"
+  },
+  "perfecto-t014": {
+    "text": "Nos iremos en cuanto hayan pagado.",
+    "speaker": "nestor"
+  },
+  "perfecto-t015": {
+    "text": "Es una pena que no hayas visto la catedral.",
+    "speaker": "estrella"
+  },
+  "perfecto-t016": {
+    "text": "Me alegro de haberte conocido.",
+    "speaker": "aquila"
+  },
+  "perfecto-t017": {
+    "text": "Quizás ya hayan vendido el piso.",
+    "speaker": "diana"
+  },
+  "perfecto-t018": {
+    "text": "No me puedo creer que nunca hayas estado en parís.",
+    "speaker": "carina"
+  },
+  "perfecto-t019": {
+    "text": "No te acuestes hasta que te hayas lavado los dientes.",
+    "speaker": "celeste"
+  },
+  "perfecto-t020": {
+    "text": "Sé que has hecho todo lo posible.",
+    "speaker": "alvaro"
+  },
+  "perfecto-t021": {
+    "text": "Es increíble que no haya llovido en todo el mes.",
+    "speaker": "carina"
+  },
+  "perfecto-t022": {
+    "text": "Me sorprende que hayas olvidado mi cumpleaños.",
+    "speaker": "estrella"
+  },
+  "perfecto-t023": {
+    "text": "Espero que no llueva mañana.",
+    "speaker": "carina"
+  },
+  "perfecto-t024": {
+    "text": "¿Hay alguien aquí que se haya roto un hueso?",
+    "speaker": "diana"
+  },
+  "perfecto-t025": {
+    "text": "Nos alegramos de que hayas encontrado trabajo.",
+    "speaker": "sirio"
+  },
+  "perfecto-t026": {
+    "text": "Estoy seguro de que lo han entendido.",
+    "speaker": "celeste"
+  },
+  "perfecto-t027": {
+    "text": "No es verdad que haya dicho eso.",
+    "speaker": "celeste"
+  },
+  "perfecto-t028": {
+    "text": "Cuando hayas leído la carta devuélvemela.",
+    "speaker": "aquila"
+  },
+  "perfecto-t029": {
+    "text": "Está bien que nos hayas dicho la verdad.",
+    "speaker": "selena"
+  },
+  "perfecto-t030": {
+    "text": "Me alegro de que estés aquí.",
+    "speaker": "aquila"
+  }
+}

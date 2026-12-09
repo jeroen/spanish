@@ -1,0 +1,1363 @@
+{
+  "id": "si-como-si",
+  "title": "Si tuviera…, si hubiera sabido…, como si…",
+  "description": "Oraciones condicionales reales, hipotéticas e irreales, como si y ojalá con imperfecto y pluscuamperfecto de subjuntivo.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/preterito-pluscuamperfecto#a-el-condicional-irreal",
+  "rules": [
+    {
+      "title": "Condición real: si + indicativo",
+      "intro": "Si la condición es posible o real, usamos el **indicativo**. Nunca presente de subjuntivo después de **si**.",
+      "items": [
+        {
+          "rule": "**si** + presente de indicativo + presente / futuro / imperativo: condición posible",
+          "examples": [
+            "Si mañana **llueve**, nos quedamos en casa.",
+            "Si **ves** a Marta, salúdala de mi parte."
+          ]
+        },
+        {
+          "rule": "**si** + presente: verdades generales y costumbres",
+          "examples": [
+            "Si **calientas** el hielo, se derrite."
+          ]
+        },
+        {
+          "rule": "Después de **si** nunca va el presente de subjuntivo: decimos **si tengo**, no si tenga",
+          "examples": [
+            "Si **tengo** tiempo, te ayudo con la mudanza."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condición hipotética: presente o futuro",
+      "intro": "Para algo improbable o imaginario en el presente o el futuro.",
+      "items": [
+        {
+          "rule": "**si** + imperfecto de subjuntivo + condicional simple",
+          "examples": [
+            "Si **tuviera** tiempo, **viajaría** más.",
+            "Si **supiera** chino, **pediría** el traslado."
+          ]
+        },
+        {
+          "rule": "**si yo fuera tú** / **yo que tú** + condicional: dar un consejo",
+          "examples": [
+            "Si **fuera** tú, no le **diría** nada."
+          ]
+        },
+        {
+          "rule": "El orden puede cambiar: primero la consecuencia, después la condición",
+          "examples": [
+            "¿Qué **harías** si te **tocara** la lotería?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condición irreal en el pasado",
+      "intro": "Para algo que no pasó y sus consecuencias imaginadas en el pasado.",
+      "items": [
+        {
+          "rule": "**si** + pluscuamperfecto de subjuntivo (**hubiera** + participio) + condicional compuesto (**habría** + participio)",
+          "examples": [
+            "Si lo **hubiera sabido**, **habría venido** antes."
+          ]
+        },
+        {
+          "rule": "En la oración principal también vale **hubiera** + participio",
+          "examples": [
+            "Si me **hubieras avisado**, **habría ido** / **hubiera ido** a buscarte."
+          ]
+        },
+        {
+          "rule": "Error típico: nunca **habría** en la oración con **si**",
+          "examples": [
+            "Si **hubiéramos salido** antes, no **habríamos perdido** el tren."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condición mixta",
+      "items": [
+        {
+          "rule": "**si** + pluscuamperfecto de subjuntivo + condicional simple: pasado irreal, consecuencia en el presente",
+          "examples": [
+            "Si **hubiera estudiado** medicina, ahora **sería** médico.",
+            "Si no **hubiera perdido** las llaves, ahora **estaría** en casa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "como si + subjuntivo",
+      "intro": "**como si** siempre lleva imperfecto o pluscuamperfecto de subjuntivo, nunca presente.",
+      "items": [
+        {
+          "rule": "**como si** + imperfecto de subjuntivo: acción simultánea",
+          "examples": [
+            "Habla como si lo **supiera** todo.",
+            "Me tratan como si **fuera** un niño."
+          ]
+        },
+        {
+          "rule": "**como si** + pluscuamperfecto de subjuntivo: acción anterior",
+          "examples": [
+            "Me miró como si **hubiera visto** un fantasma."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ojalá: deseos imposibles",
+      "items": [
+        {
+          "rule": "**ojalá** + imperfecto de subjuntivo: deseo poco probable o imposible en el presente",
+          "examples": [
+            "Ojalá **tuviera** más tiempo libre.",
+            "Ojalá ya **fuera** viernes."
+          ]
+        },
+        {
+          "rule": "**ojalá** + pluscuamperfecto de subjuntivo: lamentar algo del pasado",
+          "examples": [
+            "Ojalá **hubiera ido** al concierto.",
+            "Ojalá no le **hubiera dicho** nada."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "si-como-si-001",
+      "sentence": "Si ___ tiempo esta tarde, te ayudo con la mudanza.",
+      "hint": "tener, yo",
+      "answers": [
+        "tengo"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición real: si + presente de indicativo, nunca subjuntivo"
+    },
+    {
+      "id": "si-como-si-002",
+      "sentence": "Si mañana ___, cancelaremos la excursión a la sierra.",
+      "hint": "llover",
+      "answers": [
+        "llueve"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición posible: si + presente, futuro en la principal"
+    },
+    {
+      "id": "si-como-si-003",
+      "sentence": "Si ___ al supermercado, trae leche y pan, por favor.",
+      "hint": "ir, tú",
+      "answers": [
+        "vas"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición real: si + presente + imperativo"
+    },
+    {
+      "id": "si-como-si-004",
+      "sentence": "Si no ___ la reserva antes del viernes, nos quedaremos sin mesa.",
+      "hint": "hacer, nosotros",
+      "answers": [
+        "hacemos"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición posible: si + presente de indicativo + futuro"
+    },
+    {
+      "id": "si-como-si-005",
+      "sentence": "Si mis padres ___ este fin de semana, dormiremos en el sofá.",
+      "hint": "venir",
+      "answers": [
+        "vienen"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición real: si + presente de indicativo + futuro"
+    },
+    {
+      "id": "si-como-si-006",
+      "sentence": "Si ___ algo de los resultados, avisadme enseguida.",
+      "hint": "saber, vosotros",
+      "answers": [
+        "sabéis"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición real: si + presente + imperativo"
+    },
+    {
+      "id": "si-como-si-007",
+      "sentence": "Si el tren sale puntual, ___ a Valencia antes de las diez.",
+      "hint": "llegar, nosotros",
+      "answers": [
+        "llegaremos",
+        "llegamos",
+        "vamos a llegar"
+      ],
+      "trigger": "si + presente → futuro",
+      "explanation": "Condición real: consecuencia en futuro o presente"
+    },
+    {
+      "id": "si-como-si-008",
+      "sentence": "Si usted ___ la tarjeta de embarque en el móvil, no hace falta imprimirla.",
+      "hint": "tener",
+      "answers": [
+        "tiene"
+      ],
+      "trigger": "si + presente de indicativo",
+      "explanation": "Condición real: si + presente de indicativo"
+    },
+    {
+      "id": "si-como-si-009",
+      "sentence": "Si mezclas el rojo con el azul, ___ morado.",
+      "hint": "salir",
+      "answers": [
+        "sale"
+      ],
+      "trigger": "si + presente (verdad general)",
+      "explanation": "Verdad general: si + presente + presente"
+    },
+    {
+      "id": "si-como-si-010",
+      "sentence": "Cuando era pequeño, si ___ todo en junio, mis padres me llevaban a la playa.",
+      "hint": "aprobar, yo",
+      "answers": [
+        "aprobaba"
+      ],
+      "trigger": "si + imperfecto de indicativo (costumbre)",
+      "explanation": "Costumbre en el pasado: si + imperfecto de indicativo"
+    },
+    {
+      "id": "si-como-si-011",
+      "sentence": "Si ___ más dinero, me compraría un piso en el centro.",
+      "hint": "tener, yo",
+      "answers": [
+        "tuviera"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis: si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-012",
+      "sentence": "Si mi jefe me ___ trabajar desde casa, ahorraría dos horas al día.",
+      "hint": "dejar",
+      "answers": [
+        "dejara"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis: si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-013",
+      "sentence": "Si ___ tú, yo no le diría nada a Marta todavía.",
+      "hint": "ser, yo",
+      "answers": [
+        "fuera"
+      ],
+      "trigger": "si yo fuera tú",
+      "explanation": "Consejo: si yo fuera tú + condicional"
+    },
+    {
+      "id": "si-como-si-014",
+      "sentence": "Si mis compañeros de piso ___ más ordenados, la cocina no estaría siempre así.",
+      "hint": "ser",
+      "answers": [
+        "fueran"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis en el presente: si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-015",
+      "sentence": "Si ___ hablar chino, pediría el traslado a la oficina de Shanghái.",
+      "hint": "saber, yo",
+      "answers": [
+        "supiera"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis: si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-016",
+      "sentence": "Si hubiera menos tráfico, ___ al trabajo en bici.",
+      "hint": "ir, yo",
+      "answers": [
+        "iría"
+      ],
+      "trigger": "si + imperfecto de subjuntivo",
+      "explanation": "Principal: condicional simple tras si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-017",
+      "sentence": "Si pudierais elegir, ¿dónde os ___ a vivir?",
+      "hint": "ir, vosotros",
+      "answers": [
+        "iríais"
+      ],
+      "trigger": "si + imperfecto de subjuntivo",
+      "explanation": "Principal: condicional simple tras si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-018",
+      "sentence": "¿Qué ___ tú si te tocara la lotería?",
+      "hint": "hacer",
+      "answers": [
+        "harías"
+      ],
+      "trigger": "si + imperfecto de subjuntivo",
+      "explanation": "Principal: condicional simple; la condición va después"
+    },
+    {
+      "id": "si-como-si-019",
+      "sentence": "Si ___ un coche, iríamos a la playa todos los fines de semana.",
+      "hint": "tener, nosotros",
+      "answers": [
+        "tuviéramos"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis: si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-020",
+      "sentence": "Si usted ___ un poco más despacio, le entendería mejor.",
+      "hint": "hablar",
+      "answers": [
+        "hablara"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis: si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-021",
+      "sentence": "Si me lo pidieras, te ___ el coche este fin de semana.",
+      "hint": "dejar, yo",
+      "answers": [
+        "dejaría"
+      ],
+      "trigger": "si + imperfecto de subjuntivo",
+      "explanation": "Principal: condicional simple tras si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-022",
+      "sentence": "Si ___ de vacaciones en agosto, os costaría el doble.",
+      "hint": "salir, vosotros",
+      "answers": [
+        "salierais"
+      ],
+      "trigger": "si + condicional",
+      "explanation": "Hipótesis: si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-023",
+      "sentence": "Si ___ que estabas enfermo, te habría llevado sopa.",
+      "hint": "saber, yo",
+      "answers": [
+        "hubiera sabido"
+      ],
+      "trigger": "si + condicional compuesto",
+      "explanation": "Pasado irreal: si + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-024",
+      "sentence": "Si me ___, habría ido a buscarte al aeropuerto.",
+      "hint": "avisar, tú",
+      "answers": [
+        "hubieras avisado"
+      ],
+      "trigger": "si + condicional compuesto",
+      "explanation": "Pasado irreal: si + hubiera + participio"
+    },
+    {
+      "id": "si-como-si-025",
+      "sentence": "Si hubiéramos salido antes, no ___ el tren.",
+      "hint": "perder, nosotros",
+      "answers": [
+        "habríamos perdido",
+        "hubiéramos perdido"
+      ],
+      "trigger": "si + pluscuamperfecto de subjuntivo",
+      "explanation": "Principal: habría o hubiera + participio"
+    },
+    {
+      "id": "si-como-si-026",
+      "sentence": "Si Javier no ___ tanto en la cena, no se habría encontrado mal.",
+      "hint": "comer",
+      "answers": [
+        "hubiera comido"
+      ],
+      "trigger": "si + condicional compuesto",
+      "explanation": "Pasado irreal: si + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-027",
+      "sentence": "Si me hubieran ofrecido el puesto, lo ___ sin pensarlo.",
+      "hint": "aceptar, yo",
+      "answers": [
+        "habría aceptado",
+        "hubiera aceptado"
+      ],
+      "trigger": "si + pluscuamperfecto de subjuntivo",
+      "explanation": "Principal: habría o hubiera + participio"
+    },
+    {
+      "id": "si-como-si-028",
+      "sentence": "Si ___ la alarma, no habrías llegado tarde a la entrevista.",
+      "hint": "poner, tú",
+      "answers": [
+        "hubieras puesto"
+      ],
+      "trigger": "si + condicional compuesto",
+      "explanation": "Pasado irreal: si + hubiera + participio"
+    },
+    {
+      "id": "si-como-si-029",
+      "sentence": "Si Ana hubiera estudiado más, ___ el examen de conducir.",
+      "hint": "aprobar",
+      "answers": [
+        "habría aprobado",
+        "hubiera aprobado"
+      ],
+      "trigger": "si + pluscuamperfecto de subjuntivo",
+      "explanation": "Principal: habría o hubiera + participio"
+    },
+    {
+      "id": "si-como-si-030",
+      "sentence": "Si ustedes nos ___ la verdad desde el principio, todo habría sido más fácil.",
+      "hint": "decir",
+      "answers": [
+        "hubieran dicho"
+      ],
+      "trigger": "si + condicional compuesto",
+      "explanation": "Pasado irreal: si + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-031",
+      "sentence": "Si hubierais venido a la fiesta, lo ___ genial.",
+      "hint": "pasar, vosotros",
+      "answers": [
+        "habríais pasado",
+        "hubierais pasado"
+      ],
+      "trigger": "si + pluscuamperfecto de subjuntivo",
+      "explanation": "Principal: habría o hubiera + participio"
+    },
+    {
+      "id": "si-como-si-032",
+      "sentence": "Si ___ medicina, ahora sería médico.",
+      "hint": "estudiar, yo",
+      "answers": [
+        "hubiera estudiado"
+      ],
+      "trigger": "si (pasado) + consecuencia presente",
+      "explanation": "Condición mixta: pluscuamperfecto de subjuntivo + condicional simple"
+    },
+    {
+      "id": "si-como-si-033",
+      "sentence": "Si no hubiera perdido el pasaporte, ahora ___ en Lisboa.",
+      "hint": "estar, yo",
+      "answers": [
+        "estaría"
+      ],
+      "trigger": "si (pasado) + consecuencia presente",
+      "explanation": "Condición mixta: consecuencia en el presente con condicional simple"
+    },
+    {
+      "id": "si-como-si-034",
+      "sentence": "Si anoche no ___ hasta las tres, hoy no estaríais tan cansados.",
+      "hint": "salir, vosotros",
+      "answers": [
+        "hubierais salido"
+      ],
+      "trigger": "si (pasado) + consecuencia presente",
+      "explanation": "Condición mixta: pluscuamperfecto de subjuntivo + condicional simple"
+    },
+    {
+      "id": "si-como-si-035",
+      "sentence": "Mi cuñado habla de política como si lo ___ todo.",
+      "hint": "saber",
+      "answers": [
+        "supiera"
+      ],
+      "trigger": "como si",
+      "explanation": "como si + imperfecto de subjuntivo: acción simultánea"
+    },
+    {
+      "id": "si-como-si-036",
+      "sentence": "Cuando abrió la puerta, me miró como si ___ un fantasma.",
+      "hint": "ver, él",
+      "answers": [
+        "hubiera visto"
+      ],
+      "trigger": "como si",
+      "explanation": "como si + pluscuamperfecto de subjuntivo: acción anterior"
+    },
+    {
+      "id": "si-como-si-037",
+      "sentence": "Mi suegra me trata como si ___ su hija.",
+      "hint": "ser, yo",
+      "answers": [
+        "fuera"
+      ],
+      "trigger": "como si",
+      "explanation": "como si + imperfecto de subjuntivo: acción simultánea"
+    },
+    {
+      "id": "si-como-si-038",
+      "sentence": "Ojalá ___ al concierto anoche; dicen que fue increíble.",
+      "hint": "ir, yo",
+      "answers": [
+        "hubiera ido"
+      ],
+      "trigger": "ojalá (pasado)",
+      "explanation": "ojalá + pluscuamperfecto de subjuntivo: lamentar el pasado"
+    },
+    {
+      "id": "si-como-si-039",
+      "sentence": "Ojalá ___ más tiempo libre; nunca puedo quedar con mis amigos.",
+      "hint": "tener, yo",
+      "answers": [
+        "tuviera"
+      ],
+      "trigger": "ojalá (deseo imposible)",
+      "explanation": "ojalá + imperfecto de subjuntivo: deseo imposible en el presente"
+    },
+    {
+      "id": "si-como-si-040",
+      "sentence": "Ojalá no le ___ nada a Lucía; ahora está enfadadísima.",
+      "hint": "decir, yo",
+      "answers": [
+        "hubiera dicho"
+      ],
+      "trigger": "ojalá (pasado)",
+      "explanation": "ojalá + pluscuamperfecto de subjuntivo: lamentar el pasado"
+    }
+  ],
+  "translations": [
+    {
+      "id": "si-como-si-t001",
+      "en": "If I had more money, I would travel more.",
+      "answers": [
+        "si tuviera más dinero viajaría más",
+        "viajaría más si tuviera más dinero"
+      ],
+      "forms": [
+        "tuviera"
+      ],
+      "hints": [
+        {
+          "word": "travel",
+          "es": "viajar"
+        }
+      ],
+      "focus": "si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-t002",
+      "en": "If I had known, I would have come earlier.",
+      "answers": [
+        "si lo hubiera sabido habría venido antes",
+        "si lo hubiera sabido habría llegado antes",
+        "si lo hubiera sabido hubiera venido antes",
+        "si lo hubiera sabido hubiera llegado antes",
+        "si hubiera sabido habría venido antes",
+        "si hubiera sabido habría llegado antes",
+        "si hubiera sabido hubiera venido antes",
+        "si hubiera sabido hubiera llegado antes",
+        "habría venido antes si lo hubiera sabido",
+        "habría llegado antes si lo hubiera sabido",
+        "hubiera venido antes si lo hubiera sabido",
+        "hubiera llegado antes si lo hubiera sabido"
+      ],
+      "forms": [
+        "hubiera sabido"
+      ],
+      "hints": [
+        {
+          "word": "known",
+          "es": "saber"
+        }
+      ],
+      "focus": "si + pluscuamperfecto de subjuntivo + condicional compuesto"
+    },
+    {
+      "id": "si-como-si-t003",
+      "en": "He acts as if he knew everything.",
+      "answers": [
+        "actúa como si lo supiera todo",
+        "se comporta como si lo supiera todo",
+        "actúa como si supiera todo",
+        "se comporta como si supiera todo"
+      ],
+      "forms": [
+        "supiera"
+      ],
+      "hints": [
+        {
+          "word": "acts",
+          "es": "actuar / comportarse"
+        },
+        {
+          "word": "knew",
+          "es": "saber"
+        }
+      ],
+      "focus": "como si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t004",
+      "en": "I wish I had gone to the concert.",
+      "answers": [
+        "ojalá hubiera ido al concierto",
+        "ojalá yo hubiera ido al concierto",
+        "ojalá hubiera ido a ese concierto",
+        "ojalá yo hubiera ido a ese concierto"
+      ],
+      "forms": [
+        "hubiera ido"
+      ],
+      "hints": [
+        {
+          "word": "gone",
+          "es": "ir"
+        }
+      ],
+      "focus": "ojalá + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t005",
+      "en": "If it rains tomorrow, we'll stay at home.",
+      "answers": [
+        "si mañana llueve nos quedaremos en casa",
+        "si mañana llueve nos quedamos en casa",
+        "si mañana llueve nos vamos a quedar en casa",
+        "si mañana llueve vamos a quedarnos en casa",
+        "si llueve mañana nos quedaremos en casa",
+        "si llueve mañana nos quedamos en casa",
+        "si llueve mañana nos vamos a quedar en casa",
+        "si llueve mañana vamos a quedarnos en casa"
+      ],
+      "forms": [
+        "llueve"
+      ],
+      "hints": [
+        {
+          "word": "rains",
+          "es": "llover"
+        },
+        {
+          "word": "stay",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "condición real: si + presente de indicativo"
+    },
+    {
+      "id": "si-como-si-t006",
+      "en": "If you came with us, it would be more fun.",
+      "answers": [
+        "si vinieras con nosotros sería más divertido",
+        "si viniera con nosotros sería más divertido",
+        "si vinierais con nosotros sería más divertido",
+        "si vinieran con nosotros sería más divertido",
+        "sería más divertido si vinieras con nosotros",
+        "sería más divertido si viniera con nosotros",
+        "sería más divertido si vinierais con nosotros",
+        "sería más divertido si vinieran con nosotros"
+      ],
+      "forms": [
+        "vinieras",
+        "viniera",
+        "vinierais",
+        "vinieran"
+      ],
+      "hints": [
+        {
+          "word": "came",
+          "es": "venir"
+        },
+        {
+          "word": "fun",
+          "es": "divertido"
+        }
+      ],
+      "focus": "si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-t007",
+      "en": "If she had told me the truth, I would have forgiven her.",
+      "answers": [
+        "si me hubiera dicho la verdad la habría perdonado",
+        "si me hubiera dicho la verdad la hubiera perdonado",
+        "la habría perdonado si me hubiera dicho la verdad",
+        "la hubiera perdonado si me hubiera dicho la verdad"
+      ],
+      "forms": [
+        "hubiera dicho"
+      ],
+      "hints": [
+        {
+          "word": "told",
+          "es": "decir"
+        },
+        {
+          "word": "forgiven",
+          "es": "perdonar"
+        }
+      ],
+      "focus": "si + pluscuamperfecto de subjuntivo + condicional compuesto"
+    },
+    {
+      "id": "si-como-si-t008",
+      "en": "If I were you, I wouldn't say anything.",
+      "answers": [
+        "si yo fuera tú no diría nada",
+        "si yo fuera usted no diría nada",
+        "si fuera tú no diría nada",
+        "si fuera usted no diría nada",
+        "yo que tú no diría nada",
+        "yo que usted no diría nada",
+        "no diría nada si fuera tú",
+        "no diría nada si fuera usted"
+      ],
+      "forms": [
+        "fuera",
+        "diría"
+      ],
+      "hints": [
+        {
+          "word": "were",
+          "es": "ser"
+        },
+        {
+          "word": "say",
+          "es": "decir"
+        }
+      ],
+      "focus": "si yo fuera tú / yo que tú + condicional"
+    },
+    {
+      "id": "si-como-si-t009",
+      "en": "If I had studied medicine, I would be a doctor now.",
+      "answers": [
+        "si hubiera estudiado medicina ahora sería médico",
+        "si hubiera estudiado medicina ahora sería médica",
+        "si hubiera estudiado medicina sería médico ahora",
+        "si hubiera estudiado medicina sería médica ahora",
+        "si hubiera estudiado medicina ya sería médico",
+        "si hubiera estudiado medicina ya sería médica"
+      ],
+      "forms": [
+        "hubiera estudiado"
+      ],
+      "hints": [
+        {
+          "word": "studied",
+          "es": "estudiar"
+        }
+      ],
+      "focus": "condición mixta: pasado irreal, consecuencia presente"
+    },
+    {
+      "id": "si-como-si-t010",
+      "en": "She looked at me as if she had seen a ghost.",
+      "answers": [
+        "me miró como si hubiera visto un fantasma",
+        "me ha mirado como si hubiera visto un fantasma",
+        "me miraba como si hubiera visto un fantasma"
+      ],
+      "forms": [
+        "hubiera visto"
+      ],
+      "hints": [
+        {
+          "word": "looked at",
+          "es": "mirar"
+        },
+        {
+          "word": "seen",
+          "es": "ver"
+        },
+        {
+          "word": "ghost",
+          "es": "el fantasma"
+        }
+      ],
+      "focus": "como si + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t011",
+      "en": "I wish I had more free time.",
+      "answers": [
+        "ojalá tuviera más tiempo libre",
+        "ojalá yo tuviera más tiempo libre"
+      ],
+      "forms": [
+        "tuviera"
+      ],
+      "hints": [
+        {
+          "word": "had",
+          "es": "tener"
+        }
+      ],
+      "focus": "ojalá + imperfecto de subjuntivo: deseo imposible"
+    },
+    {
+      "id": "si-como-si-t012",
+      "en": "If you need anything, call me.",
+      "answers": [
+        "si necesitas algo llámame",
+        "si necesita algo llámeme",
+        "si necesitáis algo llamadme",
+        "si necesitan algo llámenme"
+      ],
+      "forms": [
+        "necesitas",
+        "necesita",
+        "necesitáis",
+        "necesitan"
+      ],
+      "hints": [
+        {
+          "word": "need",
+          "es": "necesitar"
+        },
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "condición real: si + presente + imperativo"
+    },
+    {
+      "id": "si-como-si-t013",
+      "en": "If we left now, we would arrive on time.",
+      "answers": [
+        "si saliéramos ahora llegaríamos a tiempo",
+        "si saliéramos ahora llegaríamos a la hora",
+        "si saliéramos ahora llegaríamos puntuales",
+        "si nos fuéramos ahora llegaríamos a tiempo",
+        "si nos fuéramos ahora llegaríamos a la hora",
+        "si nos fuéramos ahora llegaríamos puntuales",
+        "llegaríamos a tiempo si saliéramos ahora",
+        "llegaríamos a tiempo si nos fuéramos ahora",
+        "llegaríamos a la hora si saliéramos ahora",
+        "llegaríamos a la hora si nos fuéramos ahora",
+        "llegaríamos puntuales si saliéramos ahora",
+        "llegaríamos puntuales si nos fuéramos ahora"
+      ],
+      "forms": [
+        "saliéramos",
+        "fuéramos"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "salir / irse"
+        },
+        {
+          "word": "arrive",
+          "es": "llegar"
+        }
+      ],
+      "focus": "si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-t014",
+      "en": "If they had invited us, we would have gone.",
+      "answers": [
+        "si nos hubieran invitado habríamos ido",
+        "si nos hubieran invitado hubiéramos ido",
+        "habríamos ido si nos hubieran invitado",
+        "hubiéramos ido si nos hubieran invitado"
+      ],
+      "forms": [
+        "hubieran invitado"
+      ],
+      "hints": [
+        {
+          "word": "invited",
+          "es": "invitar"
+        },
+        {
+          "word": "gone",
+          "es": "ir"
+        }
+      ],
+      "focus": "si + pluscuamperfecto de subjuntivo + condicional compuesto"
+    },
+    {
+      "id": "si-como-si-t015",
+      "en": "They talk to me as if I were a child.",
+      "answers": [
+        "me hablan como si fuera un niño",
+        "me hablan como si fuera una niña",
+        "me hablan como si fuera un crío",
+        "me hablan como si fuera una cría"
+      ],
+      "forms": [
+        "fuera"
+      ],
+      "hints": [
+        {
+          "word": "talk",
+          "es": "hablar"
+        },
+        {
+          "word": "were",
+          "es": "ser"
+        }
+      ],
+      "focus": "como si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t016",
+      "en": "If you heat ice, it melts.",
+      "answers": [
+        "si calientas el hielo se derrite",
+        "si calientas el hielo se funde",
+        "si calientas hielo se derrite",
+        "si calientas hielo se funde",
+        "si se calienta el hielo se derrite",
+        "si se calienta el hielo se funde"
+      ],
+      "forms": [
+        "calientas",
+        "calienta"
+      ],
+      "hints": [
+        {
+          "word": "heat",
+          "es": "calentar"
+        },
+        {
+          "word": "ice",
+          "es": "el hielo"
+        },
+        {
+          "word": "melts",
+          "es": "derretirse"
+        }
+      ],
+      "focus": "verdad general: si + presente de indicativo"
+    },
+    {
+      "id": "si-como-si-t017",
+      "en": "What would you do if you won the lottery?",
+      "answers": [
+        "qué harías si te tocara la lotería",
+        "qué haría si le tocara la lotería",
+        "qué haríais si os tocara la lotería",
+        "qué harían si les tocara la lotería",
+        "qué harías si ganaras la lotería",
+        "qué haría si ganara la lotería",
+        "qué haríais si ganarais la lotería",
+        "qué harían si ganaran la lotería"
+      ],
+      "forms": [
+        "tocara",
+        "ganaras",
+        "ganara",
+        "ganarais",
+        "ganaran"
+      ],
+      "hints": [
+        {
+          "word": "do",
+          "es": "hacer"
+        },
+        {
+          "word": "won the lottery",
+          "es": "tocar la lotería (a alguien)"
+        }
+      ],
+      "focus": "si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-t018",
+      "en": "I wish you had told me before.",
+      "answers": [
+        "ojalá me lo hubieras dicho antes",
+        "ojalá me lo hubiera dicho antes",
+        "ojalá me lo hubierais dicho antes",
+        "ojalá me lo hubieran dicho antes"
+      ],
+      "forms": [
+        "hubieras dicho",
+        "hubiera dicho",
+        "hubierais dicho",
+        "hubieran dicho"
+      ],
+      "hints": [
+        {
+          "word": "told",
+          "es": "decir"
+        }
+      ],
+      "focus": "ojalá + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t019",
+      "en": "If I could, I would help you.",
+      "answers": [
+        "si pudiera te ayudaría",
+        "si pudiera le ayudaría",
+        "si pudiera la ayudaría",
+        "si pudiera lo ayudaría",
+        "si pudiera os ayudaría",
+        "si pudiera les ayudaría",
+        "si pudiera las ayudaría",
+        "si pudiera los ayudaría",
+        "te ayudaría si pudiera",
+        "le ayudaría si pudiera",
+        "la ayudaría si pudiera",
+        "lo ayudaría si pudiera",
+        "os ayudaría si pudiera",
+        "les ayudaría si pudiera",
+        "las ayudaría si pudiera",
+        "los ayudaría si pudiera"
+      ],
+      "forms": [
+        "pudiera"
+      ],
+      "hints": [
+        {
+          "word": "could",
+          "es": "poder"
+        },
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-t020",
+      "en": "If you don't hurry, you'll miss the bus.",
+      "answers": [
+        "si no te das prisa perderás el autobús",
+        "si no te das prisa vas a perder el autobús",
+        "si no te das prisa pierdes el autobús",
+        "si no se da prisa perderá el autobús",
+        "si no se da prisa va a perder el autobús",
+        "si no se da prisa pierde el autobús",
+        "si no os dais prisa perderéis el autobús",
+        "si no os dais prisa vais a perder el autobús",
+        "si no os dais prisa perdéis el autobús",
+        "si no se dan prisa perderán el autobús",
+        "si no se dan prisa van a perder el autobús",
+        "si no se dan prisa pierden el autobús"
+      ],
+      "forms": [
+        "das",
+        "da",
+        "dais",
+        "dan"
+      ],
+      "hints": [
+        {
+          "word": "hurry",
+          "es": "darse prisa"
+        },
+        {
+          "word": "miss",
+          "es": "perder"
+        }
+      ],
+      "focus": "condición real: si + presente de indicativo + futuro"
+    },
+    {
+      "id": "si-como-si-t021",
+      "en": "If he had left earlier, he wouldn't have missed the train.",
+      "answers": [
+        "si hubiera salido antes no habría perdido el tren",
+        "si hubiera salido antes no hubiera perdido el tren",
+        "no habría perdido el tren si hubiera salido antes",
+        "no hubiera perdido el tren si hubiera salido antes"
+      ],
+      "forms": [
+        "hubiera salido"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "salir"
+        },
+        {
+          "word": "missed",
+          "es": "perder"
+        }
+      ],
+      "focus": "si + pluscuamperfecto de subjuntivo + condicional compuesto"
+    },
+    {
+      "id": "si-como-si-t022",
+      "en": "It's as if nothing had happened.",
+      "answers": [
+        "es como si no hubiera pasado nada",
+        "es como si no hubiera ocurrido nada",
+        "es como si nada hubiera pasado",
+        "es como si nada hubiera ocurrido"
+      ],
+      "forms": [
+        "hubiera pasado",
+        "hubiera ocurrido"
+      ],
+      "hints": [
+        {
+          "word": "happened",
+          "es": "pasar / ocurrir"
+        }
+      ],
+      "focus": "como si + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t023",
+      "en": "If they lived closer, we would see them more often.",
+      "answers": [
+        "si vivieran más cerca los veríamos más a menudo",
+        "si vivieran más cerca los veríamos más",
+        "si vivieran más cerca los veríamos con más frecuencia",
+        "si vivieran más cerca las veríamos más a menudo",
+        "si vivieran más cerca las veríamos más",
+        "si vivieran más cerca las veríamos con más frecuencia",
+        "si vivieran más cerca les veríamos más a menudo",
+        "si vivieran más cerca les veríamos más",
+        "si vivieran más cerca les veríamos con más frecuencia"
+      ],
+      "forms": [
+        "vivieran"
+      ],
+      "hints": [
+        {
+          "word": "lived",
+          "es": "vivir"
+        },
+        {
+          "word": "see",
+          "es": "ver"
+        }
+      ],
+      "focus": "si + imperfecto de subjuntivo + condicional"
+    },
+    {
+      "id": "si-como-si-t024",
+      "en": "If you had asked me, I would have helped you.",
+      "answers": [
+        "si me lo hubieras pedido te habría ayudado",
+        "si me lo hubieras pedido te hubiera ayudado",
+        "si me lo hubiera pedido le habría ayudado",
+        "si me lo hubiera pedido le hubiera ayudado",
+        "si me lo hubiera pedido la habría ayudado",
+        "si me lo hubiera pedido la hubiera ayudado",
+        "si me lo hubiera pedido lo habría ayudado",
+        "si me lo hubiera pedido lo hubiera ayudado",
+        "si me lo hubierais pedido os habría ayudado",
+        "si me lo hubierais pedido os hubiera ayudado",
+        "si me lo hubieran pedido les habría ayudado",
+        "si me lo hubieran pedido les hubiera ayudado",
+        "si me lo hubieran pedido los habría ayudado",
+        "si me lo hubieran pedido los hubiera ayudado",
+        "si me lo hubieran pedido las habría ayudado",
+        "si me lo hubieran pedido las hubiera ayudado"
+      ],
+      "forms": [
+        "hubieras pedido",
+        "hubiera pedido",
+        "hubierais pedido",
+        "hubieran pedido"
+      ],
+      "hints": [
+        {
+          "word": "asked",
+          "es": "pedir"
+        },
+        {
+          "word": "helped",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "si + pluscuamperfecto de subjuntivo + condicional compuesto"
+    },
+    {
+      "id": "si-como-si-t025",
+      "en": "If I finish early, I'll call you.",
+      "answers": [
+        "si termino pronto te llamaré",
+        "si termino pronto te llamo",
+        "si termino pronto te voy a llamar",
+        "si termino pronto voy a llamarte",
+        "si acabo pronto te llamaré",
+        "si acabo pronto te llamo",
+        "si acabo pronto te voy a llamar",
+        "si acabo pronto voy a llamarte",
+        "si termino pronto le llamaré",
+        "si termino pronto le llamo",
+        "si termino pronto os llamaré",
+        "si termino pronto os llamo",
+        "si termino pronto les llamaré",
+        "si termino pronto les llamo",
+        "si acabo pronto le llamaré",
+        "si acabo pronto le llamo",
+        "si acabo pronto os llamaré",
+        "si acabo pronto os llamo",
+        "si acabo pronto les llamaré",
+        "si acabo pronto les llamo"
+      ],
+      "forms": [
+        "termino",
+        "acabo"
+      ],
+      "hints": [
+        {
+          "word": "finish",
+          "es": "terminar / acabar"
+        },
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "condición real: si + presente de indicativo"
+    },
+    {
+      "id": "si-como-si-t026",
+      "en": "If I hadn't lost my keys, I'd be at home now.",
+      "answers": [
+        "si no hubiera perdido las llaves ahora estaría en casa",
+        "si no hubiera perdido las llaves estaría en casa ahora",
+        "si no hubiera perdido mis llaves ahora estaría en casa",
+        "si no hubiera perdido mis llaves estaría en casa ahora"
+      ],
+      "forms": [
+        "hubiera perdido"
+      ],
+      "hints": [
+        {
+          "word": "lost",
+          "es": "perder"
+        },
+        {
+          "word": "keys",
+          "es": "las llaves"
+        }
+      ],
+      "focus": "condición mixta: pasado irreal, consecuencia presente"
+    },
+    {
+      "id": "si-como-si-t027",
+      "en": "We're spending money as if we were rich.",
+      "answers": [
+        "gastamos dinero como si fuéramos ricos",
+        "gastamos dinero como si fuéramos ricas",
+        "gastamos el dinero como si fuéramos ricos",
+        "gastamos el dinero como si fuéramos ricas",
+        "estamos gastando dinero como si fuéramos ricos",
+        "estamos gastando dinero como si fuéramos ricas",
+        "estamos gastando el dinero como si fuéramos ricos",
+        "estamos gastando el dinero como si fuéramos ricas"
+      ],
+      "forms": [
+        "fuéramos"
+      ],
+      "hints": [
+        {
+          "word": "spending",
+          "es": "gastar"
+        },
+        {
+          "word": "rich",
+          "es": "rico"
+        }
+      ],
+      "focus": "como si + imperfecto de subjuntivo"
+    },
+    {
+      "id": "si-como-si-t028",
+      "en": "I wish it were Friday already.",
+      "answers": [
+        "ojalá fuera viernes ya",
+        "ojalá ya fuera viernes"
+      ],
+      "forms": [
+        "fuera"
+      ],
+      "hints": [
+        {
+          "word": "were",
+          "es": "ser"
+        }
+      ],
+      "focus": "ojalá + imperfecto de subjuntivo: deseo imposible"
+    },
+    {
+      "id": "si-como-si-t029",
+      "en": "If you see Marta, say hello from me.",
+      "answers": [
+        "si ves a marta salúdala de mi parte",
+        "si ves a marta dale recuerdos de mi parte",
+        "si ve a marta salúdela de mi parte",
+        "si ve a marta dele recuerdos de mi parte",
+        "si veis a marta saludadla de mi parte",
+        "si veis a marta dadle recuerdos de mi parte",
+        "si ven a marta salúdenla de mi parte",
+        "si ven a marta denle recuerdos de mi parte"
+      ],
+      "forms": [
+        "ves",
+        "ve",
+        "veis",
+        "ven"
+      ],
+      "hints": [
+        {
+          "word": "see",
+          "es": "ver"
+        },
+        {
+          "word": "say hello",
+          "es": "saludar"
+        }
+      ],
+      "focus": "condición real: si + presente + imperativo"
+    },
+    {
+      "id": "si-como-si-t030",
+      "en": "If you want, we can go tomorrow.",
+      "answers": [
+        "si quieres podemos ir mañana",
+        "si quiere podemos ir mañana",
+        "si queréis podemos ir mañana",
+        "si quieren podemos ir mañana",
+        "si quieres mañana podemos ir",
+        "si quiere mañana podemos ir",
+        "si queréis mañana podemos ir",
+        "si quieren mañana podemos ir"
+      ],
+      "forms": [
+        "quieres",
+        "quiere",
+        "queréis",
+        "quieren"
+      ],
+      "hints": [
+        {
+          "word": "want",
+          "es": "querer"
+        }
+      ],
+      "focus": "condición real: si + presente de indicativo"
+    }
+  ],
+  "video": {
+    "src": "video/si-como-si.mp4",
+    "captions": "video/si-como-si.vtt",
+    "poster": "video/si-como-si-poster.png"
+  }
+}

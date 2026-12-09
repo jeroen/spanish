@@ -1,0 +1,1200 @@
+{
+  "id": "relativas",
+  "title": "Busco a alguien que sepa…: oraciones de relativo",
+  "description": "El subjuntivo en las oraciones de relativo: antecedente conocido o desconocido, negación, lo que / donde / quien + subjuntivo.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo#a-el-subjuntivo-en-oraciones-subor",
+  "rules": [
+    {
+      "title": "Antecedente conocido: indicativo",
+      "intro": "En una oración de relativo, el modo depende de si la persona o cosa existe y la conocemos.",
+      "items": [
+        {
+          "rule": "**que** + indicativo: la persona o cosa existe y es concreta",
+          "examples": [
+            "Tengo un amigo que **habla** chino.",
+            "Vivo en un piso que **tiene** terraza."
+          ]
+        },
+        {
+          "rule": "Con artículo definido (**al profesor que**…) la persona es concreta: indicativo",
+          "examples": [
+            "Busco al profesor que **da** clases de piano."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Antecedente desconocido o deseado: subjuntivo",
+      "items": [
+        {
+          "rule": "**buscar / necesitar / querer** + algo que + subjuntivo: no sé si existe",
+          "examples": [
+            "Busco un piso que **tenga** terraza.",
+            "Necesitamos a alguien que **sepa** inglés."
+          ]
+        },
+        {
+          "rule": "La **a** personal desaparece con una persona indeterminada (pero se mantiene con alguien / nadie)",
+          "examples": [
+            "Busco un profesor que **tenga** paciencia.",
+            "Busco al profesor que **tiene** paciencia."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Negación y preguntas: subjuntivo",
+      "items": [
+        {
+          "rule": "**no hay nadie / nada / ningún…** que + subjuntivo: no existe",
+          "examples": [
+            "No hay nadie que lo **sepa**.",
+            "No conozco a nadie que **viva** allí."
+          ]
+        },
+        {
+          "rule": "**¿hay alguien / algún…** que + subjuntivo?: no sé si existe",
+          "examples": [
+            "¿Hay alguien que **pueda** ayudarme?",
+            "¿Conoces algún bar que **abra** los lunes?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "lo que, donde, como, quien, el que",
+      "items": [
+        {
+          "rule": "+ subjuntivo: algo futuro o no especificado",
+          "examples": [
+            "Haz lo que **quieras**.",
+            "Iremos donde **digas**.",
+            "Como tú **digas**."
+          ]
+        },
+        {
+          "rule": "**el que / quien** + subjuntivo: cualquier persona que…",
+          "examples": [
+            "El que **llegue** primero gana.",
+            "Quien **quiera** venir, que venga."
+          ]
+        },
+        {
+          "rule": "+ indicativo: algo conocido o habitual",
+          "examples": [
+            "Siempre hago lo que **quiero**.",
+            "Vivo cerca de donde **trabajo**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "cualquier / cualquiera que",
+      "items": [
+        {
+          "rule": "**cualquier** + sustantivo + **que** + subjuntivo",
+          "examples": [
+            "Cualquier persona que **venga** será bienvenida."
+          ]
+        },
+        {
+          "rule": "**cualquiera que** + subjuntivo",
+          "examples": [
+            "Pregunta a cualquiera que **veas**."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "relativas-001",
+      "sentence": "Busco un piso que ___ terraza y mucha luz.",
+      "hint": "tener",
+      "answers": [
+        "tenga"
+      ],
+      "trigger": "antecedente desconocido",
+      "explanation": "busco + algo que no conozco: subjuntivo"
+    },
+    {
+      "id": "relativas-002",
+      "sentence": "Tengo un compañero de piso que ___ de maravilla.",
+      "hint": "cocinar",
+      "answers": [
+        "cocina"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "la persona existe y la conozco: indicativo"
+    },
+    {
+      "id": "relativas-003",
+      "sentence": "¿Hay alguien aquí que ___ arreglar una bici?",
+      "hint": "saber",
+      "answers": [
+        "sepa"
+      ],
+      "trigger": "¿hay alguien que…?",
+      "explanation": "pregunta por alguien que quizá no existe: subjuntivo"
+    },
+    {
+      "id": "relativas-004",
+      "sentence": "No conozco a nadie que ___ en Bilbao.",
+      "hint": "vivir",
+      "answers": [
+        "viva"
+      ],
+      "trigger": "no conozco a nadie que",
+      "explanation": "antecedente negado: subjuntivo"
+    },
+    {
+      "id": "relativas-005",
+      "sentence": "En mi clase no hay nadie que ___ alemán.",
+      "hint": "hablar",
+      "answers": [
+        "hable"
+      ],
+      "trigger": "no hay nadie que",
+      "explanation": "no hay nadie que + subjuntivo"
+    },
+    {
+      "id": "relativas-006",
+      "sentence": "Necesitamos una canguro que ___ quedarse los viernes por la noche.",
+      "hint": "poder",
+      "answers": [
+        "pueda"
+      ],
+      "trigger": "necesitar + antecedente desconocido",
+      "explanation": "necesitamos una persona aún desconocida: subjuntivo"
+    },
+    {
+      "id": "relativas-007",
+      "sentence": "Haz lo que ___, pero luego no te quejes.",
+      "hint": "querer, tú",
+      "answers": [
+        "quieras"
+      ],
+      "trigger": "lo que + no especificado",
+      "explanation": "lo que + subjuntivo: cualquier cosa"
+    },
+    {
+      "id": "relativas-008",
+      "sentence": "Elige tú: iremos donde ___.",
+      "hint": "decir, tú",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "donde + no especificado",
+      "explanation": "donde + subjuntivo: lugar aún no decidido"
+    },
+    {
+      "id": "relativas-009",
+      "sentence": "El que ___ primero a la meta se lleva el premio.",
+      "hint": "llegar",
+      "answers": [
+        "llegue"
+      ],
+      "trigger": "el que + no especificado",
+      "explanation": "el que + subjuntivo: no sabemos quién será"
+    },
+    {
+      "id": "relativas-010",
+      "sentence": "—¿Lo pinto de azul o de blanco, señora? —Como usted ___.",
+      "hint": "decir",
+      "answers": [
+        "diga"
+      ],
+      "trigger": "como + no especificado",
+      "explanation": "como + subjuntivo: la manera aún no está decidida"
+    },
+    {
+      "id": "relativas-011",
+      "sentence": "Los domingos siempre hago lo que ___: nada.",
+      "hint": "querer, yo",
+      "answers": [
+        "quiero"
+      ],
+      "trigger": "lo que + habitual",
+      "explanation": "lo que + indicativo: algo habitual y conocido"
+    },
+    {
+      "id": "relativas-012",
+      "sentence": "Vivo muy cerca de donde ___, así que voy andando a la oficina.",
+      "hint": "trabajar, yo",
+      "answers": [
+        "trabajo"
+      ],
+      "trigger": "donde + conocido",
+      "explanation": "donde + indicativo: lugar conocido"
+    },
+    {
+      "id": "relativas-013",
+      "sentence": "Cualquier persona que ___ a la fiesta tiene que traer algo de comer.",
+      "hint": "venir",
+      "answers": [
+        "venga"
+      ],
+      "trigger": "cualquier… que",
+      "explanation": "cualquier persona que + subjuntivo"
+    },
+    {
+      "id": "relativas-014",
+      "sentence": "Buscamos un hotel que ___ cerca de la playa y que no sea muy caro.",
+      "hint": "estar",
+      "answers": [
+        "esté"
+      ],
+      "trigger": "antecedente desconocido",
+      "explanation": "buscamos algo aún desconocido: subjuntivo"
+    },
+    {
+      "id": "relativas-015",
+      "sentence": "Al final hemos encontrado un hotel que ___ a cinco minutos de la playa.",
+      "hint": "estar",
+      "answers": [
+        "está"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "el hotel ya existe y lo conocemos: indicativo"
+    },
+    {
+      "id": "relativas-016",
+      "sentence": "Mi hermana quiere un novio que la ___ reír.",
+      "hint": "hacer",
+      "answers": [
+        "haga"
+      ],
+      "trigger": "querer + antecedente deseado",
+      "explanation": "antecedente deseado, no concreto: subjuntivo"
+    },
+    {
+      "id": "relativas-017",
+      "sentence": "¿Conoces algún restaurante que ___ los lunes?",
+      "hint": "abrir",
+      "answers": [
+        "abra"
+      ],
+      "trigger": "¿conoces algún…?",
+      "explanation": "pregunta por algo que quizá no existe: subjuntivo"
+    },
+    {
+      "id": "relativas-018",
+      "sentence": "Conozco un restaurante que ___ los lunes; te apunto la dirección.",
+      "hint": "abrir",
+      "answers": [
+        "abre"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "lo conozco, existe: indicativo"
+    },
+    {
+      "id": "relativas-019",
+      "sentence": "No hay nada que ___ hacer ya: el plazo terminó ayer.",
+      "hint": "poder, tú",
+      "answers": [
+        "puedas"
+      ],
+      "trigger": "no hay nada que",
+      "explanation": "no hay nada que + subjuntivo"
+    },
+    {
+      "id": "relativas-020",
+      "sentence": "Quien ___ apuntarse a la excursión, que hable con Marta.",
+      "hint": "querer",
+      "answers": [
+        "quiera"
+      ],
+      "trigger": "quien + no especificado",
+      "explanation": "quien + subjuntivo: cualquier persona"
+    },
+    {
+      "id": "relativas-021",
+      "sentence": "Los que ___ el examen pueden salir de la clase en silencio.",
+      "hint": "terminar",
+      "answers": [
+        "terminen",
+        "hayan terminado"
+      ],
+      "trigger": "los que + no especificado",
+      "explanation": "los que + subjuntivo: no sabemos quiénes serán"
+    },
+    {
+      "id": "relativas-022",
+      "sentence": "Busco a la profesora que ___ clases de guitarra los martes: ¿sabes si ha llegado ya?",
+      "hint": "dar",
+      "answers": [
+        "da"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "persona concreta (a la profesora): indicativo"
+    },
+    {
+      "id": "relativas-023",
+      "sentence": "Busco un profesor particular que me ___ con las matemáticas.",
+      "hint": "ayudar",
+      "answers": [
+        "ayude"
+      ],
+      "trigger": "antecedente desconocido",
+      "explanation": "un profesor cualquiera, sin a personal: subjuntivo"
+    },
+    {
+      "id": "relativas-024",
+      "sentence": "Cada niño puede traer el juguete que ___.",
+      "hint": "preferir",
+      "answers": [
+        "prefiera"
+      ],
+      "trigger": "el que + no especificado",
+      "explanation": "juguete aún no elegido: subjuntivo"
+    },
+    {
+      "id": "relativas-025",
+      "sentence": "No tengo ningún amigo que ___ vegetariano.",
+      "hint": "ser",
+      "answers": [
+        "sea"
+      ],
+      "trigger": "ningún… que",
+      "explanation": "antecedente negado: subjuntivo"
+    },
+    {
+      "id": "relativas-026",
+      "sentence": "¿Hay algún bar por aquí que ___ los partidos de fútbol?",
+      "hint": "poner",
+      "answers": [
+        "ponga"
+      ],
+      "trigger": "¿hay algún…?",
+      "explanation": "no sé si existe: subjuntivo"
+    },
+    {
+      "id": "relativas-027",
+      "sentence": "Tengo una vecina que ___ la música a tope todas las noches.",
+      "hint": "poner",
+      "answers": [
+        "pone"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "persona concreta y conocida: indicativo"
+    },
+    {
+      "id": "relativas-028",
+      "sentence": "Necesito un tren que ___ directo a Valencia, sin transbordos.",
+      "hint": "ir",
+      "answers": [
+        "vaya"
+      ],
+      "trigger": "necesitar + antecedente desconocido",
+      "explanation": "necesito algo que no sé si existe: subjuntivo"
+    },
+    {
+      "id": "relativas-029",
+      "sentence": "Aparca donde ___, que llegamos tarde.",
+      "hint": "poder, tú",
+      "answers": [
+        "puedas"
+      ],
+      "trigger": "donde + no especificado",
+      "explanation": "donde + subjuntivo: lugar aún no conocido"
+    },
+    {
+      "id": "relativas-030",
+      "sentence": "Puedes invitar a quien ___ a tu cumpleaños.",
+      "hint": "querer, tú",
+      "answers": [
+        "quieras"
+      ],
+      "trigger": "quien + no especificado",
+      "explanation": "a quien + subjuntivo: cualquier persona"
+    },
+    {
+      "id": "relativas-031",
+      "sentence": "Dile a cualquiera que ___ que estoy de viaje.",
+      "hint": "preguntar",
+      "answers": [
+        "pregunte"
+      ],
+      "trigger": "cualquiera que",
+      "explanation": "cualquiera que + subjuntivo"
+    },
+    {
+      "id": "relativas-032",
+      "sentence": "En mi pueblo hay un médico que ___ a todo el mundo.",
+      "hint": "conocer",
+      "answers": [
+        "conoce"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "existe un médico concreto: indicativo"
+    },
+    {
+      "id": "relativas-033",
+      "sentence": "Mis padres buscan un pueblo tranquilo donde ___ jubilarse.",
+      "hint": "poder",
+      "answers": [
+        "puedan"
+      ],
+      "trigger": "donde + antecedente desconocido",
+      "explanation": "un pueblo aún desconocido: subjuntivo"
+    },
+    {
+      "id": "relativas-034",
+      "sentence": "Mis padres viven en un pueblo donde no ___ ni farmacia.",
+      "hint": "haber",
+      "answers": [
+        "hay"
+      ],
+      "trigger": "donde + conocido",
+      "explanation": "lugar concreto y conocido: indicativo"
+    },
+    {
+      "id": "relativas-035",
+      "sentence": "En esta oficina no hay nadie que ___ comida de casa: todos comen en el bar.",
+      "hint": "traer",
+      "answers": [
+        "traiga"
+      ],
+      "trigger": "no hay nadie que",
+      "explanation": "no hay nadie que + subjuntivo"
+    },
+    {
+      "id": "relativas-036",
+      "sentence": "Haremos lo que ___ los médicos.",
+      "hint": "decir",
+      "answers": [
+        "digan"
+      ],
+      "trigger": "lo que + futuro",
+      "explanation": "lo que + subjuntivo: aún no lo han dicho"
+    },
+    {
+      "id": "relativas-037",
+      "sentence": "Siempre haces lo que te ___ tu madre; ¿no tienes opinión propia?",
+      "hint": "decir",
+      "answers": [
+        "dice"
+      ],
+      "trigger": "lo que + habitual",
+      "explanation": "lo que + indicativo: hecho habitual"
+    },
+    {
+      "id": "relativas-038",
+      "sentence": "Podéis sentaros donde ___.",
+      "hint": "querer, vosotros",
+      "answers": [
+        "queráis"
+      ],
+      "trigger": "donde + no especificado",
+      "explanation": "donde + subjuntivo: cualquier sitio"
+    },
+    {
+      "id": "relativas-039",
+      "sentence": "Pedid lo que os ___, que invito yo.",
+      "hint": "apetecer",
+      "answers": [
+        "apetezca"
+      ],
+      "trigger": "lo que + no especificado",
+      "explanation": "lo que + subjuntivo: cualquier cosa"
+    },
+    {
+      "id": "relativas-040",
+      "sentence": "Esta es la chica que ___ en el anuncio de la tele.",
+      "hint": "salir",
+      "answers": [
+        "sale"
+      ],
+      "trigger": "antecedente conocido",
+      "explanation": "persona concreta: indicativo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "relativas-t001",
+      "en": "I'm looking for a flat that has a terrace.",
+      "answers": [
+        "busco un piso que tenga terraza",
+        "busco un piso que tenga una terraza",
+        "estoy buscando un piso que tenga terraza",
+        "estoy buscando un piso que tenga una terraza"
+      ],
+      "forms": [
+        "tenga"
+      ],
+      "hints": [
+        {
+          "word": "flat",
+          "es": "el piso"
+        },
+        {
+          "word": "has",
+          "es": "tener"
+        },
+        {
+          "word": "terrace",
+          "es": "la terraza"
+        }
+      ],
+      "focus": "antecedente desconocido: subjuntivo"
+    },
+    {
+      "id": "relativas-t002",
+      "en": "I have a friend who speaks Chinese.",
+      "answers": [
+        "tengo un amigo que habla chino",
+        "tengo una amiga que habla chino"
+      ],
+      "forms": [
+        "habla"
+      ],
+      "hints": [
+        {
+          "word": "speaks",
+          "es": "hablar"
+        }
+      ],
+      "focus": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "relativas-t003",
+      "en": "Is there anyone who can help me?",
+      "answers": [
+        "hay alguien que pueda ayudarme",
+        "hay alguien que me pueda ayudar"
+      ],
+      "forms": [
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "¿hay alguien que…? + subjuntivo"
+    },
+    {
+      "id": "relativas-t004",
+      "en": "There's nobody who knows the answer.",
+      "answers": [
+        "no hay nadie que sepa la respuesta",
+        "nadie sabe la respuesta"
+      ],
+      "forms": [
+        "sepa",
+        "sabe"
+      ],
+      "hints": [
+        {
+          "word": "knows",
+          "es": "saber"
+        }
+      ],
+      "focus": "no hay nadie que + subjuntivo"
+    },
+    {
+      "id": "relativas-t005",
+      "en": "I don't know anyone who lives in Seville.",
+      "answers": [
+        "no conozco a nadie que viva en sevilla"
+      ],
+      "forms": [
+        "viva"
+      ],
+      "hints": [
+        {
+          "word": "lives",
+          "es": "vivir"
+        }
+      ],
+      "focus": "no conozco a nadie que + subjuntivo"
+    },
+    {
+      "id": "relativas-t006",
+      "en": "Do whatever you want.",
+      "answers": [
+        "haz lo que quieras",
+        "haga lo que quiera",
+        "haced lo que queráis",
+        "hagan lo que quieran"
+      ],
+      "forms": [
+        "quieras",
+        "quiera",
+        "queráis",
+        "quieran"
+      ],
+      "hints": [
+        {
+          "word": "want",
+          "es": "querer"
+        }
+      ],
+      "focus": "lo que + subjuntivo: cualquier cosa"
+    },
+    {
+      "id": "relativas-t007",
+      "en": "We'll go wherever you say.",
+      "answers": [
+        "iremos donde digas",
+        "iremos donde diga",
+        "iremos donde digáis",
+        "iremos adonde digas",
+        "iremos adonde diga",
+        "iremos adonde digáis",
+        "vamos a ir donde digas",
+        "vamos a ir donde diga",
+        "vamos a ir donde digáis",
+        "vamos a ir adonde digas",
+        "vamos a ir adonde diga",
+        "vamos a ir adonde digáis"
+      ],
+      "forms": [
+        "digas",
+        "diga",
+        "digáis"
+      ],
+      "hints": [
+        {
+          "word": "say",
+          "es": "decir"
+        }
+      ],
+      "focus": "donde + subjuntivo: lugar no decidido"
+    },
+    {
+      "id": "relativas-t008",
+      "en": "Whoever arrives first wins.",
+      "answers": [
+        "el que llegue primero gana",
+        "quien llegue primero gana",
+        "la que llegue primero gana",
+        "el primero que llegue gana"
+      ],
+      "forms": [
+        "llegue"
+      ],
+      "hints": [
+        {
+          "word": "arrives",
+          "es": "llegar"
+        },
+        {
+          "word": "wins",
+          "es": "ganar"
+        }
+      ],
+      "focus": "el que / quien + subjuntivo"
+    },
+    {
+      "id": "relativas-t009",
+      "en": "I always do what I want.",
+      "answers": [
+        "siempre hago lo que quiero",
+        "hago siempre lo que quiero"
+      ],
+      "forms": [
+        "quiero"
+      ],
+      "hints": [
+        {
+          "word": "want",
+          "es": "querer"
+        }
+      ],
+      "focus": "lo que + indicativo: algo habitual"
+    },
+    {
+      "id": "relativas-t010",
+      "en": "We need someone who speaks English and German.",
+      "answers": [
+        "necesitamos a alguien que hable inglés y alemán",
+        "necesitamos una persona que hable inglés y alemán",
+        "necesitamos a una persona que hable inglés y alemán"
+      ],
+      "forms": [
+        "hable"
+      ],
+      "hints": [
+        {
+          "word": "speaks",
+          "es": "hablar"
+        }
+      ],
+      "focus": "necesitar + antecedente desconocido: subjuntivo"
+    },
+    {
+      "id": "relativas-t011",
+      "en": "Do you know a restaurant that's open on Sundays?",
+      "answers": [
+        "conoces algún restaurante que abra los domingos",
+        "conoces algún restaurante que esté abierto los domingos",
+        "conoces un restaurante que abra los domingos",
+        "conoces un restaurante que esté abierto los domingos",
+        "conoce algún restaurante que abra los domingos",
+        "conoce algún restaurante que esté abierto los domingos",
+        "conoce un restaurante que abra los domingos",
+        "conoce un restaurante que esté abierto los domingos"
+      ],
+      "forms": [
+        "abra",
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "open",
+          "es": "abrir"
+        }
+      ],
+      "focus": "¿conoces algún…? + subjuntivo"
+    },
+    {
+      "id": "relativas-t012",
+      "en": "I know a restaurant that's open on Sundays.",
+      "answers": [
+        "conozco un restaurante que abre los domingos",
+        "conozco un restaurante que está abierto los domingos"
+      ],
+      "forms": [
+        "abre",
+        "está"
+      ],
+      "hints": [
+        {
+          "word": "open",
+          "es": "abrir"
+        }
+      ],
+      "focus": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "relativas-t013",
+      "en": "You can invite whoever you want.",
+      "answers": [
+        "puedes invitar a quien quieras",
+        "puedes invitar a quienes quieras",
+        "puede invitar a quien quiera",
+        "podéis invitar a quien queráis"
+      ],
+      "forms": [
+        "quieras",
+        "quiera",
+        "queráis"
+      ],
+      "hints": [
+        {
+          "word": "invite",
+          "es": "invitar"
+        }
+      ],
+      "focus": "a quien + subjuntivo: cualquier persona"
+    },
+    {
+      "id": "relativas-t014",
+      "en": "I live near where I work.",
+      "answers": [
+        "vivo cerca de donde trabajo"
+      ],
+      "forms": [
+        "trabajo"
+      ],
+      "hints": [
+        {
+          "word": "work",
+          "es": "trabajar"
+        }
+      ],
+      "focus": "donde + indicativo: lugar conocido"
+    },
+    {
+      "id": "relativas-t015",
+      "en": "There's nothing you can do.",
+      "answers": [
+        "no hay nada que puedas hacer",
+        "no hay nada que pueda hacer",
+        "no hay nada que podáis hacer",
+        "no hay nada que puedan hacer"
+      ],
+      "forms": [
+        "puedas",
+        "pueda",
+        "podáis",
+        "puedan"
+      ],
+      "hints": [
+        {
+          "word": "do",
+          "es": "hacer"
+        }
+      ],
+      "focus": "no hay nada que + subjuntivo"
+    },
+    {
+      "id": "relativas-t016",
+      "en": "We'll do it however you want.",
+      "answers": [
+        "lo haremos como quieras",
+        "lo haremos como usted quiera",
+        "lo haremos como queráis",
+        "lo vamos a hacer como quieras",
+        "lo vamos a hacer como usted quiera",
+        "lo vamos a hacer como queráis",
+        "vamos a hacerlo como quieras",
+        "vamos a hacerlo como usted quiera",
+        "vamos a hacerlo como queráis"
+      ],
+      "forms": [
+        "quieras",
+        "quiera",
+        "queráis"
+      ],
+      "hints": [
+        {
+          "word": "want",
+          "es": "querer"
+        }
+      ],
+      "focus": "como + subjuntivo: manera no decidida"
+    },
+    {
+      "id": "relativas-t017",
+      "en": "Anyone who wants to come is welcome.",
+      "answers": [
+        "cualquiera que quiera venir es bienvenido",
+        "quien quiera venir es bienvenido",
+        "el que quiera venir es bienvenido",
+        "todo el que quiera venir es bienvenido",
+        "cualquier persona que quiera venir es bienvenida"
+      ],
+      "forms": [
+        "quiera"
+      ],
+      "hints": [
+        {
+          "word": "welcome",
+          "es": "bienvenido"
+        }
+      ],
+      "focus": "cualquiera que / quien + subjuntivo"
+    },
+    {
+      "id": "relativas-t018",
+      "en": "I need a car that doesn't use much petrol.",
+      "answers": [
+        "necesito un coche que no gaste mucha gasolina",
+        "necesito un coche que gaste poca gasolina",
+        "necesito un coche que no consuma mucha gasolina",
+        "necesito un coche que consuma poca gasolina"
+      ],
+      "forms": [
+        "gaste",
+        "consuma"
+      ],
+      "hints": [
+        {
+          "word": "use",
+          "es": "gastar"
+        },
+        {
+          "word": "petrol",
+          "es": "la gasolina"
+        }
+      ],
+      "focus": "antecedente deseado: subjuntivo"
+    },
+    {
+      "id": "relativas-t019",
+      "en": "My brother has a car that uses very little petrol.",
+      "answers": [
+        "mi hermano tiene un coche que gasta muy poca gasolina",
+        "mi hermano tiene un coche que consume muy poca gasolina"
+      ],
+      "forms": [
+        "gasta",
+        "consume"
+      ],
+      "hints": [
+        {
+          "word": "uses",
+          "es": "gastar"
+        },
+        {
+          "word": "petrol",
+          "es": "la gasolina"
+        }
+      ],
+      "focus": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "relativas-t020",
+      "en": "Is there a pharmacy near here that's open now?",
+      "answers": [
+        "hay alguna farmacia por aquí que esté abierta ahora",
+        "hay alguna farmacia cerca de aquí que esté abierta ahora",
+        "hay una farmacia por aquí que esté abierta ahora",
+        "hay una farmacia cerca de aquí que esté abierta ahora"
+      ],
+      "forms": [
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "pharmacy",
+          "es": "la farmacia"
+        },
+        {
+          "word": "open",
+          "es": "abierto"
+        }
+      ],
+      "focus": "¿hay alguna…? + subjuntivo"
+    },
+    {
+      "id": "relativas-t021",
+      "en": "In my village there's nobody who doesn't know my grandmother.",
+      "answers": [
+        "en mi pueblo no hay nadie que no conozca a mi abuela",
+        "no hay nadie en mi pueblo que no conozca a mi abuela"
+      ],
+      "forms": [
+        "conozca"
+      ],
+      "hints": [
+        {
+          "word": "village",
+          "es": "el pueblo"
+        },
+        {
+          "word": "know",
+          "es": "conocer"
+        }
+      ],
+      "focus": "no hay nadie que + subjuntivo"
+    },
+    {
+      "id": "relativas-t022",
+      "en": "Order whatever you like; I'm paying.",
+      "answers": [
+        "pide lo que quieras invito yo",
+        "pide lo que quieras pago yo",
+        "pide lo que te apetezca invito yo",
+        "pide lo que te apetezca pago yo",
+        "pedid lo que queráis invito yo",
+        "pedid lo que queráis pago yo",
+        "pedid lo que os apetezca invito yo",
+        "pedid lo que os apetezca pago yo"
+      ],
+      "forms": [
+        "quieras",
+        "apetezca",
+        "queráis"
+      ],
+      "hints": [
+        {
+          "word": "Order",
+          "es": "pedir"
+        },
+        {
+          "word": "like",
+          "es": "querer / apetecer"
+        }
+      ],
+      "focus": "lo que + subjuntivo: cualquier cosa"
+    },
+    {
+      "id": "relativas-t023",
+      "en": "I'm looking for the teacher who teaches piano.",
+      "answers": [
+        "busco al profesor que da clases de piano",
+        "busco al profesor que enseña piano",
+        "busco a la profesora que da clases de piano",
+        "busco a la profesora que enseña piano",
+        "estoy buscando al profesor que da clases de piano",
+        "estoy buscando al profesor que enseña piano",
+        "estoy buscando a la profesora que da clases de piano",
+        "estoy buscando a la profesora que enseña piano"
+      ],
+      "forms": [
+        "da",
+        "enseña"
+      ],
+      "hints": [
+        {
+          "word": "teaches",
+          "es": "dar clases"
+        }
+      ],
+      "focus": "persona concreta (al profesor): indicativo"
+    },
+    {
+      "id": "relativas-t024",
+      "en": "We're looking for a babysitter who can work at weekends.",
+      "answers": [
+        "buscamos una canguro que pueda trabajar los fines de semana",
+        "buscamos un canguro que pueda trabajar los fines de semana",
+        "buscamos una niñera que pueda trabajar los fines de semana"
+      ],
+      "forms": [
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "babysitter",
+          "es": "el / la canguro"
+        },
+        {
+          "word": "work",
+          "es": "trabajar"
+        }
+      ],
+      "focus": "antecedente desconocido: subjuntivo, sin a personal"
+    },
+    {
+      "id": "relativas-t025",
+      "en": "Ask anyone you see.",
+      "answers": [
+        "pregúntale a cualquiera que veas",
+        "pregunta a cualquiera que veas",
+        "pregunta a cualquier persona que veas",
+        "pregúntele a cualquiera que vea",
+        "preguntad a cualquiera que veáis"
+      ],
+      "forms": [
+        "veas",
+        "vea",
+        "veáis"
+      ],
+      "hints": [
+        {
+          "word": "Ask",
+          "es": "preguntar"
+        },
+        {
+          "word": "see",
+          "es": "ver"
+        }
+      ],
+      "focus": "cualquiera que + subjuntivo"
+    },
+    {
+      "id": "relativas-t026",
+      "en": "Is there anything I can do for you?",
+      "answers": [
+        "hay algo que pueda hacer por ti",
+        "hay algo que pueda hacer por usted",
+        "hay algo que pueda hacer por vosotros",
+        "hay algo que pueda hacer por ustedes"
+      ],
+      "forms": [
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "do",
+          "es": "hacer"
+        }
+      ],
+      "focus": "¿hay algo que…? + subjuntivo"
+    },
+    {
+      "id": "relativas-t027",
+      "en": "This is the book everyone is talking about.",
+      "answers": [
+        "este es el libro del que habla todo el mundo",
+        "este es el libro del que todo el mundo habla",
+        "este es el libro del que está hablando todo el mundo",
+        "este es el libro del que hablan todos"
+      ],
+      "forms": [
+        "habla",
+        "está hablando",
+        "hablan"
+      ],
+      "hints": [
+        {
+          "word": "talking",
+          "es": "hablar"
+        }
+      ],
+      "focus": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "relativas-t028",
+      "en": "Those who finish early can leave.",
+      "answers": [
+        "los que terminen pronto pueden irse",
+        "los que terminen pronto se pueden ir",
+        "los que terminen antes pueden irse",
+        "los que terminen antes se pueden ir",
+        "quienes terminen pronto pueden irse",
+        "quienes terminen pronto se pueden ir",
+        "quienes terminen antes pueden irse",
+        "quienes terminen antes se pueden ir"
+      ],
+      "forms": [
+        "terminen"
+      ],
+      "hints": [
+        {
+          "word": "finish",
+          "es": "terminar"
+        },
+        {
+          "word": "leave",
+          "es": "irse"
+        }
+      ],
+      "focus": "los que / quienes + subjuntivo: no sabemos quiénes"
+    },
+    {
+      "id": "relativas-t029",
+      "en": "My parents want a house where they can have a dog.",
+      "answers": [
+        "mis padres quieren una casa donde puedan tener perro",
+        "mis padres quieren una casa donde puedan tener un perro",
+        "mis padres quieren una casa en la que puedan tener perro",
+        "mis padres quieren una casa en la que puedan tener un perro"
+      ],
+      "forms": [
+        "puedan"
+      ],
+      "hints": [
+        {
+          "word": "have",
+          "es": "tener"
+        }
+      ],
+      "focus": "donde + subjuntivo: casa deseada, aún no conocida"
+    },
+    {
+      "id": "relativas-t030",
+      "en": "We've found a hotel that has a pool.",
+      "answers": [
+        "hemos encontrado un hotel que tiene piscina",
+        "hemos encontrado un hotel que tiene una piscina",
+        "encontramos un hotel que tiene piscina",
+        "encontramos un hotel que tiene una piscina"
+      ],
+      "forms": [
+        "tiene"
+      ],
+      "hints": [
+        {
+          "word": "pool",
+          "es": "la piscina"
+        },
+        {
+          "word": "has",
+          "es": "tener"
+        }
+      ],
+      "focus": "antecedente conocido: indicativo"
+    }
+  ],
+  "video": {
+    "src": "video/relativas.mp4",
+    "captions": "video/relativas.vtt",
+    "poster": "video/relativas-poster.png"
+  }
+}

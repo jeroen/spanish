@@ -1,0 +1,1313 @@
+{
+  "id": "perfecto",
+  "title": "Pretérito perfecto de subjuntivo",
+  "description": "haya + participio: acciones pasadas o terminadas después de un verbo en presente, futuro o imperativo.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/preterito-perfecto",
+  "rules": [
+    {
+      "title": "Formación",
+      "intro": "**haber** en presente de subjuntivo + participio.",
+      "items": [
+        {
+          "rule": "**haya, hayas, haya, hayamos, hayáis, hayan** + participio",
+          "examples": [
+            "Espero que **hayas descansado**.",
+            "No creo que **hayan llegado**."
+          ]
+        },
+        {
+          "rule": "participio regular: **-ar → -ado**; **-er, -ir → -ido**",
+          "examples": [
+            "Me alegro de que **hayáis venido**."
+          ]
+        },
+        {
+          "rule": "participios irregulares: **abierto, dicho, escrito, hecho, muerto, puesto, roto, visto, vuelto, resuelto, descubierto**",
+          "examples": [
+            "Dudo que lo **haya hecho** él.",
+            "Es raro que no **haya escrito**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Cuándo se usa?",
+      "items": [
+        {
+          "rule": "verbo principal en **presente, futuro o imperativo** + acción **pasada o ya terminada**",
+          "examples": [
+            "Me alegro de que **hayas aprobado**.",
+            "Es posible que lo **haya perdido**."
+          ]
+        },
+        {
+          "rule": "los desencadenantes son los mismos que con el presente de subjuntivo; solo cambia el tiempo",
+          "examples": [
+            "Siento que **estés** enfermo. → Siento que **hayas estado** enfermo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desencadenantes",
+      "items": [
+        {
+          "rule": "deseo y sentimiento: **espero que, me alegro de que, siento que, me molesta que**",
+          "examples": [
+            "Espero que **hayas dormido** bien."
+          ]
+        },
+        {
+          "rule": "duda: **no creo que, dudo que, puede que, es posible que**",
+          "examples": [
+            "No creo que **haya llegado** todavía."
+          ]
+        },
+        {
+          "rule": "valoración: **es raro que, es una pena que, es increíble que**",
+          "examples": [
+            "Es una pena que no **hayas visto** la catedral."
+          ]
+        },
+        {
+          "rule": "relativas con antecedente desconocido o inexistente",
+          "examples": [
+            "Busco a alguien que **haya vivido** en Japón.",
+            "No conozco a nadie que **haya hecho** el Camino."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Oraciones temporales",
+      "items": [
+        {
+          "rule": "**cuando, en cuanto, hasta que** + perfecto de subjuntivo: acción terminada antes de un momento futuro",
+          "examples": [
+            "Cuando **hayas terminado**, llámame.",
+            "No me voy hasta que **hayáis recogido**."
+          ]
+        },
+        {
+          "rule": "también es correcto el presente de subjuntivo",
+          "examples": [
+            "Cuando **termines**, llámame."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Presente o perfecto de subjuntivo?",
+      "intro": "Decide el contexto: ¿la acción ya ha pasado o no?",
+      "items": [
+        {
+          "rule": "**presente** de subjuntivo: acción simultánea o futura",
+          "examples": [
+            "Espero que **vengas** a la fiesta del sábado."
+          ]
+        },
+        {
+          "rule": "**perfecto** de subjuntivo: acción anterior, ya terminada",
+          "examples": [
+            "Espero que **hayas llegado** bien."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contraste: indicativo e infinitivo",
+      "items": [
+        {
+          "rule": "**creo que, es verdad que, estoy seguro de que, sé que** + pretérito perfecto de **indicativo**",
+          "examples": [
+            "Creo que **ha llegado**.",
+            "Es verdad que **han subido** los precios."
+          ]
+        },
+        {
+          "rule": "**quizás, tal vez**: indicativo o subjuntivo",
+          "examples": [
+            "Quizás ya **han salido**. / Quizás ya **hayan salido**."
+          ]
+        },
+        {
+          "rule": "mismo sujeto → **haber** + participio (infinitivo compuesto)",
+          "examples": [
+            "Me alegro de **haber venido**."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "perfecto-001",
+      "sentence": "Buenos días, Marta. Espero que ___ bien a pesar del ruido de los vecinos.",
+      "hint": "dormir, tú",
+      "answers": [
+        "hayas dormido"
+      ],
+      "trigger": "esperar que",
+      "explanation": "esperar que + perfecto de subjuntivo: acción ya pasada"
+    },
+    {
+      "id": "perfecto-002",
+      "sentence": "Son las diez y Luis no contesta. No creo que ___ todavía; su tren llega a las once.",
+      "hint": "llegar, él",
+      "answers": [
+        "haya llegado"
+      ],
+      "trigger": "no creer que",
+      "explanation": "no creer que + subjuntivo; acción anterior: perfecto"
+    },
+    {
+      "id": "perfecto-003",
+      "sentence": "Me alegro mucho de que ___ a la cena; hacía meses que no nos veíamos todos.",
+      "hint": "venir, vosotros",
+      "answers": [
+        "hayáis venido"
+      ],
+      "trigger": "alegrarse de que",
+      "explanation": "sentimiento + subjuntivo; acción terminada: perfecto"
+    },
+    {
+      "id": "perfecto-004",
+      "sentence": "No encuentro las llaves por ninguna parte. Es posible que las ___ en el gimnasio.",
+      "hint": "dejar, yo",
+      "answers": [
+        "haya dejado",
+        "dejara"
+      ],
+      "trigger": "es posible que",
+      "explanation": "es posible que + subjuntivo; acción pasada: perfecto"
+    },
+    {
+      "id": "perfecto-005",
+      "sentence": "Cuando ___ los deberes, podrás salir a jugar.",
+      "hint": "terminar, tú",
+      "answers": [
+        "hayas terminado",
+        "termines"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "cuando + subjuntivo: acción terminada antes de un momento futuro"
+    },
+    {
+      "id": "perfecto-006",
+      "sentence": "Busco a alguien que ___ en Japón y me pueda dar consejos para el viaje.",
+      "hint": "vivir",
+      "answers": [
+        "haya vivido"
+      ],
+      "trigger": "relativa: antecedente desconocido",
+      "explanation": "antecedente desconocido + subjuntivo; experiencia pasada: perfecto"
+    },
+    {
+      "id": "perfecto-007",
+      "sentence": "Es una pena que Lucía no ___ aprobar el examen de conducir; ha estudiado muchísimo.",
+      "hint": "poder",
+      "answers": [
+        "haya podido"
+      ],
+      "trigger": "es una pena que",
+      "explanation": "valoración + subjuntivo; hecho ya ocurrido: perfecto"
+    },
+    {
+      "id": "perfecto-008",
+      "sentence": "Creo que Andrés ya ___ la noticia; me ha mandado un mensaje muy raro.",
+      "hint": "ver",
+      "answers": [
+        "ha visto"
+      ],
+      "trigger": "creer que",
+      "explanation": "creer que (afirmativo) + indicativo"
+    },
+    {
+      "id": "perfecto-009",
+      "sentence": "Me extraña que Pablo no ___ nada sobre la fiesta; él siempre se apunta a todo.",
+      "hint": "preguntar",
+      "answers": [
+        "haya preguntado"
+      ],
+      "trigger": "me extraña que",
+      "explanation": "sentimiento + subjuntivo; acción pasada: perfecto"
+    },
+    {
+      "id": "perfecto-010",
+      "sentence": "No te preocupes: en cuanto ___ el informe, te lo mando.",
+      "hint": "escribir, yo",
+      "answers": [
+        "haya escrito",
+        "escriba"
+      ],
+      "trigger": "en cuanto + futuro",
+      "explanation": "en cuanto + subjuntivo: acción terminada antes del futuro"
+    },
+    {
+      "id": "perfecto-011",
+      "sentence": "Dudo que los niños ___ la mesa ellos solos; seguro que les ha ayudado su padre.",
+      "hint": "poner",
+      "answers": [
+        "hayan puesto"
+      ],
+      "trigger": "dudar que",
+      "explanation": "dudar que + subjuntivo; acción pasada: perfecto"
+    },
+    {
+      "id": "perfecto-012",
+      "sentence": "¿Hay alguien en la clase que ___ Cien años de soledad?",
+      "hint": "leer",
+      "answers": [
+        "haya leído"
+      ],
+      "trigger": "relativa: ¿hay alguien que…?",
+      "explanation": "pregunta por antecedente desconocido + subjuntivo"
+    },
+    {
+      "id": "perfecto-013",
+      "sentence": "Espero que ___ a mi fiesta de cumpleaños el sábado que viene.",
+      "hint": "venir, tú",
+      "answers": [
+        "vengas"
+      ],
+      "trigger": "esperar que (acción futura)",
+      "explanation": "acción futura: presente de subjuntivo, no perfecto"
+    },
+    {
+      "id": "perfecto-014",
+      "sentence": "Es increíble que este año no ___ ni un solo día en Sevilla.",
+      "hint": "llover",
+      "answers": [
+        "haya llovido"
+      ],
+      "trigger": "es increíble que",
+      "explanation": "valoración + subjuntivo; periodo hasta ahora: perfecto"
+    },
+    {
+      "id": "perfecto-015",
+      "sentence": "Es verdad que el precio del alquiler ___ muchísimo en Madrid.",
+      "hint": "subir",
+      "answers": [
+        "ha subido"
+      ],
+      "trigger": "es verdad que",
+      "explanation": "es verdad que + indicativo"
+    },
+    {
+      "id": "perfecto-016",
+      "sentence": "Siento mucho que tu abuela ___; era una mujer encantadora.",
+      "hint": "morir",
+      "answers": [
+        "haya muerto",
+        "muriera"
+      ],
+      "trigger": "sentir que",
+      "explanation": "sentimiento + subjuntivo; acción pasada: perfecto"
+    },
+    {
+      "id": "perfecto-017",
+      "sentence": "No nos vamos a dormir hasta que ___ todas las maletas.",
+      "hint": "hacer, nosotros",
+      "answers": [
+        "hayamos hecho",
+        "hagamos"
+      ],
+      "trigger": "hasta que + futuro",
+      "explanation": "hasta que + subjuntivo: acción terminada en el futuro"
+    },
+    {
+      "id": "perfecto-018",
+      "sentence": "En la oficina no hay nadie que ___ todavía con la nueva directora.",
+      "hint": "hablar",
+      "answers": [
+        "haya hablado"
+      ],
+      "trigger": "relativa: antecedente inexistente",
+      "explanation": "no hay nadie que + subjuntivo"
+    },
+    {
+      "id": "perfecto-019",
+      "sentence": "Me molesta que mi compañero de piso se ___ otra vez mi leche sin preguntar.",
+      "hint": "beber",
+      "answers": [
+        "haya bebido"
+      ],
+      "trigger": "me molesta que",
+      "explanation": "sentimiento + subjuntivo; acción pasada: perfecto"
+    },
+    {
+      "id": "perfecto-020",
+      "sentence": "Estoy seguro de que Clara ya ___ el problema; es muy lista.",
+      "hint": "resolver",
+      "answers": [
+        "ha resuelto"
+      ],
+      "trigger": "estar seguro de que",
+      "explanation": "certeza + indicativo"
+    },
+    {
+      "id": "perfecto-021",
+      "sentence": "No es verdad que yo ___ el jarrón. ¡Ha sido el gato!",
+      "hint": "romper",
+      "answers": [
+        "haya roto"
+      ],
+      "trigger": "no es verdad que",
+      "explanation": "negación de la verdad + subjuntivo"
+    },
+    {
+      "id": "perfecto-022",
+      "sentence": "Ojalá le ___ bien la entrevista a Ana; está a punto de llamarnos.",
+      "hint": "ir",
+      "answers": [
+        "haya ido"
+      ],
+      "trigger": "ojalá",
+      "explanation": "ojalá + perfecto de subjuntivo: deseo sobre algo ya pasado"
+    },
+    {
+      "id": "perfecto-023",
+      "sentence": "Cuando ___ a Madrid el mes que viene, iremos juntos al Prado.",
+      "hint": "venir, tú",
+      "answers": [
+        "vengas"
+      ],
+      "trigger": "cuando + futuro",
+      "explanation": "acción futura, no anterior: presente de subjuntivo"
+    },
+    {
+      "id": "perfecto-024",
+      "sentence": "Puede que Javier ya ___ de casa; no contesta al teléfono fijo.",
+      "hint": "salir",
+      "answers": [
+        "haya salido"
+      ],
+      "trigger": "puede que",
+      "explanation": "puede que + subjuntivo; acción pasada: perfecto"
+    },
+    {
+      "id": "perfecto-025",
+      "sentence": "Es una suerte que el médico ___ el problema a tiempo.",
+      "hint": "descubrir",
+      "answers": [
+        "haya descubierto"
+      ],
+      "trigger": "es una suerte que",
+      "explanation": "valoración + subjuntivo; acción terminada: perfecto"
+    },
+    {
+      "id": "perfecto-026",
+      "sentence": "Me han dicho que Sergio se ___ a vivir a Valencia.",
+      "hint": "ir",
+      "answers": [
+        "ha ido",
+        "fue"
+      ],
+      "trigger": "decir que (información)",
+      "explanation": "decir que + información: indicativo"
+    },
+    {
+      "id": "perfecto-027",
+      "sentence": "Llámame en cuanto ___ los resultados del análisis.",
+      "hint": "recibir, tú",
+      "answers": [
+        "hayas recibido",
+        "recibas"
+      ],
+      "trigger": "en cuanto + futuro",
+      "explanation": "en cuanto + subjuntivo: acción terminada antes del futuro"
+    },
+    {
+      "id": "perfecto-028",
+      "sentence": "No conozco a nadie que ___ el Camino de Santiago entero.",
+      "hint": "hacer",
+      "answers": [
+        "haya hecho"
+      ],
+      "trigger": "relativa: antecedente inexistente",
+      "explanation": "no conozco a nadie que + subjuntivo"
+    },
+    {
+      "id": "perfecto-029",
+      "sentence": "Tal vez ya se ___ las entradas; voy a mirarlo en la web.",
+      "hint": "agotar",
+      "answers": [
+        "hayan agotado",
+        "han agotado"
+      ],
+      "trigger": "tal vez",
+      "explanation": "tal vez: subjuntivo o indicativo"
+    },
+    {
+      "id": "perfecto-030",
+      "sentence": "Me alegro de ___ a tanta gente interesante en este viaje.",
+      "hint": "conocer, yo",
+      "answers": [
+        "haber conocido",
+        "conocer"
+      ],
+      "trigger": "mismo sujeto",
+      "explanation": "mismo sujeto: infinitivo compuesto (haber + participio)"
+    },
+    {
+      "id": "perfecto-031",
+      "sentence": "Es imposible que os ___ ya toda la tarta; ¡la he comprado hace una hora!",
+      "hint": "comer, vosotros",
+      "answers": [
+        "hayáis comido"
+      ],
+      "trigger": "es imposible que",
+      "explanation": "valoración + subjuntivo; acción terminada: perfecto"
+    },
+    {
+      "id": "perfecto-032",
+      "sentence": "Quiero que, cuando vuelva, ___ toda la casa.",
+      "hint": "limpiar, vosotros",
+      "answers": [
+        "hayáis limpiado",
+        "limpiéis"
+      ],
+      "trigger": "querer que (terminado en el futuro)",
+      "explanation": "acción terminada antes de un momento futuro: perfecto"
+    },
+    {
+      "id": "perfecto-033",
+      "sentence": "Es importante que ___ bien mañana antes del examen.",
+      "hint": "desayunar, vosotros",
+      "answers": [
+        "desayunéis"
+      ],
+      "trigger": "es importante que (acción futura)",
+      "explanation": "acción futura: presente de subjuntivo"
+    },
+    {
+      "id": "perfecto-034",
+      "sentence": "Nos sorprende que todavía no se ___ los resultados de las elecciones.",
+      "hint": "publicar",
+      "answers": [
+        "hayan publicado"
+      ],
+      "trigger": "nos sorprende que",
+      "explanation": "sentimiento + subjuntivo; hasta ahora: perfecto"
+    },
+    {
+      "id": "perfecto-035",
+      "sentence": "Espero que usted ___ de su estancia en nuestro hotel.",
+      "hint": "disfrutar",
+      "answers": [
+        "haya disfrutado"
+      ],
+      "trigger": "esperar que",
+      "explanation": "esperar que + perfecto: la estancia ya ha terminado"
+    },
+    {
+      "id": "perfecto-036",
+      "sentence": "Es evidente que el equipo ___ mucho esta temporada.",
+      "hint": "mejorar",
+      "answers": [
+        "ha mejorado"
+      ],
+      "trigger": "es evidente que",
+      "explanation": "es evidente que + indicativo"
+    },
+    {
+      "id": "perfecto-037",
+      "sentence": "Me alegra que por fin ___ un restaurante vegetariano en el barrio.",
+      "hint": "abrir, ellos",
+      "answers": [
+        "hayan abierto"
+      ],
+      "trigger": "me alegra que",
+      "explanation": "sentimiento + subjuntivo; acción terminada: perfecto"
+    },
+    {
+      "id": "perfecto-038",
+      "sentence": "Aunque ya ___ la película, vente al cine con nosotros.",
+      "hint": "ver, tú",
+      "answers": [
+        "hayas visto",
+        "has visto"
+      ],
+      "trigger": "aunque",
+      "explanation": "aunque: subjuntivo (no importa) o indicativo (hecho)"
+    },
+    {
+      "id": "perfecto-039",
+      "sentence": "Dudo que mañana ___ tiempo de ir al banco.",
+      "hint": "tener, yo",
+      "answers": [
+        "tenga"
+      ],
+      "trigger": "dudar que (acción futura)",
+      "explanation": "acción futura: presente de subjuntivo"
+    },
+    {
+      "id": "perfecto-040",
+      "sentence": "Mi madre no cree que le ___ la verdad; piensa que le hemos mentido.",
+      "hint": "decir, nosotros",
+      "answers": [
+        "hayamos dicho"
+      ],
+      "trigger": "no creer que",
+      "explanation": "no creer que + subjuntivo; acción pasada: perfecto"
+    }
+  ],
+  "translations": [
+    {
+      "id": "perfecto-t001",
+      "en": "I hope you slept well.",
+      "answers": [
+        "espero que hayas dormido bien",
+        "espero que haya dormido bien",
+        "espero que hayáis dormido bien",
+        "espero que hayan dormido bien"
+      ],
+      "forms": [
+        "hayas dormido",
+        "haya dormido",
+        "hayáis dormido",
+        "hayan dormido"
+      ],
+      "hints": [
+        {
+          "word": "slept",
+          "es": "dormir"
+        }
+      ],
+      "focus": "esperar que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t002",
+      "en": "I don't think he has arrived yet.",
+      "answers": [
+        "no creo que haya llegado todavía",
+        "no creo que haya llegado aún",
+        "no creo que todavía haya llegado",
+        "no creo que aún haya llegado"
+      ],
+      "forms": [
+        "haya llegado"
+      ],
+      "hints": [
+        {
+          "word": "arrived",
+          "es": "llegar"
+        }
+      ],
+      "focus": "no creer que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t003",
+      "en": "I'm glad you've come.",
+      "answers": [
+        "me alegro de que hayas venido",
+        "me alegro de que haya venido",
+        "me alegro de que hayáis venido",
+        "me alegro de que hayan venido",
+        "me alegra que hayas venido",
+        "me alegra que haya venido",
+        "me alegra que hayáis venido",
+        "me alegra que hayan venido"
+      ],
+      "forms": [
+        "hayas venido",
+        "haya venido",
+        "hayáis venido",
+        "hayan venido"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "alegrarse de que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t004",
+      "en": "It's possible that I lost it on the bus.",
+      "answers": [
+        "es posible que lo haya perdido en el autobús",
+        "es posible que la haya perdido en el autobús",
+        "puede que lo haya perdido en el autobús",
+        "puede que la haya perdido en el autobús",
+        "es posible que lo perdiera en el autobús",
+        "es posible que la perdiera en el autobús",
+        "puede que lo perdiera en el autobús",
+        "puede que la perdiera en el autobús"
+      ],
+      "forms": [
+        "haya perdido",
+        "perdiera"
+      ],
+      "hints": [
+        {
+          "word": "lost",
+          "es": "perder"
+        }
+      ],
+      "focus": "es posible que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t005",
+      "en": "Call me when you've finished.",
+      "answers": [
+        "llámame cuando hayas terminado",
+        "llámeme cuando haya terminado",
+        "llamadme cuando hayáis terminado",
+        "llámenme cuando hayan terminado",
+        "llámame cuando hayas acabado",
+        "llámame cuando termines",
+        "llámeme cuando termine",
+        "llamadme cuando terminéis",
+        "llámame cuando acabes"
+      ],
+      "forms": [
+        "hayas terminado",
+        "haya terminado",
+        "hayáis terminado",
+        "hayan terminado",
+        "hayas acabado",
+        "termines",
+        "termine",
+        "terminéis",
+        "acabes"
+      ],
+      "hints": [
+        {
+          "word": "finished",
+          "es": "terminar"
+        }
+      ],
+      "focus": "cuando + perfecto de subjuntivo: acción terminada en el futuro"
+    },
+    {
+      "id": "perfecto-t006",
+      "en": "We're looking for someone who has lived in Japan.",
+      "answers": [
+        "buscamos a alguien que haya vivido en japón",
+        "estamos buscando a alguien que haya vivido en japón"
+      ],
+      "forms": [
+        "haya vivido"
+      ],
+      "hints": [
+        {
+          "word": "lived",
+          "es": "vivir"
+        }
+      ],
+      "focus": "relativa con antecedente desconocido + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t007",
+      "en": "I think she has already left.",
+      "answers": [
+        "creo que ya se ha ido",
+        "creo que se ha ido ya",
+        "creo que ya ha salido",
+        "creo que ya se ha marchado",
+        "creo que ya se fue",
+        "creo que ya salió",
+        "creo que ya se marchó"
+      ],
+      "forms": [
+        "ha ido",
+        "ha salido",
+        "ha marchado",
+        "fue",
+        "salió",
+        "marchó"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "irse"
+        }
+      ],
+      "focus": "creer que + indicativo"
+    },
+    {
+      "id": "perfecto-t008",
+      "en": "It's strange that nobody has called.",
+      "answers": [
+        "es raro que nadie haya llamado",
+        "es extraño que nadie haya llamado",
+        "es raro que no haya llamado nadie",
+        "es extraño que no haya llamado nadie",
+        "me extraña que nadie haya llamado",
+        "me extraña que no haya llamado nadie"
+      ],
+      "forms": [
+        "haya llamado"
+      ],
+      "hints": [
+        {
+          "word": "called",
+          "es": "llamar"
+        }
+      ],
+      "focus": "valoración + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t009",
+      "en": "I'm sorry you've had such a bad day.",
+      "answers": [
+        "siento que hayas tenido un día tan malo",
+        "siento que haya tenido un día tan malo",
+        "siento que hayáis tenido un día tan malo",
+        "siento que hayan tenido un día tan malo",
+        "siento mucho que hayas tenido un día tan malo",
+        "lamento que hayas tenido un día tan malo",
+        "siento que hayas tenido tan mal día"
+      ],
+      "forms": [
+        "hayas tenido",
+        "haya tenido",
+        "hayáis tenido",
+        "hayan tenido"
+      ],
+      "hints": [
+        {
+          "word": "had",
+          "es": "tener"
+        }
+      ],
+      "focus": "sentir que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t010",
+      "en": "I hope you come to my party on Saturday.",
+      "answers": [
+        "espero que vengas a mi fiesta el sábado",
+        "espero que venga a mi fiesta el sábado",
+        "espero que vengáis a mi fiesta el sábado",
+        "espero que vengan a mi fiesta el sábado",
+        "espero que vengas a mi fiesta del sábado",
+        "espero que vengáis a mi fiesta del sábado"
+      ],
+      "forms": [
+        "vengas",
+        "venga",
+        "vengáis",
+        "vengan"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "acción futura: esperar que + presente de subjuntivo"
+    },
+    {
+      "id": "perfecto-t011",
+      "en": "Do you know anyone who has read this book?",
+      "answers": [
+        "conoces a alguien que haya leído este libro",
+        "conoce a alguien que haya leído este libro",
+        "conocéis a alguien que haya leído este libro",
+        "conocen a alguien que haya leído este libro"
+      ],
+      "forms": [
+        "haya leído"
+      ],
+      "hints": [
+        {
+          "word": "read",
+          "es": "leer"
+        }
+      ],
+      "focus": "relativa con antecedente desconocido + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t012",
+      "en": "I doubt they've done their homework.",
+      "answers": [
+        "dudo que hayan hecho los deberes",
+        "dudo que hayan hecho sus deberes",
+        "dudo mucho que hayan hecho los deberes"
+      ],
+      "forms": [
+        "hayan hecho"
+      ],
+      "hints": [
+        {
+          "word": "done",
+          "es": "hacer"
+        },
+        {
+          "word": "homework",
+          "es": "los deberes"
+        }
+      ],
+      "focus": "dudar que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t013",
+      "en": "It's true that prices have gone up a lot.",
+      "answers": [
+        "es verdad que los precios han subido mucho",
+        "es cierto que los precios han subido mucho",
+        "es verdad que han subido mucho los precios",
+        "es cierto que han subido mucho los precios"
+      ],
+      "forms": [
+        "han subido"
+      ],
+      "hints": [
+        {
+          "word": "gone up",
+          "es": "subir"
+        },
+        {
+          "word": "prices",
+          "es": "los precios"
+        }
+      ],
+      "focus": "es verdad que + indicativo"
+    },
+    {
+      "id": "perfecto-t014",
+      "en": "We'll leave as soon as they've paid.",
+      "answers": [
+        "nos iremos en cuanto hayan pagado",
+        "nos vamos en cuanto hayan pagado",
+        "nos marcharemos en cuanto hayan pagado",
+        "nos iremos tan pronto como hayan pagado",
+        "nos iremos en cuanto paguen",
+        "nos vamos en cuanto paguen",
+        "nos marcharemos en cuanto paguen"
+      ],
+      "forms": [
+        "hayan pagado",
+        "paguen"
+      ],
+      "hints": [
+        {
+          "word": "paid",
+          "es": "pagar"
+        }
+      ],
+      "focus": "en cuanto + perfecto de subjuntivo: acción terminada en el futuro"
+    },
+    {
+      "id": "perfecto-t015",
+      "en": "It's a shame you haven't seen the cathedral.",
+      "answers": [
+        "es una pena que no hayas visto la catedral",
+        "es una pena que no haya visto la catedral",
+        "es una pena que no hayáis visto la catedral",
+        "es una pena que no hayan visto la catedral",
+        "es una lástima que no hayas visto la catedral",
+        "es una lástima que no haya visto la catedral",
+        "es una lástima que no hayáis visto la catedral",
+        "es una lástima que no hayan visto la catedral"
+      ],
+      "forms": [
+        "hayas visto",
+        "haya visto",
+        "hayáis visto",
+        "hayan visto"
+      ],
+      "hints": [
+        {
+          "word": "seen",
+          "es": "ver"
+        },
+        {
+          "word": "cathedral",
+          "es": "la catedral"
+        }
+      ],
+      "focus": "valoración + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t016",
+      "en": "I'm happy to have met you.",
+      "answers": [
+        "me alegro de haberte conocido",
+        "me alegro de haberle conocido",
+        "me alegro de haberlo conocido",
+        "me alegro de haberla conocido",
+        "me alegro de haberos conocido",
+        "me alegro de haberles conocido",
+        "me alegro de haberlos conocido",
+        "me alegro de haberlas conocido"
+      ],
+      "forms": [
+        "haberte conocido",
+        "haberle conocido",
+        "haberlo conocido",
+        "haberla conocido",
+        "haberos conocido",
+        "haberles conocido",
+        "haberlos conocido",
+        "haberlas conocido"
+      ],
+      "hints": [
+        {
+          "word": "met",
+          "es": "conocer"
+        }
+      ],
+      "focus": "mismo sujeto: haber + participio"
+    },
+    {
+      "id": "perfecto-t017",
+      "en": "Maybe they've already sold the flat.",
+      "answers": [
+        "quizás ya hayan vendido el piso",
+        "quizá ya hayan vendido el piso",
+        "tal vez ya hayan vendido el piso",
+        "quizás ya han vendido el piso",
+        "quizá ya han vendido el piso",
+        "tal vez ya han vendido el piso",
+        "a lo mejor ya han vendido el piso",
+        "puede que ya hayan vendido el piso"
+      ],
+      "forms": [
+        "hayan vendido",
+        "han vendido"
+      ],
+      "hints": [
+        {
+          "word": "sold",
+          "es": "vender"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "quizás / tal vez: subjuntivo o indicativo"
+    },
+    {
+      "id": "perfecto-t018",
+      "en": "I can't believe you've never been to Paris.",
+      "answers": [
+        "no me puedo creer que nunca hayas estado en parís",
+        "no me puedo creer que no hayas estado nunca en parís",
+        "no puedo creer que nunca hayas estado en parís",
+        "no puedo creer que no hayas estado nunca en parís",
+        "no me creo que nunca hayas estado en parís",
+        "no me creo que no hayas estado nunca en parís",
+        "no me puedo creer que nunca haya estado en parís",
+        "no me puedo creer que nunca hayáis estado en parís"
+      ],
+      "forms": [
+        "hayas estado",
+        "haya estado",
+        "hayáis estado"
+      ],
+      "hints": [
+        {
+          "word": "been",
+          "es": "estar"
+        }
+      ],
+      "focus": "no creer que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t019",
+      "en": "Don't go to bed until you've brushed your teeth.",
+      "answers": [
+        "no te acuestes hasta que te hayas lavado los dientes",
+        "no te vayas a la cama hasta que te hayas lavado los dientes",
+        "no te acuestes hasta que te laves los dientes",
+        "no te vayas a la cama hasta que te laves los dientes",
+        "no os acostéis hasta que os hayáis lavado los dientes",
+        "no se acueste hasta que se haya lavado los dientes"
+      ],
+      "forms": [
+        "hayas lavado",
+        "laves",
+        "hayáis lavado",
+        "haya lavado"
+      ],
+      "hints": [
+        {
+          "word": "go to bed",
+          "es": "acostarse"
+        },
+        {
+          "word": "brushed",
+          "es": "lavarse"
+        },
+        {
+          "word": "teeth",
+          "es": "los dientes"
+        }
+      ],
+      "focus": "hasta que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t020",
+      "en": "I know you've done everything possible.",
+      "answers": [
+        "sé que has hecho todo lo posible",
+        "sé que ha hecho todo lo posible",
+        "sé que habéis hecho todo lo posible",
+        "sé que han hecho todo lo posible"
+      ],
+      "forms": [
+        "has hecho",
+        "ha hecho",
+        "habéis hecho",
+        "han hecho"
+      ],
+      "hints": [
+        {
+          "word": "done",
+          "es": "hacer"
+        }
+      ],
+      "focus": "saber que + indicativo"
+    },
+    {
+      "id": "perfecto-t021",
+      "en": "It's incredible that it hasn't rained all month.",
+      "answers": [
+        "es increíble que no haya llovido en todo el mes",
+        "es increíble que no haya llovido todo el mes",
+        "es increíble que en todo el mes no haya llovido",
+        "es increíble que no haya llovido en todo este mes"
+      ],
+      "forms": [
+        "haya llovido"
+      ],
+      "hints": [
+        {
+          "word": "rained",
+          "es": "llover"
+        }
+      ],
+      "focus": "valoración + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t022",
+      "en": "It surprises me that you've forgotten my birthday.",
+      "answers": [
+        "me sorprende que hayas olvidado mi cumpleaños",
+        "me sorprende que te hayas olvidado de mi cumpleaños",
+        "me sorprende que se te haya olvidado mi cumpleaños",
+        "me extraña que hayas olvidado mi cumpleaños",
+        "me extraña que te hayas olvidado de mi cumpleaños",
+        "me sorprende que haya olvidado mi cumpleaños",
+        "me sorprende que hayáis olvidado mi cumpleaños",
+        "me sorprende que os hayáis olvidado de mi cumpleaños"
+      ],
+      "forms": [
+        "hayas olvidado",
+        "haya olvidado",
+        "hayáis olvidado"
+      ],
+      "hints": [
+        {
+          "word": "forgotten",
+          "es": "olvidar"
+        }
+      ],
+      "focus": "sentimiento + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t023",
+      "en": "I hope it doesn't rain tomorrow.",
+      "answers": [
+        "espero que no llueva mañana",
+        "espero que mañana no llueva",
+        "ojalá no llueva mañana",
+        "ojalá mañana no llueva"
+      ],
+      "forms": [
+        "llueva"
+      ],
+      "hints": [
+        {
+          "word": "rain",
+          "es": "llover"
+        }
+      ],
+      "focus": "acción futura: presente de subjuntivo"
+    },
+    {
+      "id": "perfecto-t024",
+      "en": "Is there anyone here who has broken a bone?",
+      "answers": [
+        "hay alguien aquí que se haya roto un hueso",
+        "hay alguien aquí que se haya roto algún hueso",
+        "hay aquí alguien que se haya roto un hueso"
+      ],
+      "forms": [
+        "haya roto"
+      ],
+      "hints": [
+        {
+          "word": "broken",
+          "es": "romperse"
+        },
+        {
+          "word": "bone",
+          "es": "el hueso"
+        }
+      ],
+      "focus": "relativa con antecedente desconocido + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t025",
+      "en": "We're happy that you've found a job.",
+      "answers": [
+        "nos alegramos de que hayas encontrado trabajo",
+        "nos alegramos de que hayas encontrado un trabajo",
+        "nos alegra que hayas encontrado trabajo",
+        "nos alegra que hayas encontrado un trabajo",
+        "nos alegramos de que haya encontrado trabajo",
+        "nos alegramos de que hayáis encontrado trabajo",
+        "nos alegramos de que hayan encontrado trabajo",
+        "nos alegramos de que hayas encontrado empleo"
+      ],
+      "forms": [
+        "hayas encontrado",
+        "haya encontrado",
+        "hayáis encontrado",
+        "hayan encontrado"
+      ],
+      "hints": [
+        {
+          "word": "found",
+          "es": "encontrar"
+        }
+      ],
+      "focus": "alegrarse de que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t026",
+      "en": "I'm sure they've understood it.",
+      "answers": [
+        "estoy seguro de que lo han entendido",
+        "estoy segura de que lo han entendido",
+        "estoy seguro de que lo han comprendido",
+        "estoy segura de que lo han comprendido",
+        "seguro que lo han entendido"
+      ],
+      "forms": [
+        "han entendido",
+        "han comprendido"
+      ],
+      "hints": [
+        {
+          "word": "understood",
+          "es": "entender"
+        }
+      ],
+      "focus": "estar seguro de que + indicativo"
+    },
+    {
+      "id": "perfecto-t027",
+      "en": "It isn't true that I said that.",
+      "answers": [
+        "no es verdad que haya dicho eso",
+        "no es verdad que yo haya dicho eso",
+        "no es cierto que haya dicho eso",
+        "no es cierto que yo haya dicho eso",
+        "no es verdad que dijera eso",
+        "no es verdad que yo dijera eso",
+        "no es cierto que dijera eso"
+      ],
+      "forms": [
+        "haya dicho",
+        "dijera"
+      ],
+      "hints": [
+        {
+          "word": "said",
+          "es": "decir"
+        }
+      ],
+      "focus": "no es verdad que + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t028",
+      "en": "When you've read the letter, give it back to me.",
+      "answers": [
+        "cuando hayas leído la carta devuélvemela",
+        "cuando haya leído la carta devuélvamela",
+        "cuando hayáis leído la carta devolvédmela",
+        "cuando hayan leído la carta devuélvanmela",
+        "cuando leas la carta devuélvemela",
+        "devuélveme la carta cuando la hayas leído",
+        "devuélvemela cuando hayas leído la carta"
+      ],
+      "forms": [
+        "hayas leído",
+        "haya leído",
+        "hayáis leído",
+        "hayan leído",
+        "leas"
+      ],
+      "hints": [
+        {
+          "word": "read",
+          "es": "leer"
+        },
+        {
+          "word": "give it back",
+          "es": "devolver"
+        }
+      ],
+      "focus": "cuando + perfecto de subjuntivo: acción terminada en el futuro"
+    },
+    {
+      "id": "perfecto-t029",
+      "en": "It's good that you've told us the truth.",
+      "answers": [
+        "está bien que nos hayas dicho la verdad",
+        "es bueno que nos hayas dicho la verdad",
+        "me parece bien que nos hayas dicho la verdad",
+        "está bien que nos haya dicho la verdad",
+        "está bien que nos hayáis dicho la verdad",
+        "está bien que nos hayan dicho la verdad",
+        "está bien que nos hayas contado la verdad"
+      ],
+      "forms": [
+        "hayas dicho",
+        "haya dicho",
+        "hayáis dicho",
+        "hayan dicho",
+        "hayas contado"
+      ],
+      "hints": [
+        {
+          "word": "told",
+          "es": "decir"
+        }
+      ],
+      "focus": "valoración + perfecto de subjuntivo"
+    },
+    {
+      "id": "perfecto-t030",
+      "en": "I'm glad you're here.",
+      "answers": [
+        "me alegro de que estés aquí",
+        "me alegro de que esté aquí",
+        "me alegro de que estéis aquí",
+        "me alegro de que estén aquí",
+        "me alegra que estés aquí",
+        "me alegra que estéis aquí"
+      ],
+      "forms": [
+        "estés",
+        "esté",
+        "estéis",
+        "estén"
+      ],
+      "hints": [],
+      "focus": "acción simultánea: presente de subjuntivo"
+    }
+  ],
+  "video": {
+    "src": "video/perfecto.mp4",
+    "captions": "video/perfecto.vtt",
+    "poster": "video/perfecto-poster.png"
+  }
+}

@@ -1,0 +1,1286 @@
+{
+  "id": "deseo-influencia",
+  "title": "Deseo e influencia",
+  "description": "Verbos de deseo, petición, consejo, orden y permiso + que + subjuntivo, frente al infinitivo (mismo sujeto) y a decir que + indicativo (información).",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/verbos",
+  "rules": [
+    {
+      "title": "Deseo: querer, desear, preferir, esperar",
+      "intro": "Verbo principal en presente → **presente de subjuntivo** en la frase con que.",
+      "items": [
+        {
+          "rule": "**querer / desear / preferir / esperar que** + subjuntivo: otra persona hace la acción",
+          "examples": [
+            "Quiero que **vengas** a la fiesta.",
+            "Prefiero que **cenemos** en casa."
+          ]
+        },
+        {
+          "rule": "Mismo sujeto → **infinitivo**, sin que",
+          "examples": [
+            "Quiero **ir** a la fiesta.",
+            "Espero **aprobar** el examen."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ojalá",
+      "items": [
+        {
+          "rule": "**ojalá (que)** + presente de subjuntivo: deseo para el presente o el futuro",
+          "examples": [
+            "Ojalá **haga** buen tiempo mañana.",
+            "Ojalá que **aprobéis**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Petición, consejo y orden",
+      "items": [
+        {
+          "rule": "**pedir, rogar, recomendar, aconsejar, sugerir** que + subjuntivo",
+          "examples": [
+            "Te pido que me **ayudes**.",
+            "El médico me recomienda que **camine** más."
+          ]
+        },
+        {
+          "rule": "**exigir, mandar, necesitar** que + subjuntivo",
+          "examples": [
+            "La jefa exige que **lleguemos** puntuales.",
+            "Necesito que me **hagas** un favor."
+          ]
+        },
+        {
+          "rule": "**insistir en que** y **hace falta que** + subjuntivo",
+          "examples": [
+            "Insiste en que **nos quedemos** a cenar.",
+            "Hace falta que **compremos** pan."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Permiso y prohibición",
+      "items": [
+        {
+          "rule": "**permitir, prohibir, dejar** que + subjuntivo",
+          "examples": [
+            "No me dejan que **salga** por la noche.",
+            "No permiten que **fumemos** aquí."
+          ]
+        },
+        {
+          "rule": "O bien + **infinitivo**, con un pronombre de complemento indirecto",
+          "examples": [
+            "No me dejan **salir**.",
+            "Te prohíbo **tocar** eso."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "decir que: información u orden",
+      "items": [
+        {
+          "rule": "**decir que** + indicativo: se transmite una información",
+          "examples": [
+            "Dice que **viene** mañana.",
+            "Me escribe que **está** cansada."
+          ]
+        },
+        {
+          "rule": "**decir que** + subjuntivo: se transmite una orden o petición",
+          "examples": [
+            "Dice que **vengas** mañana.",
+            "Mi madre me dice que **ordene** mi cuarto."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "deseo-influencia-001",
+      "sentence": "Mi pareja quiere que ___ juntos a ver a sus padres este fin de semana.",
+      "hint": "ir, nosotros",
+      "answers": [
+        "vayamos"
+      ],
+      "trigger": "querer que",
+      "explanation": "querer que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-002",
+      "sentence": "Mi jefa exige que ___ a las reuniones con todo preparado.",
+      "hint": "venir, nosotros",
+      "answers": [
+        "vengamos"
+      ],
+      "trigger": "exigir que",
+      "explanation": "exigir que + subjuntivo: orden"
+    },
+    {
+      "id": "deseo-influencia-003",
+      "sentence": "El médico dice que ___ un virus y que no es nada grave.",
+      "hint": "ser",
+      "answers": [
+        "es"
+      ],
+      "trigger": "decir que (información)",
+      "explanation": "decir que + indicativo: transmite una información"
+    },
+    {
+      "id": "deseo-influencia-004",
+      "sentence": "Los vecinos nos ruegan que no ___ ruido después de las once.",
+      "hint": "hacer, nosotros",
+      "answers": [
+        "hagamos"
+      ],
+      "trigger": "rogar que",
+      "explanation": "rogar que + subjuntivo: petición"
+    },
+    {
+      "id": "deseo-influencia-005",
+      "sentence": "Mis abuelos esperan que ___ a verlos en Navidad.",
+      "hint": "venir, vosotros",
+      "answers": [
+        "vengáis"
+      ],
+      "trigger": "esperar que",
+      "explanation": "esperar que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-006",
+      "sentence": "En este museo prohíben que los visitantes ___ fotos con flash.",
+      "hint": "sacar",
+      "answers": [
+        "saquen"
+      ],
+      "trigger": "prohibir que",
+      "explanation": "prohibir que + subjuntivo: prohibición"
+    },
+    {
+      "id": "deseo-influencia-007",
+      "sentence": "Hace sol, pero mi madre insiste en que me ___ el abrigo.",
+      "hint": "llevar, yo",
+      "answers": [
+        "lleve"
+      ],
+      "trigger": "insistir en que",
+      "explanation": "insistir en que + subjuntivo: presión sobre otro"
+    },
+    {
+      "id": "deseo-influencia-008",
+      "sentence": "Estoy agotada, así que prefiero no ___ esta noche.",
+      "hint": "salir, yo",
+      "answers": [
+        "salir"
+      ],
+      "trigger": "preferir + infinitivo",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "deseo-influencia-009",
+      "sentence": "Queremos que nuestros hijos ___ idiomas desde pequeños.",
+      "hint": "aprender",
+      "answers": [
+        "aprendan"
+      ],
+      "trigger": "querer que",
+      "explanation": "querer que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-010",
+      "sentence": "El profesor sugiere que ___ en grupos de tres para el proyecto.",
+      "hint": "trabajar, nosotros",
+      "answers": [
+        "trabajemos"
+      ],
+      "trigger": "sugerir que",
+      "explanation": "sugerir que + subjuntivo: consejo"
+    },
+    {
+      "id": "deseo-influencia-011",
+      "sentence": "Hace falta que ___ a más gente para terminar el proyecto a tiempo.",
+      "hint": "contratar, nosotros",
+      "answers": [
+        "contratemos"
+      ],
+      "trigger": "hace falta que",
+      "explanation": "hace falta que + subjuntivo: necesidad"
+    },
+    {
+      "id": "deseo-influencia-012",
+      "sentence": "Hace falta ___ el pasaporte para viajar a Marruecos.",
+      "hint": "llevar",
+      "answers": [
+        "llevar"
+      ],
+      "trigger": "hace falta + infinitivo",
+      "explanation": "frase general sin sujeto: infinitivo"
+    },
+    {
+      "id": "deseo-influencia-013",
+      "sentence": "Prefiero que me ___ por correo electrónico; por teléfono se me olvida todo.",
+      "hint": "escribir, usted",
+      "answers": [
+        "escriba"
+      ],
+      "trigger": "preferir que",
+      "explanation": "preferir que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-014",
+      "sentence": "La médica le dice a Pablo que se ___ en cama un par de días.",
+      "hint": "quedarse, él",
+      "answers": [
+        "quede"
+      ],
+      "trigger": "decir que (orden)",
+      "explanation": "decir que + subjuntivo: transmite una orden"
+    },
+    {
+      "id": "deseo-influencia-015",
+      "sentence": "Mis padres no me dejan que ___ hasta tarde entre semana.",
+      "hint": "salir, yo",
+      "answers": [
+        "salga"
+      ],
+      "trigger": "dejar que",
+      "explanation": "dejar que + subjuntivo: permiso"
+    },
+    {
+      "id": "deseo-influencia-016",
+      "sentence": "Queremos ___ un piso más grande antes de que nazca el bebé.",
+      "hint": "encontrar, nosotros",
+      "answers": [
+        "encontrar"
+      ],
+      "trigger": "querer + infinitivo",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "deseo-influencia-017",
+      "sentence": "Antes del partido, el entrenador manda que los jugadores ___ diez vueltas al campo.",
+      "hint": "dar",
+      "answers": [
+        "den"
+      ],
+      "trigger": "mandar que",
+      "explanation": "mandar que + subjuntivo: orden"
+    },
+    {
+      "id": "deseo-influencia-018",
+      "sentence": "Mi novio está cansado y prefiere que ___ en casa esta noche.",
+      "hint": "cenar, nosotros",
+      "answers": [
+        "cenemos"
+      ],
+      "trigger": "preferir que",
+      "explanation": "preferir que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-019",
+      "sentence": "Mis padres no me dejan ___ el coche los fines de semana.",
+      "hint": "coger",
+      "answers": [
+        "coger"
+      ],
+      "trigger": "dejar + infinitivo",
+      "explanation": "dejar + pronombre + infinitivo"
+    },
+    {
+      "id": "deseo-influencia-020",
+      "sentence": "Espero que tu padre ___ bien de la operación.",
+      "hint": "salir",
+      "answers": [
+        "salga"
+      ],
+      "trigger": "esperar que",
+      "explanation": "esperar que + subjuntivo: deseo"
+    },
+    {
+      "id": "deseo-influencia-021",
+      "sentence": "La profesora nos exige que ___ los trabajos a tiempo.",
+      "hint": "entregar, nosotros",
+      "answers": [
+        "entreguemos"
+      ],
+      "trigger": "exigir que",
+      "explanation": "exigir que + subjuntivo: orden"
+    },
+    {
+      "id": "deseo-influencia-022",
+      "sentence": "Deseamos que ___ una feliz estancia en nuestro hotel.",
+      "hint": "pasar, ustedes",
+      "answers": [
+        "pasen"
+      ],
+      "trigger": "desear que",
+      "explanation": "desear que + subjuntivo: deseo"
+    },
+    {
+      "id": "deseo-influencia-023",
+      "sentence": "Te prohíbo ___ con desconocidos por internet.",
+      "hint": "hablar",
+      "answers": [
+        "hablar"
+      ],
+      "trigger": "prohibir + infinitivo",
+      "explanation": "prohibir + pronombre + infinitivo"
+    },
+    {
+      "id": "deseo-influencia-024",
+      "sentence": "Mis compañeros de piso me piden que no ___ la música tan alta por la noche.",
+      "hint": "poner, yo",
+      "answers": [
+        "ponga"
+      ],
+      "trigger": "pedir que",
+      "explanation": "pedir que + subjuntivo: petición"
+    },
+    {
+      "id": "deseo-influencia-025",
+      "sentence": "Ojalá ___ pronto la nueva línea de metro; la necesitamos.",
+      "hint": "abrir, ellos",
+      "answers": [
+        "abran"
+      ],
+      "trigger": "ojalá",
+      "explanation": "ojalá + presente de subjuntivo: deseo"
+    },
+    {
+      "id": "deseo-influencia-026",
+      "sentence": "Mi madre me escribe que el viernes ___ a Madrid a vernos.",
+      "hint": "venir, ella",
+      "answers": [
+        "viene",
+        "vendrá"
+      ],
+      "trigger": "decir/escribir que (información)",
+      "explanation": "escribir que + indicativo: transmite una información"
+    },
+    {
+      "id": "deseo-influencia-027",
+      "sentence": "El dueño del piso no permite que los inquilinos ___ animales.",
+      "hint": "tener",
+      "answers": [
+        "tengan"
+      ],
+      "trigger": "permitir que",
+      "explanation": "permitir que + subjuntivo: permiso"
+    },
+    {
+      "id": "deseo-influencia-028",
+      "sentence": "Te pido que no le ___ nada a nadie; es un secreto.",
+      "hint": "decir, tú",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "pedir que",
+      "explanation": "pedir que + subjuntivo: petición"
+    },
+    {
+      "id": "deseo-influencia-029",
+      "sentence": "Ojalá el tren ___ a su hora; si no, perdemos el vuelo.",
+      "hint": "llegar",
+      "answers": [
+        "llegue"
+      ],
+      "trigger": "ojalá",
+      "explanation": "ojalá + presente de subjuntivo: deseo"
+    },
+    {
+      "id": "deseo-influencia-030",
+      "sentence": "Juan dice que ___ muy cansado y que se va a casa.",
+      "hint": "estar, él",
+      "answers": [
+        "está"
+      ],
+      "trigger": "decir que (información)",
+      "explanation": "decir que + indicativo: transmite una información"
+    },
+    {
+      "id": "deseo-influencia-031",
+      "sentence": "Mi hermana me dice que la ___ en la estación a las seis.",
+      "hint": "recoger, yo",
+      "answers": [
+        "recoja"
+      ],
+      "trigger": "decir que (orden)",
+      "explanation": "decir que + subjuntivo: transmite una orden"
+    },
+    {
+      "id": "deseo-influencia-032",
+      "sentence": "Espero ___ el examen de conducir a la primera.",
+      "hint": "aprobar, yo",
+      "answers": [
+        "aprobar"
+      ],
+      "trigger": "esperar + infinitivo",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "deseo-influencia-033",
+      "sentence": "Para rendir en el trabajo, necesito ___ por lo menos siete horas.",
+      "hint": "dormir, yo",
+      "answers": [
+        "dormir"
+      ],
+      "trigger": "necesitar + infinitivo",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "deseo-influencia-034",
+      "sentence": "¿Necesitas que te ___ algo de la farmacia?",
+      "hint": "traer, yo",
+      "answers": [
+        "traiga"
+      ],
+      "trigger": "necesitar que",
+      "explanation": "necesitar que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-035",
+      "sentence": "Necesito que me ___ un favor: ¿puedes regar las plantas mientras estoy fuera?",
+      "hint": "hacer, tú",
+      "answers": [
+        "hagas"
+      ],
+      "trigger": "necesitar que",
+      "explanation": "necesitar que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "deseo-influencia-036",
+      "sentence": "Os aconsejo que ___ las entradas con antelación, porque se agotan enseguida.",
+      "hint": "comprar, vosotros",
+      "answers": [
+        "compréis"
+      ],
+      "trigger": "aconsejar que",
+      "explanation": "aconsejar que + subjuntivo: consejo"
+    },
+    {
+      "id": "deseo-influencia-037",
+      "sentence": "El médico me recomienda que ___ menos sal.",
+      "hint": "tomar, yo",
+      "answers": [
+        "tome"
+      ],
+      "trigger": "recomendar que",
+      "explanation": "recomendar que + subjuntivo: consejo"
+    },
+    {
+      "id": "deseo-influencia-038",
+      "sentence": "Te aconsejo que ___ con tu jefe antes de tomar una decisión.",
+      "hint": "hablar, tú",
+      "answers": [
+        "hables"
+      ],
+      "trigger": "aconsejar que",
+      "explanation": "aconsejar que + subjuntivo: consejo"
+    },
+    {
+      "id": "deseo-influencia-039",
+      "sentence": "Ojalá ___ suerte en la entrevista de mañana.",
+      "hint": "tener, tú",
+      "answers": [
+        "tengas"
+      ],
+      "trigger": "ojalá",
+      "explanation": "ojalá + presente de subjuntivo: deseo"
+    },
+    {
+      "id": "deseo-influencia-040",
+      "sentence": "Os ruego que ___ puntuales, porque el autobús no espera.",
+      "hint": "ser, vosotros",
+      "answers": [
+        "seáis"
+      ],
+      "trigger": "rogar que",
+      "explanation": "rogar que + subjuntivo: petición"
+    }
+  ],
+  "translations": [
+    {
+      "id": "deseo-influencia-t001",
+      "en": "She wants me to go with her to the doctor.",
+      "answers": [
+        "quiere que vaya con ella al médico",
+        "quiere que la acompañe al médico"
+      ],
+      "forms": [
+        "vaya",
+        "acompañe"
+      ],
+      "hints": [
+        {
+          "word": "go",
+          "es": "ir"
+        }
+      ],
+      "focus": "querer que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "deseo-influencia-t002",
+      "en": "I hope to pass all my exams.",
+      "answers": [
+        "espero aprobar todos los exámenes",
+        "espero aprobar todos mis exámenes"
+      ],
+      "forms": [
+        "aprobar"
+      ],
+      "hints": [
+        {
+          "word": "pass",
+          "es": "aprobar"
+        }
+      ],
+      "focus": "mismo sujeto: esperar + infinitivo"
+    },
+    {
+      "id": "deseo-influencia-t003",
+      "en": "Our landlord doesn't allow us to have pets.",
+      "answers": [
+        "el casero no nos permite tener mascotas",
+        "el casero no nos permite tener animales",
+        "el casero no nos deja tener mascotas",
+        "el casero no nos deja tener animales",
+        "nuestro casero no nos permite tener mascotas",
+        "nuestro casero no nos permite tener animales",
+        "nuestro casero no nos deja tener mascotas",
+        "nuestro casero no nos deja tener animales",
+        "el dueño del piso no nos permite tener mascotas",
+        "el dueño del piso no nos permite tener animales",
+        "el dueño del piso no nos deja tener mascotas",
+        "el dueño del piso no nos deja tener animales",
+        "el casero no nos permite que tengamos mascotas",
+        "el casero no nos permite que tengamos animales",
+        "el casero no nos deja que tengamos mascotas",
+        "el casero no nos deja que tengamos animales",
+        "el casero no permite que tengamos mascotas",
+        "el casero no permite que tengamos animales",
+        "el casero no deja que tengamos mascotas",
+        "el casero no deja que tengamos animales",
+        "nuestro casero no nos permite que tengamos mascotas",
+        "nuestro casero no nos permite que tengamos animales",
+        "nuestro casero no nos deja que tengamos mascotas",
+        "nuestro casero no nos deja que tengamos animales",
+        "nuestro casero no permite que tengamos mascotas",
+        "nuestro casero no permite que tengamos animales",
+        "nuestro casero no deja que tengamos mascotas",
+        "nuestro casero no deja que tengamos animales",
+        "el dueño del piso no nos permite que tengamos mascotas",
+        "el dueño del piso no nos permite que tengamos animales",
+        "el dueño del piso no nos deja que tengamos mascotas",
+        "el dueño del piso no nos deja que tengamos animales",
+        "el dueño del piso no permite que tengamos mascotas",
+        "el dueño del piso no permite que tengamos animales",
+        "el dueño del piso no deja que tengamos mascotas",
+        "el dueño del piso no deja que tengamos animales"
+      ],
+      "forms": [
+        "tener",
+        "tengamos"
+      ],
+      "hints": [
+        {
+          "word": "landlord",
+          "es": "el casero"
+        },
+        {
+          "word": "pets",
+          "es": "las mascotas"
+        }
+      ],
+      "focus": "permitir + infinitivo o que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t004",
+      "en": "I'm asking you to help me.",
+      "answers": [
+        "te pido que me ayudes",
+        "le pido que me ayude",
+        "os pido que me ayudéis",
+        "les pido que me ayuden"
+      ],
+      "forms": [
+        "ayudes",
+        "ayude",
+        "ayudéis",
+        "ayuden"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "pedir que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t005",
+      "en": "Someone has to look after the dog.",
+      "answers": [
+        "hace falta que alguien cuide al perro",
+        "hace falta que alguien cuide del perro",
+        "hace falta que alguien se ocupe del perro",
+        "es necesario que alguien cuide al perro",
+        "es necesario que alguien cuide del perro",
+        "es necesario que alguien se ocupe del perro",
+        "alguien tiene que cuidar al perro",
+        "alguien tiene que cuidar del perro",
+        "alguien tiene que ocuparse del perro"
+      ],
+      "forms": [
+        "cuide",
+        "ocupe",
+        "cuidar",
+        "ocuparse"
+      ],
+      "hints": [
+        {
+          "word": "look after",
+          "es": "cuidar"
+        }
+      ],
+      "focus": "hace falta que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t006",
+      "en": "The teacher asks us to turn off our phones.",
+      "answers": [
+        "el profesor nos pide que apaguemos el móvil",
+        "el profesor nos pide que apaguemos los móviles",
+        "la profesora nos pide que apaguemos el móvil",
+        "la profesora nos pide que apaguemos los móviles"
+      ],
+      "forms": [
+        "apaguemos"
+      ],
+      "hints": [
+        {
+          "word": "turn off",
+          "es": "apagar"
+        }
+      ],
+      "focus": "pedir que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t007",
+      "en": "My mother insists that we stay for dinner.",
+      "answers": [
+        "mi madre insiste en que nos quedemos a cenar con ella",
+        "mi madre insiste en que nos quedemos a cenar"
+      ],
+      "forms": [
+        "quedemos"
+      ],
+      "hints": [
+        {
+          "word": "stay",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "insistir en que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t008",
+      "en": "I want to travel to Japan next year.",
+      "answers": [
+        "quiero viajar a japón el año que viene",
+        "quiero viajar a japón el próximo año",
+        "quiero viajar a japón el año próximo",
+        "el año que viene quiero viajar a japón",
+        "el próximo año quiero viajar a japón",
+        "quiero ir a japón el año que viene",
+        "quiero ir a japón el próximo año",
+        "quiero ir a japón el año próximo"
+      ],
+      "forms": [
+        "viajar",
+        "ir"
+      ],
+      "hints": [
+        {
+          "word": "travel",
+          "es": "viajar"
+        }
+      ],
+      "focus": "mismo sujeto: querer + infinitivo"
+    },
+    {
+      "id": "deseo-influencia-t009",
+      "en": "We need you to sign these documents.",
+      "answers": [
+        "necesitamos que firmes estos documentos",
+        "necesitamos que firme estos documentos",
+        "necesitamos que firméis estos documentos",
+        "necesitamos que firmen estos documentos",
+        "hace falta que firmes estos documentos",
+        "hace falta que firme estos documentos",
+        "hace falta que firméis estos documentos",
+        "hace falta que firmen estos documentos"
+      ],
+      "forms": [
+        "firmes",
+        "firme",
+        "firméis",
+        "firmen"
+      ],
+      "hints": [
+        {
+          "word": "sign",
+          "es": "firmar"
+        }
+      ],
+      "focus": "necesitar que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t010",
+      "en": "I need to rest a little.",
+      "answers": [
+        "necesito descansar un poco",
+        "necesito descansar un rato"
+      ],
+      "forms": [
+        "descansar"
+      ],
+      "hints": [
+        {
+          "word": "rest",
+          "es": "descansar"
+        }
+      ],
+      "focus": "mismo sujeto: necesitar + infinitivo"
+    },
+    {
+      "id": "deseo-influencia-t011",
+      "en": "Please, I'm begging you not to leave.",
+      "answers": [
+        "por favor te ruego que no te vayas",
+        "te ruego que no te vayas",
+        "por favor le ruego que no se vaya",
+        "le ruego que no se vaya",
+        "por favor os ruego que no os vayáis",
+        "os ruego que no os vayáis",
+        "por favor les ruego que no se vayan",
+        "les ruego que no se vayan",
+        "por favor te pido que no te vayas",
+        "te pido que no te vayas",
+        "por favor le pido que no se vaya",
+        "le pido que no se vaya",
+        "por favor os pido que no os vayáis",
+        "os pido que no os vayáis",
+        "por favor les pido que no se vayan",
+        "les pido que no se vayan"
+      ],
+      "forms": [
+        "vayas",
+        "vaya",
+        "vayáis",
+        "vayan"
+      ],
+      "hints": [
+        {
+          "word": "leave",
+          "es": "irse"
+        }
+      ],
+      "focus": "rogar que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t012",
+      "en": "Hopefully we win the match on Sunday.",
+      "answers": [
+        "ojalá que ganemos el partido el domingo",
+        "ojalá que ganemos el partido del domingo",
+        "ojalá que ganemos el partido este domingo",
+        "ojalá ganemos el partido el domingo",
+        "ojalá ganemos el partido del domingo",
+        "ojalá ganemos el partido este domingo"
+      ],
+      "forms": [
+        "ganemos"
+      ],
+      "hints": [
+        {
+          "word": "win",
+          "es": "ganar"
+        },
+        {
+          "word": "match",
+          "es": "el partido"
+        }
+      ],
+      "focus": "ojalá + presente de subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t013",
+      "en": "My parents don't let me go out tonight.",
+      "answers": [
+        "mis padres no me dejan salir esta noche",
+        "mis padres no me dejan que salga esta noche",
+        "mis padres no me permiten salir esta noche",
+        "mis padres no me permiten que salga esta noche",
+        "esta noche mis padres no me dejan salir",
+        "esta noche mis padres no me dejan que salga"
+      ],
+      "forms": [
+        "salir",
+        "salga"
+      ],
+      "hints": [
+        {
+          "word": "go out",
+          "es": "salir"
+        }
+      ],
+      "focus": "dejar + infinitivo o que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t014",
+      "en": "She says you should call her.",
+      "answers": [
+        "dice que la llames",
+        "dice que la llame",
+        "dice que la llaméis",
+        "dice que la llamen",
+        "te dice que la llames",
+        "le dice que la llame",
+        "os dice que la llaméis",
+        "les dice que la llamen"
+      ],
+      "forms": [
+        "llames",
+        "llame",
+        "llaméis",
+        "llamen"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "decir que + subjuntivo: orden"
+    },
+    {
+      "id": "deseo-influencia-t015",
+      "en": "She says she's tired.",
+      "answers": [
+        "dice que está cansada",
+        "dice que se siente cansada",
+        "dice que se encuentra cansada"
+      ],
+      "forms": [
+        "está",
+        "siente",
+        "encuentra"
+      ],
+      "hints": [
+        {
+          "word": "tired",
+          "es": "cansado"
+        }
+      ],
+      "focus": "decir que + indicativo: información"
+    },
+    {
+      "id": "deseo-influencia-t016",
+      "en": "I prefer that you don't smoke in here.",
+      "answers": [
+        "prefiero que no fumes aquí dentro",
+        "prefiero que no fumes aquí",
+        "prefiero que no fume aquí dentro",
+        "prefiero que no fume aquí",
+        "prefiero que no fuméis aquí dentro",
+        "prefiero que no fuméis aquí",
+        "prefiero que no fumen aquí dentro",
+        "prefiero que no fumen aquí"
+      ],
+      "forms": [
+        "fumes",
+        "fume",
+        "fuméis",
+        "fumen"
+      ],
+      "hints": [
+        {
+          "word": "smoke",
+          "es": "fumar"
+        }
+      ],
+      "focus": "preferir que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t017",
+      "en": "They don't let us use our phones in class.",
+      "answers": [
+        "no nos dejan usar el móvil en clase",
+        "no nos dejan usar los móviles en clase",
+        "no nos dejan que usemos el móvil en clase",
+        "no nos dejan que usemos los móviles en clase",
+        "no nos permiten usar el móvil en clase",
+        "no nos permiten usar los móviles en clase",
+        "no nos permiten que usemos el móvil en clase",
+        "no nos permiten que usemos los móviles en clase",
+        "no permiten que usemos el móvil en clase",
+        "no permiten que usemos los móviles en clase"
+      ],
+      "forms": [
+        "usar",
+        "usemos"
+      ],
+      "hints": [
+        {
+          "word": "use",
+          "es": "usar"
+        },
+        {
+          "word": "phones",
+          "es": "el móvil"
+        }
+      ],
+      "focus": "dejar / permitir + infinitivo o que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t018",
+      "en": "The doctor recommends that I walk every day.",
+      "answers": [
+        "el médico me recomienda que camine todos los días",
+        "el médico me recomienda que ande todos los días",
+        "el médico me recomienda que pasee todos los días",
+        "la médica me recomienda que camine todos los días",
+        "la médica me recomienda que ande todos los días",
+        "la médica me recomienda que pasee todos los días",
+        "el médico me recomienda caminar todos los días",
+        "el médico me recomienda andar todos los días",
+        "el médico me recomienda pasear todos los días",
+        "la médica me recomienda caminar todos los días",
+        "la médica me recomienda andar todos los días",
+        "la médica me recomienda pasear todos los días",
+        "el médico me recomienda que camine cada día",
+        "el médico me recomienda que ande cada día",
+        "el médico me recomienda que pasee cada día",
+        "la médica me recomienda que camine cada día",
+        "la médica me recomienda que ande cada día",
+        "la médica me recomienda que pasee cada día"
+      ],
+      "forms": [
+        "camine",
+        "ande",
+        "pasee",
+        "caminar",
+        "andar",
+        "pasear"
+      ],
+      "hints": [
+        {
+          "word": "walk",
+          "es": "caminar"
+        }
+      ],
+      "focus": "recomendar que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t019",
+      "en": "My sister wants me to lend her my car.",
+      "answers": [
+        "mi hermana quiere que le preste mi coche",
+        "mi hermana quiere que le preste el coche"
+      ],
+      "forms": [
+        "preste"
+      ],
+      "hints": [
+        {
+          "word": "lend",
+          "es": "prestar"
+        }
+      ],
+      "focus": "querer que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "deseo-influencia-t020",
+      "en": "They want their children to speak three languages.",
+      "answers": [
+        "quieren que sus hijos hablen tres idiomas",
+        "quieren que sus hijos hablen tres lenguas"
+      ],
+      "forms": [
+        "hablen"
+      ],
+      "hints": [
+        {
+          "word": "speak",
+          "es": "hablar"
+        }
+      ],
+      "focus": "querer que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "deseo-influencia-t021",
+      "en": "I forbid you to touch my computer.",
+      "answers": [
+        "te prohíbo tocar mi ordenador",
+        "te prohíbo que toques mi ordenador",
+        "le prohíbo tocar mi ordenador",
+        "le prohíbo que toque mi ordenador",
+        "os prohíbo tocar mi ordenador",
+        "os prohíbo que toquéis mi ordenador",
+        "les prohíbo tocar mi ordenador",
+        "les prohíbo que toquen mi ordenador"
+      ],
+      "forms": [
+        "tocar",
+        "toques",
+        "toque",
+        "toquéis",
+        "toquen"
+      ],
+      "hints": [
+        {
+          "word": "touch",
+          "es": "tocar"
+        },
+        {
+          "word": "computer",
+          "es": "el ordenador"
+        }
+      ],
+      "focus": "prohibir + infinitivo o que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t022",
+      "en": "He says he's coming tomorrow.",
+      "answers": [
+        "dice que viene mañana",
+        "dice que vendrá mañana",
+        "dice que va a venir mañana"
+      ],
+      "forms": [
+        "viene",
+        "vendrá",
+        "va a venir"
+      ],
+      "hints": [
+        {
+          "word": "coming",
+          "es": "venir"
+        }
+      ],
+      "focus": "decir que + indicativo: información"
+    },
+    {
+      "id": "deseo-influencia-t023",
+      "en": "I want to know what happened.",
+      "answers": [
+        "quiero saber qué ha pasado",
+        "quiero saber qué pasó",
+        "quiero saber lo que ha pasado",
+        "quiero saber lo que pasó"
+      ],
+      "forms": [
+        "saber"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "saber"
+        },
+        {
+          "word": "happened",
+          "es": "pasar"
+        }
+      ],
+      "focus": "mismo sujeto: querer + infinitivo"
+    },
+    {
+      "id": "deseo-influencia-t024",
+      "en": "I suggest we meet at the café.",
+      "answers": [
+        "sugiero que quedemos en la cafetería",
+        "sugiero que quedemos en el café",
+        "propongo que quedemos en la cafetería",
+        "propongo que quedemos en el café",
+        "sugiero que nos veamos en la cafetería",
+        "sugiero que nos veamos en el café",
+        "propongo que nos veamos en la cafetería",
+        "propongo que nos veamos en el café"
+      ],
+      "forms": [
+        "quedemos",
+        "veamos"
+      ],
+      "hints": [
+        {
+          "word": "meet",
+          "es": "quedar"
+        }
+      ],
+      "focus": "sugerir que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t025",
+      "en": "The workers demand that the company pay them more.",
+      "answers": [
+        "los trabajadores exigen que la empresa les pague más",
+        "los empleados exigen que la empresa les pague más"
+      ],
+      "forms": [
+        "pague"
+      ],
+      "hints": [
+        {
+          "word": "pay",
+          "es": "pagar"
+        },
+        {
+          "word": "workers",
+          "es": "los trabajadores"
+        }
+      ],
+      "focus": "exigir que + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t026",
+      "en": "I hope you get better soon.",
+      "answers": [
+        "espero que te mejores pronto",
+        "espero que se mejore pronto",
+        "espero que os mejoréis pronto",
+        "espero que se mejoren pronto",
+        "ojalá te mejores pronto",
+        "ojalá se mejore pronto",
+        "ojalá os mejoréis pronto",
+        "ojalá se mejoren pronto",
+        "espero que pronto te mejores",
+        "espero que pronto se mejore",
+        "espero que pronto os mejoréis",
+        "espero que pronto se mejoren",
+        "ojalá pronto te mejores",
+        "ojalá pronto se mejore",
+        "ojalá pronto os mejoréis",
+        "ojalá pronto se mejoren"
+      ],
+      "forms": [
+        "mejores",
+        "mejore",
+        "mejoréis",
+        "mejoren"
+      ],
+      "hints": [
+        {
+          "word": "get better",
+          "es": "mejorarse"
+        }
+      ],
+      "focus": "esperar que / ojalá + subjuntivo"
+    },
+    {
+      "id": "deseo-influencia-t027",
+      "en": "My boss wants us to work on Saturday.",
+      "answers": [
+        "mi jefe quiere que trabajemos el sábado",
+        "mi jefa quiere que trabajemos el sábado",
+        "mi jefe quiere que trabajemos este sábado",
+        "mi jefa quiere que trabajemos este sábado"
+      ],
+      "forms": [
+        "trabajemos"
+      ],
+      "hints": [
+        {
+          "word": "work",
+          "es": "trabajar"
+        }
+      ],
+      "focus": "querer que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "deseo-influencia-t028",
+      "en": "The police officer tells us to slow down.",
+      "answers": [
+        "el policía nos dice que vayamos más despacio",
+        "el policía nos dice que reduzcamos la velocidad",
+        "la policía nos dice que vayamos más despacio",
+        "la policía nos dice que reduzcamos la velocidad",
+        "el agente nos dice que vayamos más despacio",
+        "el agente nos dice que reduzcamos la velocidad"
+      ],
+      "forms": [
+        "vayamos",
+        "reduzcamos"
+      ],
+      "hints": [
+        {
+          "word": "slow down",
+          "es": "ir más despacio"
+        }
+      ],
+      "focus": "decir que + subjuntivo: orden"
+    },
+    {
+      "id": "deseo-influencia-t029",
+      "en": "The coach tells the players to run faster.",
+      "answers": [
+        "el entrenador les dice a los jugadores que corran más rápido",
+        "el entrenador les dice a los jugadores que corran más deprisa",
+        "el entrenador dice a los jugadores que corran más rápido",
+        "el entrenador dice a los jugadores que corran más deprisa"
+      ],
+      "forms": [
+        "corran"
+      ],
+      "hints": [
+        {
+          "word": "coach",
+          "es": "el entrenador"
+        },
+        {
+          "word": "run",
+          "es": "correr"
+        }
+      ],
+      "focus": "decir que + subjuntivo: orden"
+    },
+    {
+      "id": "deseo-influencia-t030",
+      "en": "I advise you to tell her the truth.",
+      "answers": [
+        "te aconsejo que le digas la verdad",
+        "le aconsejo que le diga la verdad",
+        "os aconsejo que le digáis la verdad",
+        "les aconsejo que le digan la verdad",
+        "te aconsejo decirle la verdad",
+        "le aconsejo decirle la verdad",
+        "os aconsejo decirle la verdad",
+        "les aconsejo decirle la verdad"
+      ],
+      "forms": [
+        "digas",
+        "diga",
+        "digáis",
+        "digan",
+        "decirle"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        }
+      ],
+      "focus": "aconsejar que + subjuntivo"
+    }
+  ],
+  "video": {
+    "src": "video/deseo-influencia.mp4",
+    "captions": "video/deseo-influencia.vtt",
+    "poster": "video/deseo-influencia-poster.png"
+  }
+}

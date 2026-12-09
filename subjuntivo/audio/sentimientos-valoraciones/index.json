@@ -1,0 +1,282 @@
+{
+  "sentimientos-valoraciones-001": {
+    "text": "Me alegra mucho que vengáis a vivir cerca de nosotros.",
+    "speaker": "sirio"
+  },
+  "sentimientos-valoraciones-002": {
+    "text": "A mi madre le molesta que ponga los pies en el sofá.",
+    "speaker": "carina"
+  },
+  "sentimientos-valoraciones-003": {
+    "text": "Me preocupa que el niño tenga tanta fiebre.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-004": {
+    "text": "¿No te sorprende que Laura no sepa nada de la boda de su hermano?",
+    "speaker": "carina"
+  },
+  "sentimientos-valoraciones-005": {
+    "text": "Me da miedo que mis hijos vayan solos en moto por la ciudad.",
+    "speaker": "nestor"
+  },
+  "sentimientos-valoraciones-006": {
+    "text": "Nos da pena que os vayáis tan pronto; quedaos a cenar.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-007": {
+    "text": "A Javier le fastidia que sus compañeros de piso nunca saquen la basura.",
+    "speaker": "carina"
+  },
+  "sentimientos-valoraciones-008": {
+    "text": "Me encanta que me traigas flores sin ningún motivo.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-009": {
+    "text": "Me alegro de que ya esté mejor de la espalda, señora Ruiz.",
+    "speaker": "alvaro"
+  },
+  "sentimientos-valoraciones-010": {
+    "text": "Siento mucho que no podáis venir a la cena del sábado.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-011": {
+    "text": "Temo que el banco no nos dé el préstamo para el piso.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-012": {
+    "text": "Mi abuela tiene miedo de que le roben el bolso en el metro.",
+    "speaker": "nestor"
+  },
+  "sentimientos-valoraciones-013": {
+    "text": "Odio que la gente hable por el móvil en el cine.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-014": {
+    "text": "Es importante que le digas la verdad al médico.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-015": {
+    "text": "Es necesario que todos los empleados asistan al curso de seguridad.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-016": {
+    "text": "Es mejor que cojamos un taxi; a estas horas ya no hay autobuses.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-017": {
+    "text": "Es normal que estés nervioso antes de un examen tan difícil.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-018": {
+    "text": "Es lógico que tus padres se enfaden si nunca los llamas.",
+    "speaker": "alvaro"
+  },
+  "sentimientos-valoraciones-019": {
+    "text": "Es raro que Marta no conteste al teléfono; siempre lo lleva encima.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-020": {
+    "text": "Es una pena que no tengamos más tiempo libre para vernos.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-021": {
+    "text": "Es increíble que en este pueblo no haya ni una farmacia.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-022": {
+    "text": "Es una suerte que mi jefe me deje trabajar desde casa los viernes.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-023": {
+    "text": "Me gusta que mis alumnos hagan preguntas en clase.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-024": {
+    "text": "Me sorprende que salgáis tan tarde de la oficina; normalmente sois los primeros en iros.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-025": {
+    "text": "¿Te molesta que abra la ventana? Hace mucho calor aquí.",
+    "speaker": "nestor"
+  },
+  "sentimientos-valoraciones-026": {
+    "text": "Mis padres se alegran de que vayamos a verlos cada domingo.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-027": {
+    "text": "Con esta niebla, es seguro que el vuelo llegará con retraso.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-028": {
+    "text": "Es mejor que no le digáis nada a Ana hasta mañana.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-029": {
+    "text": "Me da igual que vengas tarde, pero avísame por lo menos.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-030": {
+    "text": "No es verdad que los españoles duerman la siesta todos los días.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-031": {
+    "text": "No está claro que el proyecto salga adelante este año.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-032": {
+    "text": "Me encanta pasear por la playa al atardecer.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-033": {
+    "text": "Es importante dormir ocho horas cada noche.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-034": {
+    "text": "Me alegro mucho de estar aquí con vosotros esta noche.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-035": {
+    "text": "Me da miedo volver sola a casa de noche por este barrio.",
+    "speaker": "nestor"
+  },
+  "sentimientos-valoraciones-036": {
+    "text": "Es verdad que este barrio es muy tranquilo por la noche.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-037": {
+    "text": "Está claro que tu hermano no tiene ganas de estudiar.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-038": {
+    "text": "Es evidente que los precios siguen subiendo cada mes.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-039": {
+    "text": "Es obvio que Pablo sabe algo; está muy raro desde ayer.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-040": {
+    "text": "Siento que algo va mal entre nosotros últimamente.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-t001": {
+    "text": "Me alegro de que estés aquí.",
+    "speaker": "diana"
+  },
+  "sentimientos-valoraciones-t002": {
+    "text": "Me molesta que mis vecinos hagan tanto ruido.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-t003": {
+    "text": "Siento que no puedas venir a la fiesta.",
+    "speaker": "nestor"
+  },
+  "sentimientos-valoraciones-t004": {
+    "text": "Es importante que bebas mucha agua.",
+    "speaker": "alvaro"
+  },
+  "sentimientos-valoraciones-t005": {
+    "text": "Es importante beber mucha agua.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-t006": {
+    "text": "Mis padres tienen miedo de que pierda mi trabajo.",
+    "speaker": "alvaro"
+  },
+  "sentimientos-valoraciones-t007": {
+    "text": "Es una pena que no vivan más cerca.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-t008": {
+    "text": "Me encanta que cocines para mí los domingos.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-t009": {
+    "text": "Es raro que nadie sepa la respuesta.",
+    "speaker": "nestor"
+  },
+  "sentimientos-valoraciones-t010": {
+    "text": "Es obvio que miente.",
+    "speaker": "sirio"
+  },
+  "sentimientos-valoraciones-t011": {
+    "text": "No es verdad que siempre llegue tarde.",
+    "speaker": "sirio"
+  },
+  "sentimientos-valoraciones-t012": {
+    "text": "Es verdad que el hotel es muy caro.",
+    "speaker": "sirio"
+  },
+  "sentimientos-valoraciones-t013": {
+    "text": "¿Te importa que me siente aquí?",
+    "speaker": "sirio"
+  },
+  "sentimientos-valoraciones-t014": {
+    "text": "Odio que la gente no dé las gracias.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-t015": {
+    "text": "Nos alegramos de que vengas con nosotros.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-t016": {
+    "text": "Es mejor que te quedes en casa hoy.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-t017": {
+    "text": "Es normal que los niños tengan miedo a la oscuridad.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-t018": {
+    "text": "Me preocupa que los niños pasen tanto tiempo con el móvil.",
+    "speaker": "sirio"
+  },
+  "sentimientos-valoraciones-t019": {
+    "text": "Me sorprende que no la conozcas.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-t020": {
+    "text": "Me gusta levantarme temprano.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-t021": {
+    "text": "Me gusta que mis amigos me digan la verdad.",
+    "speaker": "selena"
+  },
+  "sentimientos-valoraciones-t022": {
+    "text": "Es necesario que hablemos.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-t023": {
+    "text": "Siento que algo va mal.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-t024": {
+    "text": "Es una pena que tengas que trabajar este fin de semana.",
+    "speaker": "estrella"
+  },
+  "sentimientos-valoraciones-t025": {
+    "text": "Está claro que no quieres venir.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-t026": {
+    "text": "Siento molestarte.",
+    "speaker": "celeste"
+  },
+  "sentimientos-valoraciones-t027": {
+    "text": "Es increíble que todavía no haya trenes al pueblo.",
+    "speaker": "alvaro"
+  },
+  "sentimientos-valoraciones-t028": {
+    "text": "A mi hermana le molesta que coja su ropa.",
+    "speaker": "aquila"
+  },
+  "sentimientos-valoraciones-t029": {
+    "text": "Es una suerte que la tienda abra los domingos.",
+    "speaker": "javier"
+  },
+  "sentimientos-valoraciones-t030": {
+    "text": "No está claro que el plan funcione.",
+    "speaker": "diana"
+  }
+}

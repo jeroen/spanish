@@ -2,6 +2,7 @@
 """Render a narrated study video from a category's rules.
 
     python3 tools/make_video.py verbos-1
+    python3 tools/make_video.py deseo-influencia   # subjuntivo topics work the same way
     VOICE=Mónica python3 tools/make_video.py verbos-1   # offline, with the macOS voice
 
 For every rule item the video first shows and speaks the combination, verb and preposition
@@ -10,7 +11,8 @@ as two separate words ("acordarse. de."), then adds and speaks the example sente
 GOOGLE_CLOUD_PROJECT) or, for a voice name without a language prefix, from macOS `say`.
 Generated speech is cached in .tts-cache/, so re-rendering only requests new lines.
 Also needs ffmpeg and Google Chrome (used headless to draw the slides). Writes
-video/<id>.mp4, a .vtt transcript and a poster image, and sets the "video" key in data/<id>.json.
+video/<id>.mp4, a .vtt transcript and a poster image, and sets the "video" key in data/<id>.json
+(all inside the course folder, preposiciones/ or subjuntivo/).
 """
 import base64
 import hashlib
@@ -25,6 +27,9 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.request import Request, urlopen
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from courses import COURSES, find  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -70,13 +75,14 @@ def plain(s):
 def spoken(s):
     """Text for the voice: no markup, slashes and parentheses become pauses, + and = are read out."""
     s = re.sub(r"\(=[^)]*\)", "", plain(s))  # glosses like "(= sobre)" are only shown, not read
-    s = s.replace("/", ",").replace(" = ", ", ").replace("+", " más ")
+    s = s.replace("/", ",").replace(" = ", ", ").replace("+", " más ").replace("→", ",")
     s = re.sub(r"[()]", ",", s)
+    s = re.sub(r"(?<!\w)-(?=\w)", "", s)  # word endings such as "-ar" or "-áis" are read without the hyphen
     s = re.sub(r"\s*,[\s,]*", ", ", s)
     return re.sub(r"\s+", " ", s).strip(" ,")
 
 
-def spoken_parts(head):
+def spoken_parts(head, split=True):
     """What to say for a headline, as (text, gap after) pairs.
 
     A verb + preposition headline is read as separate words ("quedarse." "en."), which sounds
@@ -84,7 +90,7 @@ def spoken_parts(head):
     Prepositional phrases ("a causa de") and any other headline are read as one line.
     """
     combos = re.findall(r"\*\*(.+?)\*\*", head)
-    if not head.startswith("**") or not all(re.fullmatch(r"[a-záéíóúüñ() ]+", c) for c in combos):
+    if not split or not head.startswith("**") or not all(re.fullmatch(r"[a-záéíóúüñ() ]+", c) for c in combos):
         return [(spoken(head), 0)]
     parts = []
     for combo in combos:
@@ -107,8 +113,10 @@ def inline(s):
     return re.sub(r"\*(.+?)\*", r"<i>\1</i>", s)
 
 
-def headline(s):
-    """Like inline(), and the prepositions inside bold parts are coloured."""
+def headline(s, preps=True):
+    """Like inline(), and the prepositions inside bold parts are coloured (or, for other courses, all bold text)."""
+    if not preps:
+        return inline(s).replace("<b>", '<b class="p">')
     def mark(m):
         # Whole words only, so "a/de," colours both prepositions but "alguien" stays black.
         return "<b>" + re.sub(r"\b\w+\b", lambda w: f'<span class="p">{w[0]}</span>' if w[0] in PREPS else w[0],
@@ -116,14 +124,16 @@ def headline(s):
     return re.sub(r"<b>(.+?)</b>", mark, inline(s))
 
 
-def page(body, top=("", "")):
+def page(body, top=("", ""), foot="Preposiciones B1–B2"):
     return f"""<!doctype html><meta charset="utf-8"><style>{CSS}</style>
 <div class="top"><span>{html.escape(top[0])}</span><span>{html.escape(top[1])}</span></div>
-<div class="main">{body}</div><div class="foot">Preposiciones B1–B2</div>"""
+<div class="main">{body}</div><div class="foot">{html.escape(foot)}</div>"""
 
 
-def build_segments(c):
+def build_segments(c, course="preposiciones"):
     """List of slides: each has the slide HTML, what to say, and the pause after it (seconds)."""
+    preps = course == "preposiciones"
+    page = lambda body, top=("", ""): globals()["page"](body, top, COURSES[course]["title"])
     segs = [dict(html=page(f'<div class="kicker">Estudiar</div><div class="title">{html.escape(c["title"])}</div>'
                            f'<div class="sub">{html.escape(c.get("description", ""))}</div>'),
                  say=f'{c["title"]}. {c.get("description", "")}', pause=1.2)]
@@ -141,9 +151,9 @@ def build_segments(c):
             examples = it.get("examples", [])
             def slide(show_ex):
                 exs = "".join(f'<div class="ex{"" if show_ex else " hidden"}">{inline(e)}</div>' for e in examples)
-                return page(f'<div class="head {size}">{headline(head)}</div>'
+                return page(f'<div class="head {size}">{headline(head, preps)}</div>'
                             + (f'<div class="meaning">{inline(meaning)}</div>' if meaning else "") + exs, top)
-            segs.append(dict(html=slide(False), say=spoken_parts(head), pause=0.7))
+            segs.append(dict(html=slide(False), say=spoken_parts(head, preps), pause=0.7))
             if examples:
                 segs.append(dict(html=slide(True), say=" ".join(spoken(e) for e in examples), pause=1.4))
     segs.append(dict(html=page('<div class="kicker">Siguiente paso</div><div class="title">Ahora, a practicar.</div>'
@@ -200,10 +210,11 @@ def vtt_time(t):
 
 
 def main(cid):
-    data_path = ROOT / "data" / f"{cid}.json"
+    course, base = find(cid)
+    data_path = base / "data" / f"{cid}.json"
     c = json.loads(data_path.read_text())
-    segs = build_segments(c)
-    out_dir = ROOT / "video"
+    segs = build_segments(c, course)
+    out_dir = base / "video"
     out_dir.mkdir(exist_ok=True)
     tmp = Path(tempfile.mkdtemp(prefix=f"video-{cid}-"))
     lead = 0.25  # silence before each line

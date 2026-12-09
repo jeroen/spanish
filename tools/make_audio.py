@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Record every completar and traducir sentence as an mp3, each with a random voice.
 
-    python3 tools/make_audio.py            # all categories
-    python3 tools/make_audio.py verbos-1   # one category
+    python3 tools/make_audio.py              # all topics of both courses
+    python3 tools/make_audio.py subjuntivo   # all topics of one course
+    python3 tools/make_audio.py verbos-1     # one topic
 
 Speech comes from https://aura.ropensci.org/api/tts (Deepgram Aura-2 es). Writes
-audio/<category>/<exercise-id>.mp3 plus audio/<category>/index.json, which maps each id to
+audio/<topic>/<exercise-id>.mp3 plus audio/<topic>/index.json (inside the course folder), which maps each id to
 the spoken text and speaker. Sentences whose text is unchanged are not requested again, so
 the script can be rerun after editing data or after hitting the API's daily limit (HTTP 429).
 """
@@ -16,6 +17,9 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from courses import COURSES, find, topics  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TTS = "https://aura.ropensci.org/api/tts"
@@ -28,7 +32,8 @@ class DailyLimit(Exception):
 
 def spanish_text(x):
     if "sentence" in x:
-        return x["sentence"].replace("___", x["answers"][0])
+        s = x["sentence"].replace("___", x["answers"][0])
+        return s[0].upper() + s[1:]
     # Translation answers are stored lowercase without punctuation; restore it from the English.
     a, end = x["answers"][0], x["en"].strip()[-1]
     t = a[0].upper() + a[1:]
@@ -48,8 +53,9 @@ def record(text, speaker, path):
 
 
 def make(cat):
-    data = json.loads((ROOT / "data" / f"{cat}.json").read_text())
-    out = ROOT / "audio" / cat
+    base = find(cat)[1]
+    data = json.loads((base / "data" / f"{cat}.json").read_text())
+    out = base / "audio" / cat
     out.mkdir(parents=True, exist_ok=True)
     index_path = out / "index.json"
     old = json.loads(index_path.read_text()) if index_path.exists() else {}
@@ -85,7 +91,8 @@ def make(cat):
 
 
 def main():
-    cats = sys.argv[1:] or json.loads((ROOT / "data" / "categories.json").read_text())
+    args = sys.argv[1:] or list(COURSES)
+    cats = [t for a in args for t in (topics(a) if a in COURSES else [a])]
     for cat in cats:
         if make(cat):
             sys.exit("Daily TTS limit reached; rerun tomorrow to record the rest.")

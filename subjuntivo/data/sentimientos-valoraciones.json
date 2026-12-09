@@ -1,0 +1,1239 @@
+{
+  "id": "sentimientos-valoraciones",
+  "title": "Sentimientos y valoraciones",
+  "description": "Subjuntivo tras expresiones de sentimiento (me alegra que, me molesta que, temo que) y valoraciones (es importante que, es una pena que), frente al infinitivo y al indicativo de certeza.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/presente#a-la-percepcion-subjetiva",
+  "rules": [
+    {
+      "title": "Sentimientos: me gusta que, me molesta que…",
+      "intro": "Cuando expresamos una reacción personal ante lo que hace otra persona, el verbo de la subordinada va en subjuntivo.",
+      "items": [
+        {
+          "rule": "**me alegra / me gusta / me encanta que** + subjuntivo: alegría, gusto",
+          "examples": [
+            "Me alegra que **estés** aquí.",
+            "Me encanta que me **escribas**."
+          ]
+        },
+        {
+          "rule": "**me molesta / me fastidia / me preocupa que** + subjuntivo: molestia, preocupación",
+          "examples": [
+            "Me molesta que **lleguéis** tarde.",
+            "Me preocupa que no **duermas** bien."
+          ]
+        },
+        {
+          "rule": "**me sorprende / me da miedo / me da pena que** + subjuntivo: sorpresa, miedo, pena",
+          "examples": [
+            "Me sorprende que no lo **sepa**.",
+            "Me da pena que te **vayas**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos de sentimiento con sujeto propio",
+      "items": [
+        {
+          "rule": "**alegrarse de que** + subjuntivo",
+          "examples": [
+            "Me alegro de que **vengas**."
+          ]
+        },
+        {
+          "rule": "**sentir que** (= lamentar) + subjuntivo",
+          "examples": [
+            "Siento que no **puedas** venir."
+          ]
+        },
+        {
+          "rule": "**temer que, tener miedo de que, odiar que** + subjuntivo",
+          "examples": [
+            "Temo que no nos **den** el piso.",
+            "Odio que me **mientan**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Valoraciones impersonales",
+      "intro": "Con **ser** + adjetivo o sustantivo valoramos un hecho: va en subjuntivo.",
+      "items": [
+        {
+          "rule": "**es importante / necesario / mejor que** + subjuntivo",
+          "examples": [
+            "Es importante que **digas** la verdad.",
+            "Es mejor que **salgamos** pronto."
+          ]
+        },
+        {
+          "rule": "**es normal / lógico / raro / increíble que** + subjuntivo",
+          "examples": [
+            "Es normal que **estés** cansado.",
+            "Es raro que no **conteste**."
+          ]
+        },
+        {
+          "rule": "**es una pena / una suerte que** + subjuntivo",
+          "examples": [
+            "Es una pena que no **haya** sitio.",
+            "Es una suerte que **tengas** coche."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mismo sujeto o idea general: infinitivo",
+      "intro": "Sin un sujeto distinto, no hay **que**: usamos el infinitivo.",
+      "items": [
+        {
+          "rule": "**me encanta / me da miedo** + infinitivo: el mismo sujeto",
+          "examples": [
+            "Me encanta **viajar**.",
+            "Me da miedo **volar**."
+          ]
+        },
+        {
+          "rule": "**alegrarse de / sentir** + infinitivo",
+          "examples": [
+            "Me alegro de **verte**.",
+            "Siento **llegar** tarde."
+          ]
+        },
+        {
+          "rule": "**es importante** + infinitivo: valoración general",
+          "examples": [
+            "Es importante **dormir** bien."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Certeza: indicativo",
+      "intro": "Si la expresión afirma que algo es verdad, no lo valora: va en indicativo.",
+      "items": [
+        {
+          "rule": "**es verdad / es cierto / es evidente / es obvio / está claro / es seguro que** + indicativo",
+          "examples": [
+            "Es verdad que **hace** frío.",
+            "Está claro que **tienes** razón."
+          ]
+        },
+        {
+          "rule": "**no es verdad / no está claro que** + subjuntivo: la certeza negada",
+          "examples": [
+            "No es verdad que **sea** caro.",
+            "No está claro que **venga**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "sentir que: dos significados",
+      "items": [
+        {
+          "rule": "**sentir que** = percibir, notar + indicativo",
+          "examples": [
+            "Siento que algo **va** mal."
+          ]
+        },
+        {
+          "rule": "**sentir que** = lamentar + subjuntivo",
+          "examples": [
+            "Siento que te **vayas** tan pronto."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sentimientos-valoraciones-001",
+      "sentence": "Me alegra mucho que ___ a vivir cerca de nosotros.",
+      "hint": "venir, vosotros",
+      "answers": [
+        "vengáis"
+      ],
+      "trigger": "me alegra que",
+      "explanation": "me alegra que + subjuntivo: sentimiento ante otro sujeto"
+    },
+    {
+      "id": "sentimientos-valoraciones-002",
+      "sentence": "A mi madre le molesta que ___ los pies en el sofá.",
+      "hint": "poner, yo",
+      "answers": [
+        "ponga"
+      ],
+      "trigger": "le molesta que",
+      "explanation": "molestar que + subjuntivo: reacción ante lo que hace otro"
+    },
+    {
+      "id": "sentimientos-valoraciones-003",
+      "sentence": "Me preocupa que el niño ___ tanta fiebre.",
+      "hint": "tener",
+      "answers": [
+        "tenga"
+      ],
+      "trigger": "me preocupa que",
+      "explanation": "preocupar que + subjuntivo: preocupación"
+    },
+    {
+      "id": "sentimientos-valoraciones-004",
+      "sentence": "¿No te sorprende que Laura no ___ nada de la boda de su hermano?",
+      "hint": "saber",
+      "answers": [
+        "sepa"
+      ],
+      "trigger": "te sorprende que",
+      "explanation": "sorprender que + subjuntivo: sorpresa"
+    },
+    {
+      "id": "sentimientos-valoraciones-005",
+      "sentence": "Me da miedo que mis hijos ___ solos en moto por la ciudad.",
+      "hint": "ir",
+      "answers": [
+        "vayan"
+      ],
+      "trigger": "me da miedo que",
+      "explanation": "dar miedo que + subjuntivo: miedo"
+    },
+    {
+      "id": "sentimientos-valoraciones-006",
+      "sentence": "Nos da pena que os ___ tan pronto; quedaos a cenar.",
+      "hint": "irse, vosotros",
+      "answers": [
+        "vayáis"
+      ],
+      "trigger": "nos da pena que",
+      "explanation": "dar pena que + subjuntivo: pena"
+    },
+    {
+      "id": "sentimientos-valoraciones-007",
+      "sentence": "A Javier le fastidia que sus compañeros de piso nunca ___ la basura.",
+      "hint": "sacar",
+      "answers": [
+        "saquen"
+      ],
+      "trigger": "le fastidia que",
+      "explanation": "fastidiar que + subjuntivo: molestia"
+    },
+    {
+      "id": "sentimientos-valoraciones-008",
+      "sentence": "Me encanta que me ___ flores sin ningún motivo.",
+      "hint": "traer, tú",
+      "answers": [
+        "traigas"
+      ],
+      "trigger": "me encanta que",
+      "explanation": "encantar que + subjuntivo: gusto por lo que hace otro"
+    },
+    {
+      "id": "sentimientos-valoraciones-009",
+      "sentence": "Me alegro de que ya ___ mejor de la espalda, señora Ruiz.",
+      "hint": "estar, usted",
+      "answers": [
+        "esté"
+      ],
+      "trigger": "alegrarse de que",
+      "explanation": "alegrarse de que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "sentimientos-valoraciones-010",
+      "sentence": "Siento mucho que no ___ venir a la cena del sábado.",
+      "hint": "poder, vosotros",
+      "answers": [
+        "podáis"
+      ],
+      "trigger": "sentir que (= lamentar)",
+      "explanation": "sentir que = lamentar + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-011",
+      "sentence": "Temo que el banco no nos ___ el préstamo para el piso.",
+      "hint": "dar",
+      "answers": [
+        "dé"
+      ],
+      "trigger": "temer que",
+      "explanation": "temer que + subjuntivo: miedo"
+    },
+    {
+      "id": "sentimientos-valoraciones-012",
+      "sentence": "Mi abuela tiene miedo de que le ___ el bolso en el metro.",
+      "hint": "robar, ellos",
+      "answers": [
+        "roben"
+      ],
+      "trigger": "tener miedo de que",
+      "explanation": "tener miedo de que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-013",
+      "sentence": "Odio que la gente ___ por el móvil en el cine.",
+      "hint": "hablar",
+      "answers": [
+        "hable"
+      ],
+      "trigger": "odiar que",
+      "explanation": "odiar que + subjuntivo: sentimiento negativo"
+    },
+    {
+      "id": "sentimientos-valoraciones-014",
+      "sentence": "Es importante que le ___ la verdad al médico.",
+      "hint": "decir, tú",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "es importante que",
+      "explanation": "es importante que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-015",
+      "sentence": "Es necesario que todos los empleados ___ al curso de seguridad.",
+      "hint": "asistir",
+      "answers": [
+        "asistan"
+      ],
+      "trigger": "es necesario que",
+      "explanation": "es necesario que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-016",
+      "sentence": "Es mejor que ___ un taxi; a estas horas ya no hay autobuses.",
+      "hint": "coger, nosotros",
+      "answers": [
+        "cojamos"
+      ],
+      "trigger": "es mejor que",
+      "explanation": "es mejor que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-017",
+      "sentence": "Es normal que ___ nervioso antes de un examen tan difícil.",
+      "hint": "estar, tú",
+      "answers": [
+        "estés"
+      ],
+      "trigger": "es normal que",
+      "explanation": "es normal que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-018",
+      "sentence": "Es lógico que tus padres se ___ si nunca los llamas.",
+      "hint": "enfadar",
+      "answers": [
+        "enfaden"
+      ],
+      "trigger": "es lógico que",
+      "explanation": "es lógico que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-019",
+      "sentence": "Es raro que Marta no ___ al teléfono; siempre lo lleva encima.",
+      "hint": "contestar",
+      "answers": [
+        "conteste"
+      ],
+      "trigger": "es raro que",
+      "explanation": "es raro que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-020",
+      "sentence": "Es una pena que no ___ más tiempo libre para vernos.",
+      "hint": "tener, nosotros",
+      "answers": [
+        "tengamos"
+      ],
+      "trigger": "es una pena que",
+      "explanation": "es una pena que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-021",
+      "sentence": "Es increíble que en este pueblo no ___ ni una farmacia.",
+      "hint": "haber",
+      "answers": [
+        "haya"
+      ],
+      "trigger": "es increíble que",
+      "explanation": "es increíble que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-022",
+      "sentence": "Es una suerte que mi jefe me ___ trabajar desde casa los viernes.",
+      "hint": "dejar",
+      "answers": [
+        "deje"
+      ],
+      "trigger": "es una suerte que",
+      "explanation": "es una suerte que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-023",
+      "sentence": "Me gusta que mis alumnos ___ preguntas en clase.",
+      "hint": "hacer",
+      "answers": [
+        "hagan"
+      ],
+      "trigger": "me gusta que",
+      "explanation": "gustar que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "sentimientos-valoraciones-024",
+      "sentence": "Me sorprende que ___ tan tarde de la oficina; normalmente sois los primeros en iros.",
+      "hint": "salir, vosotros",
+      "answers": [
+        "salgáis"
+      ],
+      "trigger": "me sorprende que",
+      "explanation": "sorprender que + subjuntivo: sorpresa"
+    },
+    {
+      "id": "sentimientos-valoraciones-025",
+      "sentence": "¿Te molesta que ___ la ventana? Hace mucho calor aquí.",
+      "hint": "abrir, yo",
+      "answers": [
+        "abra"
+      ],
+      "trigger": "te molesta que",
+      "explanation": "molestar que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "sentimientos-valoraciones-026",
+      "sentence": "Mis padres se alegran de que ___ a verlos cada domingo.",
+      "hint": "ir, nosotros",
+      "answers": [
+        "vayamos"
+      ],
+      "trigger": "alegrarse de que",
+      "explanation": "alegrarse de que + subjuntivo: sujetos distintos"
+    },
+    {
+      "id": "sentimientos-valoraciones-027",
+      "sentence": "Con esta niebla, es seguro que el vuelo ___ con retraso.",
+      "hint": "llegar",
+      "answers": [
+        "llegará",
+        "llega"
+      ],
+      "trigger": "es seguro que",
+      "explanation": "es seguro que + indicativo: certeza"
+    },
+    {
+      "id": "sentimientos-valoraciones-028",
+      "sentence": "Es mejor que no le ___ nada a Ana hasta mañana.",
+      "hint": "decir, vosotros",
+      "answers": [
+        "digáis"
+      ],
+      "trigger": "es mejor que",
+      "explanation": "es mejor que + subjuntivo: valoración"
+    },
+    {
+      "id": "sentimientos-valoraciones-029",
+      "sentence": "Me da igual que ___ tarde, pero avísame por lo menos.",
+      "hint": "venir, tú",
+      "answers": [
+        "vengas"
+      ],
+      "trigger": "me da igual que",
+      "explanation": "dar igual que + subjuntivo: valoración personal"
+    },
+    {
+      "id": "sentimientos-valoraciones-030",
+      "sentence": "No es verdad que los españoles ___ la siesta todos los días.",
+      "hint": "dormir",
+      "answers": [
+        "duerman"
+      ],
+      "trigger": "no es verdad que",
+      "explanation": "no es verdad que + subjuntivo: certeza negada"
+    },
+    {
+      "id": "sentimientos-valoraciones-031",
+      "sentence": "No está claro que el proyecto ___ adelante este año.",
+      "hint": "salir",
+      "answers": [
+        "salga"
+      ],
+      "trigger": "no está claro que",
+      "explanation": "no está claro que + subjuntivo: certeza negada"
+    },
+    {
+      "id": "sentimientos-valoraciones-032",
+      "sentence": "Me encanta ___ por la playa al atardecer.",
+      "hint": "pasear",
+      "answers": [
+        "pasear"
+      ],
+      "trigger": "me encanta + infinitivo",
+      "explanation": "mismo sujeto: infinitivo, sin que"
+    },
+    {
+      "id": "sentimientos-valoraciones-033",
+      "sentence": "Es importante ___ ocho horas cada noche.",
+      "hint": "dormir",
+      "answers": [
+        "dormir"
+      ],
+      "trigger": "es importante + infinitivo",
+      "explanation": "valoración general sin sujeto: infinitivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-034",
+      "sentence": "Me alegro mucho de ___ aquí con vosotros esta noche.",
+      "hint": "estar",
+      "answers": [
+        "estar"
+      ],
+      "trigger": "alegrarse de + infinitivo",
+      "explanation": "mismo sujeto: alegrarse de + infinitivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-035",
+      "sentence": "Me da miedo ___ sola a casa de noche por este barrio.",
+      "hint": "volver",
+      "answers": [
+        "volver"
+      ],
+      "trigger": "me da miedo + infinitivo",
+      "explanation": "mismo sujeto: infinitivo, sin que"
+    },
+    {
+      "id": "sentimientos-valoraciones-036",
+      "sentence": "Es verdad que este barrio ___ muy tranquilo por la noche.",
+      "hint": "ser",
+      "answers": [
+        "es"
+      ],
+      "trigger": "es verdad que",
+      "explanation": "es verdad que + indicativo: certeza"
+    },
+    {
+      "id": "sentimientos-valoraciones-037",
+      "sentence": "Está claro que tu hermano no ___ ganas de estudiar.",
+      "hint": "tener",
+      "answers": [
+        "tiene"
+      ],
+      "trigger": "está claro que",
+      "explanation": "está claro que + indicativo: certeza"
+    },
+    {
+      "id": "sentimientos-valoraciones-038",
+      "sentence": "Es evidente que los precios ___ subiendo cada mes.",
+      "hint": "seguir",
+      "answers": [
+        "siguen"
+      ],
+      "trigger": "es evidente que",
+      "explanation": "es evidente que + indicativo: certeza"
+    },
+    {
+      "id": "sentimientos-valoraciones-039",
+      "sentence": "Es obvio que Pablo ___ algo; está muy raro desde ayer.",
+      "hint": "saber",
+      "answers": [
+        "sabe"
+      ],
+      "trigger": "es obvio que",
+      "explanation": "es obvio que + indicativo: certeza"
+    },
+    {
+      "id": "sentimientos-valoraciones-040",
+      "sentence": "Siento que algo ___ mal entre nosotros últimamente.",
+      "hint": "ir",
+      "answers": [
+        "va"
+      ],
+      "trigger": "sentir que (= percibir)",
+      "explanation": "sentir que = notar, percibir + indicativo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "sentimientos-valoraciones-t001",
+      "en": "I'm glad you're here.",
+      "answers": [
+        "me alegro de que estés aquí",
+        "me alegro de que esté aquí",
+        "me alegro de que estéis aquí",
+        "me alegro de que estén aquí",
+        "me alegra que estés aquí",
+        "me alegra que esté aquí",
+        "me alegra que estéis aquí",
+        "me alegra que estén aquí"
+      ],
+      "forms": [
+        "estés",
+        "esté",
+        "estéis",
+        "estén"
+      ],
+      "hints": [
+        {
+          "word": "you're",
+          "es": "estar"
+        }
+      ],
+      "focus": "alegrarse de que / alegrar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t002",
+      "en": "It bothers me that my neighbours make so much noise.",
+      "answers": [
+        "me molesta que mis vecinos hagan tanto ruido",
+        "me molesta que los vecinos hagan tanto ruido",
+        "me fastidia que mis vecinos hagan tanto ruido",
+        "me fastidia que los vecinos hagan tanto ruido"
+      ],
+      "forms": [
+        "hagan"
+      ],
+      "hints": [
+        {
+          "word": "neighbours",
+          "es": "los vecinos"
+        },
+        {
+          "word": "make",
+          "es": "hacer"
+        },
+        {
+          "word": "noise",
+          "es": "el ruido"
+        }
+      ],
+      "focus": "molestar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t003",
+      "en": "I'm sorry you can't come to the party.",
+      "answers": [
+        "siento que no puedas venir a la fiesta",
+        "siento que no pueda venir a la fiesta",
+        "siento que no podáis venir a la fiesta",
+        "siento que no puedan venir a la fiesta",
+        "lamento que no puedas venir a la fiesta",
+        "lamento que no pueda venir a la fiesta",
+        "lamento que no podáis venir a la fiesta",
+        "lamento que no puedan venir a la fiesta"
+      ],
+      "forms": [
+        "puedas",
+        "pueda",
+        "podáis",
+        "puedan"
+      ],
+      "hints": [
+        {
+          "word": "can",
+          "es": "poder"
+        }
+      ],
+      "focus": "sentir que (= lamentar) + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t004",
+      "en": "It's important that you drink a lot of water.",
+      "answers": [
+        "es importante que bebas mucha agua",
+        "es importante que beba mucha agua",
+        "es importante que bebáis mucha agua",
+        "es importante que beban mucha agua"
+      ],
+      "forms": [
+        "bebas",
+        "beba",
+        "bebáis",
+        "beban"
+      ],
+      "hints": [
+        {
+          "word": "drink",
+          "es": "beber"
+        }
+      ],
+      "focus": "es importante que + subjuntivo (sujeto concreto)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t005",
+      "en": "It's important to drink a lot of water.",
+      "answers": [
+        "es importante beber mucha agua",
+        "es importante tomar mucha agua"
+      ],
+      "forms": [
+        "beber",
+        "tomar"
+      ],
+      "hints": [
+        {
+          "word": "drink",
+          "es": "beber"
+        }
+      ],
+      "focus": "es importante + infinitivo (valoración general)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t006",
+      "en": "My parents are afraid I'll lose my job.",
+      "answers": [
+        "mis padres tienen miedo de que pierda mi trabajo",
+        "mis padres tienen miedo de que pierda el trabajo",
+        "mis padres tienen miedo de que pierda mi empleo",
+        "mis padres temen que pierda mi trabajo",
+        "mis padres temen que pierda el trabajo",
+        "mis padres temen que pierda mi empleo"
+      ],
+      "forms": [
+        "pierda"
+      ],
+      "hints": [
+        {
+          "word": "lose",
+          "es": "perder"
+        }
+      ],
+      "focus": "tener miedo de que / temer que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t007",
+      "en": "It's a shame they don't live closer.",
+      "answers": [
+        "es una pena que no vivan más cerca",
+        "es una lástima que no vivan más cerca",
+        "qué pena que no vivan más cerca"
+      ],
+      "forms": [
+        "vivan"
+      ],
+      "hints": [
+        {
+          "word": "live",
+          "es": "vivir"
+        }
+      ],
+      "focus": "es una pena que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t008",
+      "en": "I love that you cook for me on Sundays.",
+      "answers": [
+        "me encanta que cocines para mí los domingos",
+        "me encanta que cocine para mí los domingos",
+        "me encanta que cocinéis para mí los domingos",
+        "me encanta que cocinen para mí los domingos"
+      ],
+      "forms": [
+        "cocines",
+        "cocine",
+        "cocinéis",
+        "cocinen"
+      ],
+      "hints": [
+        {
+          "word": "cook",
+          "es": "cocinar"
+        }
+      ],
+      "focus": "encantar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t009",
+      "en": "It's strange that nobody knows the answer.",
+      "answers": [
+        "es raro que nadie sepa la respuesta",
+        "es extraño que nadie sepa la respuesta"
+      ],
+      "forms": [
+        "sepa"
+      ],
+      "hints": [
+        {
+          "word": "knows",
+          "es": "saber"
+        },
+        {
+          "word": "answer",
+          "es": "la respuesta"
+        }
+      ],
+      "focus": "es raro que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t010",
+      "en": "It's obvious that he's lying.",
+      "answers": [
+        "es obvio que miente",
+        "es obvio que está mintiendo",
+        "es evidente que miente",
+        "es evidente que está mintiendo",
+        "está claro que miente",
+        "está claro que está mintiendo"
+      ],
+      "forms": [
+        "miente",
+        "está mintiendo"
+      ],
+      "hints": [
+        {
+          "word": "lying",
+          "es": "mentir"
+        }
+      ],
+      "focus": "es obvio que + indicativo (certeza)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t011",
+      "en": "It's not true that I always arrive late.",
+      "answers": [
+        "no es verdad que siempre llegue tarde",
+        "no es verdad que llegue siempre tarde",
+        "no es cierto que siempre llegue tarde",
+        "no es cierto que llegue siempre tarde"
+      ],
+      "forms": [
+        "llegue"
+      ],
+      "hints": [
+        {
+          "word": "arrive",
+          "es": "llegar"
+        }
+      ],
+      "focus": "no es verdad que + subjuntivo (certeza negada)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t012",
+      "en": "It's true that the hotel is very expensive.",
+      "answers": [
+        "es verdad que el hotel es muy caro",
+        "es cierto que el hotel es muy caro"
+      ],
+      "forms": [
+        "es"
+      ],
+      "hints": [
+        {
+          "word": "expensive",
+          "es": "caro"
+        }
+      ],
+      "focus": "es verdad que + indicativo (certeza)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t013",
+      "en": "Do you mind if I sit here?",
+      "answers": [
+        "te importa que me siente aquí",
+        "le importa que me siente aquí",
+        "os importa que me siente aquí",
+        "les importa que me siente aquí",
+        "te molesta que me siente aquí",
+        "le molesta que me siente aquí"
+      ],
+      "forms": [
+        "siente"
+      ],
+      "hints": [
+        {
+          "word": "sit",
+          "es": "sentarse"
+        }
+      ],
+      "focus": "importar / molestar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t014",
+      "en": "I hate it when people don't say thank you.",
+      "answers": [
+        "odio que la gente no dé las gracias",
+        "odio cuando la gente no da las gracias"
+      ],
+      "forms": [
+        "dé",
+        "da"
+      ],
+      "hints": [
+        {
+          "word": "say thank you",
+          "es": "dar las gracias"
+        }
+      ],
+      "focus": "odiar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t015",
+      "en": "We're glad you're coming with us.",
+      "answers": [
+        "nos alegramos de que vengas con nosotros",
+        "nos alegramos de que venga con nosotros",
+        "nos alegramos de que vengáis con nosotros",
+        "nos alegramos de que vengan con nosotros",
+        "nos alegra que vengas con nosotros",
+        "nos alegra que venga con nosotros",
+        "nos alegra que vengáis con nosotros",
+        "nos alegra que vengan con nosotros"
+      ],
+      "forms": [
+        "vengas",
+        "venga",
+        "vengáis",
+        "vengan"
+      ],
+      "hints": [
+        {
+          "word": "coming",
+          "es": "venir"
+        }
+      ],
+      "focus": "alegrarse de que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t016",
+      "en": "It's better for you to stay at home today.",
+      "answers": [
+        "es mejor que te quedes en casa hoy",
+        "es mejor que se quede en casa hoy",
+        "es mejor que os quedéis en casa hoy",
+        "es mejor que se queden en casa hoy",
+        "es mejor que hoy te quedes en casa",
+        "es mejor que hoy se quede en casa",
+        "es mejor que hoy os quedéis en casa",
+        "es mejor que hoy se queden en casa"
+      ],
+      "forms": [
+        "quedes",
+        "quede",
+        "quedéis",
+        "queden"
+      ],
+      "hints": [
+        {
+          "word": "stay",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "es mejor que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t017",
+      "en": "It's normal for children to be afraid of the dark.",
+      "answers": [
+        "es normal que los niños tengan miedo a la oscuridad",
+        "es normal que los niños tengan miedo de la oscuridad"
+      ],
+      "forms": [
+        "tengan"
+      ],
+      "hints": [
+        {
+          "word": "be afraid",
+          "es": "tener miedo"
+        },
+        {
+          "word": "dark",
+          "es": "la oscuridad"
+        }
+      ],
+      "focus": "es normal que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t018",
+      "en": "I'm worried that the kids spend so much time on their phones.",
+      "answers": [
+        "me preocupa que los niños pasen tanto tiempo con el móvil",
+        "me preocupa que los niños pasen tanto tiempo en el móvil",
+        "me preocupa que los niños pasen tanto tiempo mirando el móvil"
+      ],
+      "forms": [
+        "pasen"
+      ],
+      "hints": [
+        {
+          "word": "spend",
+          "es": "pasar"
+        },
+        {
+          "word": "phones",
+          "es": "el móvil"
+        }
+      ],
+      "focus": "preocupar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t019",
+      "en": "It surprises me that you don't know her.",
+      "answers": [
+        "me sorprende que no la conozcas",
+        "me sorprende que no la conozca",
+        "me sorprende que no la conozcáis",
+        "me sorprende que no la conozcan"
+      ],
+      "forms": [
+        "conozcas",
+        "conozca",
+        "conozcáis",
+        "conozcan"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "conocer"
+        }
+      ],
+      "focus": "sorprender que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t020",
+      "en": "I like getting up early.",
+      "answers": [
+        "me gusta levantarme temprano",
+        "me gusta levantarme pronto",
+        "me gusta madrugar"
+      ],
+      "forms": [
+        "levantarme",
+        "madrugar"
+      ],
+      "hints": [
+        {
+          "word": "getting up",
+          "es": "levantarse"
+        }
+      ],
+      "focus": "gustar + infinitivo (mismo sujeto)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t021",
+      "en": "I like my friends to tell me the truth.",
+      "answers": [
+        "me gusta que mis amigos me digan la verdad"
+      ],
+      "forms": [
+        "digan"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        }
+      ],
+      "focus": "gustar que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t022",
+      "en": "It's necessary for us to talk.",
+      "answers": [
+        "es necesario que hablemos",
+        "hace falta que hablemos"
+      ],
+      "forms": [
+        "hablemos"
+      ],
+      "hints": [
+        {
+          "word": "talk",
+          "es": "hablar"
+        }
+      ],
+      "focus": "es necesario que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t023",
+      "en": "I feel that something is wrong.",
+      "answers": [
+        "siento que algo va mal",
+        "siento que algo no va bien"
+      ],
+      "forms": [
+        "va"
+      ],
+      "hints": [
+        {
+          "word": "is wrong",
+          "es": "ir mal"
+        }
+      ],
+      "focus": "sentir que (= percibir) + indicativo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t024",
+      "en": "It's a pity you have to work this weekend.",
+      "answers": [
+        "es una pena que tengas que trabajar este fin de semana",
+        "es una pena que tenga que trabajar este fin de semana",
+        "es una pena que tengáis que trabajar este fin de semana",
+        "es una pena que tengan que trabajar este fin de semana",
+        "es una lástima que tengas que trabajar este fin de semana",
+        "es una lástima que tenga que trabajar este fin de semana",
+        "es una lástima que tengáis que trabajar este fin de semana",
+        "es una lástima que tengan que trabajar este fin de semana"
+      ],
+      "forms": [
+        "tengas",
+        "tenga",
+        "tengáis",
+        "tengan"
+      ],
+      "hints": [
+        {
+          "word": "have to",
+          "es": "tener que"
+        }
+      ],
+      "focus": "es una pena que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t025",
+      "en": "It's clear that you don't want to come.",
+      "answers": [
+        "está claro que no quieres venir",
+        "está claro que no quiere venir",
+        "está claro que no queréis venir",
+        "está claro que no quieren venir",
+        "es evidente que no quieres venir",
+        "es obvio que no quieres venir"
+      ],
+      "forms": [
+        "quieres",
+        "quiere",
+        "queréis",
+        "quieren"
+      ],
+      "hints": [
+        {
+          "word": "want",
+          "es": "querer"
+        }
+      ],
+      "focus": "está claro que + indicativo (certeza)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t026",
+      "en": "I'm sorry to bother you.",
+      "answers": [
+        "siento molestarte",
+        "siento molestarle",
+        "siento molestarlo",
+        "siento molestarla",
+        "siento molestaros",
+        "siento molestarles",
+        "lamento molestarte",
+        "lamento molestarle",
+        "lamento molestarlo",
+        "lamento molestarla",
+        "lamento molestaros",
+        "lamento molestarles"
+      ],
+      "forms": [
+        "molestarte",
+        "molestarle",
+        "molestarlo",
+        "molestarla",
+        "molestaros",
+        "molestarles"
+      ],
+      "hints": [
+        {
+          "word": "bother",
+          "es": "molestar"
+        }
+      ],
+      "focus": "sentir + infinitivo (mismo sujeto)"
+    },
+    {
+      "id": "sentimientos-valoraciones-t027",
+      "en": "It's incredible that there are still no trains to the village.",
+      "answers": [
+        "es increíble que todavía no haya trenes al pueblo",
+        "es increíble que aún no haya trenes al pueblo",
+        "es increíble que todavía no haya tren al pueblo",
+        "es increíble que no haya trenes al pueblo todavía"
+      ],
+      "forms": [
+        "haya"
+      ],
+      "hints": [
+        {
+          "word": "there are",
+          "es": "haber"
+        },
+        {
+          "word": "village",
+          "es": "el pueblo"
+        }
+      ],
+      "focus": "es increíble que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t028",
+      "en": "It annoys my sister when I take her clothes.",
+      "answers": [
+        "a mi hermana le molesta que coja su ropa",
+        "a mi hermana le molesta que le coja la ropa",
+        "a mi hermana le fastidia que coja su ropa",
+        "a mi hermana le fastidia que le coja la ropa"
+      ],
+      "forms": [
+        "coja"
+      ],
+      "hints": [
+        {
+          "word": "take",
+          "es": "coger"
+        },
+        {
+          "word": "clothes",
+          "es": "la ropa"
+        }
+      ],
+      "focus": "molestar que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t029",
+      "en": "It's lucky that the shop is open on Sundays.",
+      "answers": [
+        "es una suerte que la tienda abra los domingos",
+        "es una suerte que la tienda esté abierta los domingos"
+      ],
+      "forms": [
+        "abra",
+        "esté"
+      ],
+      "hints": [
+        {
+          "word": "is open",
+          "es": "estar abierto / abrir"
+        }
+      ],
+      "focus": "es una suerte que + subjuntivo"
+    },
+    {
+      "id": "sentimientos-valoraciones-t030",
+      "en": "It's not clear that the plan will work.",
+      "answers": [
+        "no está claro que el plan funcione",
+        "no está claro que el plan vaya a funcionar",
+        "no es seguro que el plan funcione",
+        "no es seguro que el plan vaya a funcionar"
+      ],
+      "forms": [
+        "funcione",
+        "vaya a funcionar"
+      ],
+      "hints": [
+        {
+          "word": "work",
+          "es": "funcionar"
+        }
+      ],
+      "focus": "no está claro que + subjuntivo (certeza negada)"
+    }
+  ],
+  "video": {
+    "src": "video/sentimientos-valoraciones.mp4",
+    "captions": "video/sentimientos-valoraciones.vtt",
+    "poster": "video/sentimientos-valoraciones-poster.png"
+  }
+}

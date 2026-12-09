@@ -1,0 +1,282 @@
+{
+  "opinion-duda-001": {
+    "text": "No creo que Luis llegue a tiempo; acaba de salir de casa.",
+    "speaker": "selena"
+  },
+  "opinion-duda-002": {
+    "text": "Creo que el museo cierra los lunes; mejor vamos el martes.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-003": {
+    "text": "No pienso que sea buena idea vender el piso ahora.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-004": {
+    "text": "Pienso que trabajas demasiado; deberías descansar más.",
+    "speaker": "celeste"
+  },
+  "opinion-duda-005": {
+    "text": "No me parece que tus amigos tengan mala intención.",
+    "speaker": "nestor"
+  },
+  "opinion-duda-006": {
+    "text": "Me parece que va a llover esta tarde.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-007": {
+    "text": "Supongo que ya sabéis la noticia, ¿no?",
+    "speaker": "estrella"
+  },
+  "opinion-duda-008": {
+    "text": "Estoy seguro de que mi hermana aprobará el examen de conducir.",
+    "speaker": "selena"
+  },
+  "opinion-duda-009": {
+    "text": "No estoy segura de que tengamos suficiente dinero para el viaje.",
+    "speaker": "javier"
+  },
+  "opinion-duda-010": {
+    "text": "Dudo que el jefe nos dé el viernes libre.",
+    "speaker": "nestor"
+  },
+  "opinion-duda-011": {
+    "text": "No dudo que tienes buenas intenciones, pero lo has hecho fatal.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-012": {
+    "text": "El ministro niega que el gobierno quiera subir los impuestos.",
+    "speaker": "carina"
+  },
+  "opinion-duda-013": {
+    "text": "No es que no me caiga bien tu novio, es que es un poco pesado.",
+    "speaker": "estrella"
+  },
+  "opinion-duda-014": {
+    "text": "Quizás vayamos a la playa el domingo, si hace bueno.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-015": {
+    "text": "Tal vez Marta tenga razón y deberíamos esperar un poco.",
+    "speaker": "celeste"
+  },
+  "opinion-duda-016": {
+    "text": "A lo mejor cojo el tren de las ocho; todavía no lo sé.",
+    "speaker": "estrella"
+  },
+  "opinion-duda-017": {
+    "text": "Igual llegamos un poco tarde, que hay mucho tráfico.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-018": {
+    "text": "Puede que mañana llueva; llévate el paraguas.",
+    "speaker": "nestor"
+  },
+  "opinion-duda-019": {
+    "text": "Puede ser que los vecinos no estén en casa; no se oye nada.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-020": {
+    "text": "Es posible que tenga que trabajar el sábado, así que no cuentes conmigo.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-021": {
+    "text": "Es probable que el precio de la gasolina suba otra vez este mes.",
+    "speaker": "selena"
+  },
+  "opinion-duda-022": {
+    "text": "Es imposible que hagáis todo el informe en una hora, chicos.",
+    "speaker": "carina"
+  },
+  "opinion-duda-023": {
+    "text": "Probablemente estemos en casa de mis padres en Navidad.",
+    "speaker": "celeste"
+  },
+  "opinion-duda-024": {
+    "text": "Posiblemente cambie de trabajo el año que viene.",
+    "speaker": "carina"
+  },
+  "opinion-duda-025": {
+    "text": "¿Crees que hará buen tiempo el fin de semana?",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-026": {
+    "text": "No creo que mis padres me dejen ir al concierto.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-027": {
+    "text": "No pensamos que la tienda esté abierta a estas horas.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-028": {
+    "text": "Dudo que queden entradas para el concierto; se agotaron en una hora.",
+    "speaker": "celeste"
+  },
+  "opinion-duda-029": {
+    "text": "Dudo mucho que Pedro te diga la verdad.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-030": {
+    "text": "Es posible que el médico venga más tarde de lo previsto.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-031": {
+    "text": "No estoy seguro de que la reunión empiece a las diez.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-032": {
+    "text": "Es imposible que ya sean las doce; ¡si acabamos de cenar!",
+    "speaker": "selena"
+  },
+  "opinion-duda-033": {
+    "text": "No es que hable mal inglés, es que me da vergüenza hablarlo.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-034": {
+    "text": "Opino que los políticos deben escuchar más a los jóvenes.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-035": {
+    "text": "Supongo que estáis cansados después de un viaje tan largo.",
+    "speaker": "diana"
+  },
+  "opinion-duda-036": {
+    "text": "Tal vez sea mejor esperar a mañana para decidirlo.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-037": {
+    "text": "No creo que podamos hacer nada más por él, la verdad.",
+    "speaker": "sirio"
+  },
+  "opinion-duda-038": {
+    "text": "Los vecinos niegan que su perro ladre por las noches.",
+    "speaker": "nestor"
+  },
+  "opinion-duda-039": {
+    "text": "Quizás encontréis un piso más barato si esperáis unos meses.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-040": {
+    "text": "No me parece que sea justo pagar tanto por un café.",
+    "speaker": "carina"
+  },
+  "opinion-duda-t001": {
+    "text": "No creo que venga esta noche.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t002": {
+    "text": "Creo que tienes razón.",
+    "speaker": "selena"
+  },
+  "opinion-duda-t003": {
+    "text": "Dudo que encuentren un piso más barato.",
+    "speaker": "estrella"
+  },
+  "opinion-duda-t004": {
+    "text": "Quizás vayamos a portugal este verano.",
+    "speaker": "diana"
+  },
+  "opinion-duda-t005": {
+    "text": "Es posible que la tienda esté cerrada.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-t006": {
+    "text": "Estoy seguro de que sabe la respuesta.",
+    "speaker": "selena"
+  },
+  "opinion-duda-t007": {
+    "text": "No es que no me gustes, es que estoy cansado.",
+    "speaker": "diana"
+  },
+  "opinion-duda-t008": {
+    "text": "No creo que sea una buena idea.",
+    "speaker": "diana"
+  },
+  "opinion-duda-t009": {
+    "text": "A lo mejor está enferma.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t010": {
+    "text": "No dudo que dices la verdad.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-t011": {
+    "text": "Niega conocerla.",
+    "speaker": "carina"
+  },
+  "opinion-duda-t012": {
+    "text": "Es muy probable que nieve mañana.",
+    "speaker": "selena"
+  },
+  "opinion-duda-t013": {
+    "text": "¿Crees que el tren llegará a tiempo?",
+    "speaker": "sirio"
+  },
+  "opinion-duda-t014": {
+    "text": "Es imposible que terminen hoy.",
+    "speaker": "selena"
+  },
+  "opinion-duda-t015": {
+    "text": "Quizás te llame mañana.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-t016": {
+    "text": "No estoy seguro de que el restaurante abra los lunes.",
+    "speaker": "estrella"
+  },
+  "opinion-duda-t017": {
+    "text": "Supongo que tienes hambre.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t018": {
+    "text": "No creemos que puedan venir.",
+    "speaker": "estrella"
+  },
+  "opinion-duda-t019": {
+    "text": "Dudo que haya suficiente comida para todos.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t020": {
+    "text": "Puede que no se acuerde de nosotros.",
+    "speaker": "aquila"
+  },
+  "opinion-duda-t021": {
+    "text": "Me parece que trabajas demasiado.",
+    "speaker": "alvaro"
+  },
+  "opinion-duda-t022": {
+    "text": "No creo que lo conozcas.",
+    "speaker": "diana"
+  },
+  "opinion-duda-t023": {
+    "text": "Probablemente se quede en casa.",
+    "speaker": "selena"
+  },
+  "opinion-duda-t024": {
+    "text": "No creo que vaya a llover.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t025": {
+    "text": "Estoy convencido de que vamos a ganar.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t026": {
+    "text": "Quizás tengas razón.",
+    "speaker": "javier"
+  },
+  "opinion-duda-t027": {
+    "text": "Mi jefe no cree que esté enfermo.",
+    "speaker": "nestor"
+  },
+  "opinion-duda-t028": {
+    "text": "No es que no queramos ayudar, es que no podemos.",
+    "speaker": "estrella"
+  },
+  "opinion-duda-t029": {
+    "text": "Quizás no sepan dónde vivimos.",
+    "speaker": "carina"
+  },
+  "opinion-duda-t030": {
+    "text": "¿Crees que le gusto?",
+    "speaker": "alvaro"
+  }
+}

@@ -1,0 +1,1325 @@
+{
+  "id": "finalidad-condicion",
+  "title": "Para que, sin que y otros conectores",
+  "description": "Conectores de finalidad, condición y excepción que siempre llevan subjuntivo, y sus contrastes con infinitivo e indicativo.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo#a-conjunciones-que-rigen-el-subjun",
+  "rules": [
+    {
+      "title": "Finalidad: para que, a fin de que",
+      "intro": "Estos conectores llevan **siempre subjuntivo**. Con el verbo principal en presente, usamos el **presente de subjuntivo**.",
+      "items": [
+        {
+          "rule": "**para que / a fin de que** + subjuntivo: el objetivo es para otra persona",
+          "examples": [
+            "Te lo explico **para que** lo **entiendas**.",
+            "Hablo despacio **a fin de que** todos me **sigan**."
+          ]
+        },
+        {
+          "rule": "Mismo sujeto → **para** + infinitivo",
+          "examples": [
+            "Estudio español **para trabajar** en Madrid.",
+            "Pongo una alarma **para** no **perder** el vuelo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sin que y antes de que",
+      "items": [
+        {
+          "rule": "**sin que** + subjuntivo: la otra persona no hace la acción",
+          "examples": [
+            "Sale de casa sin que nadie lo **vea**.",
+            "Mi hermano coge mi ropa sin que me **dé** cuenta."
+          ]
+        },
+        {
+          "rule": "**antes de que** + subjuntivo: siempre, también con acciones habituales o pasadas",
+          "examples": [
+            "Llámame antes de que **salga** el tren."
+          ]
+        },
+        {
+          "rule": "Mismo sujeto → **sin** / **antes de** + infinitivo",
+          "examples": [
+            "Se fue sin **despedirse**.",
+            "Lávate las manos antes de **comer**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condición: con tal de que, siempre que, a condición de que",
+      "items": [
+        {
+          "rule": "**con tal de que / a condición de que** + subjuntivo: solo si se cumple la condición",
+          "examples": [
+            "Te presto el coche con tal de que me lo **devuelvas** mañana.",
+            "Acepto a condición de que me **suban** el sueldo."
+          ]
+        },
+        {
+          "rule": "**siempre que / siempre y cuando** + subjuntivo = con la condición de que",
+          "examples": [
+            "Puedes venir siempre que no **digas** nada.",
+            "Os dejo la casa siempre y cuando la **recojáis**."
+          ]
+        },
+        {
+          "rule": "Ojo: **siempre que** + indicativo = cada vez que (acción habitual)",
+          "examples": [
+            "Siempre que **voy** a Sevilla, visito a mi tía."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Posibilidad: en caso de que y por si",
+      "items": [
+        {
+          "rule": "**en caso de que** + subjuntivo: si ocurre algo",
+          "examples": [
+            "En caso de que **haya** algún problema, llama a este número."
+          ]
+        },
+        {
+          "rule": "**por si** + indicativo: como precaución, por si acaso",
+          "examples": [
+            "Llévate el paraguas por si **llueve**.",
+            "Te dejo las llaves por si **llegas** antes."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Excepción: a no ser que, a menos que, salvo que",
+      "items": [
+        {
+          "rule": "**a no ser que / a menos que / salvo que** + subjuntivo: excepto si",
+          "examples": [
+            "Vamos a la playa, a no ser que **llueva**.",
+            "No voy a la boda a menos que **vengas** tú."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contrastes: si, así que, de modo que",
+      "items": [
+        {
+          "rule": "**si** + presente de **indicativo**: nunca presente de subjuntivo",
+          "examples": [
+            "Si **tengo** tiempo, te ayudo.",
+            "Si **salís** pronto, cenamos juntos."
+          ]
+        },
+        {
+          "rule": "**así que / de modo que** + indicativo: consecuencia",
+          "examples": [
+            "No he dormido nada, así que **estoy** cansada.",
+            "Vive cerca, de modo que **va** andando."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "finalidad-condicion-001",
+      "sentence": "Te dejo mis apuntes para que ___ preparar el examen sin problemas.",
+      "hint": "poder, tú",
+      "answers": [
+        "puedas"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo: finalidad con otro sujeto"
+    },
+    {
+      "id": "finalidad-condicion-002",
+      "sentence": "Mis padres ahorran todo lo que pueden para que mi hermana y yo ___ estudiar fuera.",
+      "hint": "poder",
+      "answers": [
+        "podamos"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo: finalidad con otro sujeto"
+    },
+    {
+      "id": "finalidad-condicion-003",
+      "sentence": "Voy a hablar bajito para no ___ al bebé.",
+      "hint": "despertar",
+      "answers": [
+        "despertar"
+      ],
+      "trigger": "para + infinitivo",
+      "explanation": "mismo sujeto: para + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-004",
+      "sentence": "Los sábados salgo a correr muy temprano, sin que nadie me ___.",
+      "hint": "ver",
+      "answers": [
+        "vea"
+      ],
+      "trigger": "sin que",
+      "explanation": "sin que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-005",
+      "sentence": "Mi compañero de piso se come mis yogures sin ___ permiso.",
+      "hint": "pedir",
+      "answers": [
+        "pedir"
+      ],
+      "trigger": "sin + infinitivo",
+      "explanation": "mismo sujeto: sin + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-006",
+      "sentence": "Llámame antes de que ___ el tren, que quiero despedirme.",
+      "hint": "salir",
+      "answers": [
+        "salga"
+      ],
+      "trigger": "antes de que",
+      "explanation": "antes de que + subjuntivo, siempre"
+    },
+    {
+      "id": "finalidad-condicion-007",
+      "sentence": "Antes de ___ la cena, lávate las manos.",
+      "hint": "preparar",
+      "answers": [
+        "preparar"
+      ],
+      "trigger": "antes de + infinitivo",
+      "explanation": "mismo sujeto: antes de + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-008",
+      "sentence": "Te presto el coche con tal de que me lo ___ con el depósito lleno.",
+      "hint": "devolver, tú",
+      "answers": [
+        "devuelvas"
+      ],
+      "trigger": "con tal de que",
+      "explanation": "con tal de que + subjuntivo: condición"
+    },
+    {
+      "id": "finalidad-condicion-009",
+      "sentence": "Puedes venir a la reunión siempre que no ___ nada a nadie.",
+      "hint": "decir",
+      "answers": [
+        "digas"
+      ],
+      "trigger": "siempre que (condición)",
+      "explanation": "siempre que = con la condición de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-010",
+      "sentence": "Os dejo hacer la fiesta en casa siempre y cuando lo ___ todo antes de las doce.",
+      "hint": "recoger, vosotros",
+      "answers": [
+        "recojáis"
+      ],
+      "trigger": "siempre y cuando",
+      "explanation": "siempre y cuando + subjuntivo: condición"
+    },
+    {
+      "id": "finalidad-condicion-011",
+      "sentence": "Acepto el puesto a condición de que la empresa me ___ el sueldo dentro de un año.",
+      "hint": "subir",
+      "answers": [
+        "suba"
+      ],
+      "trigger": "a condición de que",
+      "explanation": "a condición de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-012",
+      "sentence": "En caso de que ___ algún problema con la reserva, llama a este número.",
+      "hint": "haber",
+      "answers": [
+        "haya"
+      ],
+      "trigger": "en caso de que",
+      "explanation": "en caso de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-013",
+      "sentence": "Mañana vamos a la playa, a no ser que ___.",
+      "hint": "llover",
+      "answers": [
+        "llueva"
+      ],
+      "trigger": "a no ser que",
+      "explanation": "a no ser que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-014",
+      "sentence": "No pienso ir a la boda de mi primo a menos que ___ tú también.",
+      "hint": "ir",
+      "answers": [
+        "vayas"
+      ],
+      "trigger": "a menos que",
+      "explanation": "a menos que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-015",
+      "sentence": "El médico dice que no hace falta operar, salvo que el dolor ___.",
+      "hint": "empeorar",
+      "answers": [
+        "empeore"
+      ],
+      "trigger": "salvo que",
+      "explanation": "salvo que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-016",
+      "sentence": "Llévate el paraguas por si ___ esta tarde.",
+      "hint": "llover",
+      "answers": [
+        "llueve"
+      ],
+      "trigger": "por si",
+      "explanation": "por si + indicativo: precaución"
+    },
+    {
+      "id": "finalidad-condicion-017",
+      "sentence": "Si ___ tiempo esta tarde, te ayudo con la mudanza.",
+      "hint": "tener, yo",
+      "answers": [
+        "tengo"
+      ],
+      "trigger": "si",
+      "explanation": "si + presente de indicativo, nunca subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-018",
+      "sentence": "No he dormido nada esta noche, así que hoy ___ muy cansada.",
+      "hint": "estar, yo",
+      "answers": [
+        "estoy"
+      ],
+      "trigger": "así que",
+      "explanation": "así que = consecuencia + indicativo"
+    },
+    {
+      "id": "finalidad-condicion-019",
+      "sentence": "Te lo explico otra vez para que lo ___ bien.",
+      "hint": "entender, tú",
+      "answers": [
+        "entiendas"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo: finalidad con otro sujeto"
+    },
+    {
+      "id": "finalidad-condicion-020",
+      "sentence": "Os mando la dirección por WhatsApp a fin de que no os ___.",
+      "hint": "perder",
+      "answers": [
+        "perdáis"
+      ],
+      "trigger": "a fin de que",
+      "explanation": "a fin de que + subjuntivo: finalidad"
+    },
+    {
+      "id": "finalidad-condicion-021",
+      "sentence": "Hablo con mis hijos en neerlandés para que no ___ el idioma.",
+      "hint": "olvidar",
+      "answers": [
+        "olviden"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo: finalidad con otro sujeto"
+    },
+    {
+      "id": "finalidad-condicion-022",
+      "sentence": "Quiero acabar el informe antes de que ___ la jefa.",
+      "hint": "venir",
+      "answers": [
+        "venga"
+      ],
+      "trigger": "antes de que",
+      "explanation": "antes de que + subjuntivo, siempre"
+    },
+    {
+      "id": "finalidad-condicion-023",
+      "sentence": "Voy a llamar a mi madre antes de ___ de viaje.",
+      "hint": "salir",
+      "answers": [
+        "salir"
+      ],
+      "trigger": "antes de + infinitivo",
+      "explanation": "mismo sujeto: antes de + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-024",
+      "sentence": "Mi hermano siempre coge mi ropa sin que yo me ___ cuenta.",
+      "hint": "dar",
+      "answers": [
+        "dé"
+      ],
+      "trigger": "sin que",
+      "explanation": "sin que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-025",
+      "sentence": "Te dejo el piso este verano con tal de que ___ las plantas.",
+      "hint": "regar, tú",
+      "answers": [
+        "riegues"
+      ],
+      "trigger": "con tal de que",
+      "explanation": "con tal de que + subjuntivo: condición"
+    },
+    {
+      "id": "finalidad-condicion-026",
+      "sentence": "Comemos en la terraza, salvo que ___ demasiado frío.",
+      "hint": "hacer",
+      "answers": [
+        "haga"
+      ],
+      "trigger": "salvo que",
+      "explanation": "salvo que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-027",
+      "sentence": "En caso de que no ___ en casa, deja el paquete al portero.",
+      "hint": "estar, nosotros",
+      "answers": [
+        "estemos"
+      ],
+      "trigger": "en caso de que",
+      "explanation": "en caso de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-028",
+      "sentence": "Te mando las fotos del viaje por si las ___ para el álbum.",
+      "hint": "querer, tú",
+      "answers": [
+        "quieres"
+      ],
+      "trigger": "por si",
+      "explanation": "por si + indicativo: precaución"
+    },
+    {
+      "id": "finalidad-condicion-029",
+      "sentence": "Si ___ del trabajo antes de las ocho, cenamos juntos.",
+      "hint": "salir, vosotros",
+      "answers": [
+        "salís"
+      ],
+      "trigger": "si",
+      "explanation": "si + presente de indicativo, nunca subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-030",
+      "sentence": "El profesor repite las instrucciones a fin de que todos ___ qué hacer.",
+      "hint": "saber",
+      "answers": [
+        "sepan"
+      ],
+      "trigger": "a fin de que",
+      "explanation": "a fin de que + subjuntivo: finalidad"
+    },
+    {
+      "id": "finalidad-condicion-031",
+      "sentence": "No salís esta noche a menos que ___ los deberes antes de cenar.",
+      "hint": "hacer",
+      "answers": [
+        "hagáis"
+      ],
+      "trigger": "a menos que",
+      "explanation": "a menos que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-032",
+      "sentence": "La reunión será por videollamada, a no ser que el cliente ___ venir a la oficina.",
+      "hint": "preferir",
+      "answers": [
+        "prefiera"
+      ],
+      "trigger": "a no ser que",
+      "explanation": "a no ser que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-033",
+      "sentence": "Pongo dos alarmas para no ___ el vuelo de mañana.",
+      "hint": "perder",
+      "answers": [
+        "perder"
+      ],
+      "trigger": "para + infinitivo",
+      "explanation": "mismo sujeto: para + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-034",
+      "sentence": "Mis abuelos nos dan dinero sin que se lo ___.",
+      "hint": "pedir, nosotros",
+      "answers": [
+        "pidamos"
+      ],
+      "trigger": "sin que",
+      "explanation": "sin que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-035",
+      "sentence": "Puedes usar mi portátil siempre que ___ cuidado.",
+      "hint": "tener",
+      "answers": [
+        "tengas"
+      ],
+      "trigger": "siempre que (condición)",
+      "explanation": "siempre que = con la condición de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-036",
+      "sentence": "Saldremos a las siete, a menos que alguien ___ otra cosa.",
+      "hint": "proponer",
+      "answers": [
+        "proponga"
+      ],
+      "trigger": "a menos que",
+      "explanation": "a menos que + subjuntivo: excepción"
+    },
+    {
+      "id": "finalidad-condicion-037",
+      "sentence": "Apúntate el número de la clínica, por si ___ que cambiar la cita.",
+      "hint": "tener, tú",
+      "answers": [
+        "tienes"
+      ],
+      "trigger": "por si",
+      "explanation": "por si + indicativo: precaución"
+    },
+    {
+      "id": "finalidad-condicion-038",
+      "sentence": "Te lo digo ahora para que lo ___ cuanto antes.",
+      "hint": "saber, tú",
+      "answers": [
+        "sepas"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo: finalidad con otro sujeto"
+    },
+    {
+      "id": "finalidad-condicion-039",
+      "sentence": "Los niños pueden ver la tele un rato con tal de que antes ___ la mesa.",
+      "hint": "poner",
+      "answers": [
+        "pongan"
+      ],
+      "trigger": "con tal de que",
+      "explanation": "con tal de que + subjuntivo: condición"
+    },
+    {
+      "id": "finalidad-condicion-040",
+      "sentence": "Te acompaño al médico para que no ___ sola.",
+      "hint": "estar, tú",
+      "answers": [
+        "estés"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo: finalidad con otro sujeto"
+    }
+  ],
+  "translations": [
+    {
+      "id": "finalidad-condicion-t001",
+      "en": "I'm telling you now so that you know.",
+      "answers": [
+        "te lo digo ahora para que lo sepas",
+        "se lo digo ahora para que lo sepa",
+        "os lo digo ahora para que lo sepáis",
+        "se lo digo ahora para que lo sepan",
+        "te lo digo ahora a fin de que lo sepas",
+        "ahora te lo digo para que lo sepas"
+      ],
+      "forms": [
+        "sepas",
+        "sepa",
+        "sepáis",
+        "sepan"
+      ],
+      "hints": [
+        {
+          "word": "know",
+          "es": "saber"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t002",
+      "en": "We save money so that our children can study.",
+      "answers": [
+        "ahorramos dinero para que nuestros hijos puedan estudiar",
+        "ahorramos para que nuestros hijos puedan estudiar",
+        "ahorramos dinero a fin de que nuestros hijos puedan estudiar",
+        "estamos ahorrando dinero para que nuestros hijos puedan estudiar"
+      ],
+      "forms": [
+        "puedan"
+      ],
+      "hints": [
+        {
+          "word": "save",
+          "es": "ahorrar"
+        },
+        {
+          "word": "can",
+          "es": "poder"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t003",
+      "en": "I'm learning Spanish to work in Madrid.",
+      "answers": [
+        "estoy aprendiendo español para trabajar en madrid",
+        "aprendo español para trabajar en madrid",
+        "estudio español para trabajar en madrid",
+        "estoy estudiando español para trabajar en madrid"
+      ],
+      "forms": [
+        "trabajar"
+      ],
+      "hints": [
+        {
+          "word": "work",
+          "es": "trabajar"
+        }
+      ],
+      "focus": "mismo sujeto: para + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-t004",
+      "en": "He always leaves without anyone noticing.",
+      "answers": [
+        "siempre se va sin que nadie se dé cuenta",
+        "se va siempre sin que nadie se dé cuenta",
+        "siempre se marcha sin que nadie se dé cuenta",
+        "siempre se va sin que nadie lo note",
+        "siempre se marcha sin que nadie lo note",
+        "siempre se va sin que nadie se entere",
+        "siempre se marcha sin que nadie se entere"
+      ],
+      "forms": [
+        "dé",
+        "note",
+        "entere"
+      ],
+      "hints": [
+        {
+          "word": "noticing",
+          "es": "darse cuenta / notar"
+        }
+      ],
+      "focus": "sin que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t005",
+      "en": "I'll lend you my car as long as you bring it back tomorrow.",
+      "answers": [
+        "te presto mi coche siempre que me lo devuelvas mañana",
+        "te presto mi coche con tal de que me lo devuelvas mañana",
+        "te presto mi coche siempre y cuando me lo devuelvas mañana",
+        "te presto mi coche a condición de que me lo devuelvas mañana",
+        "te dejo mi coche siempre que me lo devuelvas mañana",
+        "te dejo mi coche con tal de que me lo devuelvas mañana",
+        "te dejo mi coche siempre y cuando me lo devuelvas mañana",
+        "te dejo mi coche a condición de que me lo devuelvas mañana",
+        "le presto mi coche siempre que me lo devuelva mañana",
+        "le dejo mi coche con tal de que me lo devuelva mañana"
+      ],
+      "forms": [
+        "devuelvas",
+        "devuelva"
+      ],
+      "hints": [
+        {
+          "word": "lend",
+          "es": "prestar / dejar"
+        },
+        {
+          "word": "bring it back",
+          "es": "devolver"
+        }
+      ],
+      "focus": "siempre que / con tal de que + subjuntivo (condición)"
+    },
+    {
+      "id": "finalidad-condicion-t006",
+      "en": "Take an umbrella in case it rains.",
+      "answers": [
+        "llévate un paraguas por si llueve",
+        "llévate el paraguas por si llueve",
+        "coge un paraguas por si llueve",
+        "coge el paraguas por si llueve",
+        "llévate un paraguas por si acaso llueve",
+        "llévese un paraguas por si llueve",
+        "llevaos un paraguas por si llueve",
+        "llévate un paraguas en caso de que llueva",
+        "coge un paraguas en caso de que llueva"
+      ],
+      "forms": [
+        "llueve",
+        "llueva"
+      ],
+      "hints": [
+        {
+          "word": "umbrella",
+          "es": "el paraguas"
+        },
+        {
+          "word": "rains",
+          "es": "llover"
+        }
+      ],
+      "focus": "por si + indicativo (en caso de que + subjuntivo)"
+    },
+    {
+      "id": "finalidad-condicion-t007",
+      "en": "Call me before the train leaves.",
+      "answers": [
+        "llámame antes de que salga el tren",
+        "llámame antes de que el tren salga",
+        "llámeme antes de que salga el tren",
+        "llámeme antes de que el tren salga",
+        "llamadme antes de que salga el tren",
+        "llamadme antes de que el tren salga",
+        "llámenme antes de que salga el tren",
+        "llámenme antes de que el tren salga"
+      ],
+      "forms": [
+        "salga"
+      ],
+      "hints": [
+        {
+          "word": "leaves",
+          "es": "salir"
+        }
+      ],
+      "focus": "antes de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t008",
+      "en": "We'll go to the beach unless it rains.",
+      "answers": [
+        "iremos a la playa a no ser que llueva",
+        "iremos a la playa a menos que llueva",
+        "iremos a la playa salvo que llueva",
+        "vamos a ir a la playa a no ser que llueva",
+        "vamos a ir a la playa a menos que llueva",
+        "vamos a ir a la playa salvo que llueva",
+        "vamos a la playa a no ser que llueva",
+        "vamos a la playa a menos que llueva",
+        "vamos a la playa salvo que llueva"
+      ],
+      "forms": [
+        "llueva"
+      ],
+      "hints": [
+        {
+          "word": "rains",
+          "es": "llover"
+        }
+      ],
+      "focus": "a no ser que / a menos que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t009",
+      "en": "You can use my laptop as long as you're careful with it.",
+      "answers": [
+        "puedes usar mi portátil siempre que tengas cuidado con él",
+        "puedes usar mi portátil siempre que tengas cuidado",
+        "puedes usar mi portátil con tal de que tengas cuidado con él",
+        "puedes usar mi portátil con tal de que tengas cuidado",
+        "puedes usar mi portátil siempre y cuando tengas cuidado",
+        "puedes usar mi portátil a condición de que tengas cuidado",
+        "puede usar mi portátil siempre que tenga cuidado",
+        "podéis usar mi portátil siempre que tengáis cuidado"
+      ],
+      "forms": [
+        "tengas",
+        "tenga",
+        "tengáis"
+      ],
+      "hints": [
+        {
+          "word": "laptop",
+          "es": "el portátil"
+        },
+        {
+          "word": "careful",
+          "es": "tener cuidado"
+        }
+      ],
+      "focus": "siempre que / con tal de que + subjuntivo (condición)"
+    },
+    {
+      "id": "finalidad-condicion-t010",
+      "en": "Don't leave without saying goodbye.",
+      "answers": [
+        "no te vayas sin despedirte",
+        "no te marches sin despedirte",
+        "no se vaya sin despedirse",
+        "no os vayáis sin despediros",
+        "no se vayan sin despedirse",
+        "no os marchéis sin despediros"
+      ],
+      "forms": [
+        "despedirte",
+        "despedirse",
+        "despediros"
+      ],
+      "hints": [
+        {
+          "word": "saying goodbye",
+          "es": "despedirse"
+        }
+      ],
+      "focus": "mismo sujeto: sin + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-t011",
+      "en": "Speak louder so that your grandmother can hear you.",
+      "answers": [
+        "habla más alto para que tu abuela te oiga",
+        "habla más alto para que tu abuela pueda oírte",
+        "habla más alto para que tu abuela te pueda oír",
+        "habla más fuerte para que tu abuela te oiga",
+        "habla más alto a fin de que tu abuela te oiga",
+        "hable más alto para que su abuela le oiga",
+        "hablad más alto para que vuestra abuela os oiga"
+      ],
+      "forms": [
+        "oiga",
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "hear",
+          "es": "oír"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t012",
+      "en": "In case there's a problem, call this number.",
+      "answers": [
+        "en caso de que haya algún problema llama a este número",
+        "en caso de que haya un problema llama a este número",
+        "en caso de que haya algún problema llame a este número",
+        "en caso de que haya algún problema llamad a este número",
+        "llama a este número en caso de que haya algún problema",
+        "si hay algún problema llama a este número",
+        "si hay un problema llama a este número"
+      ],
+      "forms": [
+        "haya",
+        "hay"
+      ],
+      "hints": [],
+      "focus": "en caso de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t013",
+      "en": "Let's clean the flat before our parents arrive.",
+      "answers": [
+        "vamos a limpiar el piso antes de que lleguen nuestros padres",
+        "vamos a limpiar el piso antes de que nuestros padres lleguen",
+        "limpiemos el piso antes de que lleguen nuestros padres",
+        "limpiemos el piso antes de que nuestros padres lleguen"
+      ],
+      "forms": [
+        "lleguen"
+      ],
+      "hints": [
+        {
+          "word": "clean",
+          "es": "limpiar"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        },
+        {
+          "word": "arrive",
+          "es": "llegar"
+        }
+      ],
+      "focus": "antes de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t014",
+      "en": "We're moving the meeting so that everyone can come.",
+      "answers": [
+        "cambiamos la reunión para que todos puedan venir",
+        "cambiamos la reunión para que puedan venir todos",
+        "cambiamos la reunión para que todo el mundo pueda venir",
+        "cambiamos la reunión para que pueda venir todo el mundo",
+        "movemos la reunión para que todos puedan venir",
+        "vamos a cambiar la reunión para que todos puedan venir",
+        "hemos cambiado la reunión para que todos puedan venir",
+        "cambiamos la reunión a fin de que todos puedan venir",
+        "cambiamos la reunión para que vengan todos"
+      ],
+      "forms": [
+        "puedan",
+        "pueda",
+        "vengan"
+      ],
+      "hints": [
+        {
+          "word": "moving",
+          "es": "cambiar / mover"
+        },
+        {
+          "word": "meeting",
+          "es": "la reunión"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t015",
+      "en": "Close the door so the cat doesn't get out.",
+      "answers": [
+        "cierra la puerta para que no salga el gato",
+        "cierra la puerta para que el gato no salga",
+        "cierre la puerta para que no salga el gato",
+        "cerrad la puerta para que no salga el gato",
+        "cierren la puerta para que no salga el gato",
+        "cierra la puerta para que no se escape el gato"
+      ],
+      "forms": [
+        "salga",
+        "escape"
+      ],
+      "hints": [
+        {
+          "word": "get out",
+          "es": "salir"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t016",
+      "en": "My flatmate borrows my clothes without me knowing.",
+      "answers": [
+        "mi compañero de piso me coge la ropa sin que lo sepa",
+        "mi compañero de piso me coge la ropa sin que yo lo sepa",
+        "mi compañero de piso coge mi ropa sin que lo sepa",
+        "mi compañero de piso coge mi ropa sin que yo lo sepa",
+        "mi compañera de piso me coge la ropa sin que lo sepa",
+        "mi compañera de piso me coge la ropa sin que yo lo sepa",
+        "mi compañera de piso coge mi ropa sin que lo sepa",
+        "mi compañera de piso coge mi ropa sin que yo lo sepa"
+      ],
+      "forms": [
+        "sepa"
+      ],
+      "hints": [
+        {
+          "word": "flatmate",
+          "es": "el compañero de piso"
+        },
+        {
+          "word": "borrows",
+          "es": "coger (prestado)"
+        },
+        {
+          "word": "knowing",
+          "es": "saber"
+        }
+      ],
+      "focus": "sin que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t017",
+      "en": "I'll help you with the move if you buy me dinner.",
+      "answers": [
+        "te ayudo con la mudanza si me invitas a cenar",
+        "te ayudaré con la mudanza si me invitas a cenar",
+        "si me invitas a cenar te ayudo con la mudanza",
+        "si me invitas a cenar te ayudaré con la mudanza",
+        "le ayudo con la mudanza si me invita a cenar",
+        "os ayudo con la mudanza si me invitáis a cenar"
+      ],
+      "forms": [
+        "invitas",
+        "invita",
+        "invitáis"
+      ],
+      "hints": [
+        {
+          "word": "move",
+          "es": "la mudanza"
+        },
+        {
+          "word": "buy me dinner",
+          "es": "invitar a cenar"
+        }
+      ],
+      "focus": "si + presente de indicativo (nunca subjuntivo)"
+    },
+    {
+      "id": "finalidad-condicion-t018",
+      "en": "I go to bed early so I'm not tired at work.",
+      "answers": [
+        "me acuesto pronto para no estar cansado en el trabajo",
+        "me acuesto pronto para no estar cansada en el trabajo",
+        "me acuesto temprano para no estar cansado en el trabajo",
+        "me acuesto temprano para no estar cansada en el trabajo",
+        "me voy a la cama pronto para no estar cansado en el trabajo",
+        "me voy a la cama pronto para no estar cansada en el trabajo"
+      ],
+      "forms": [
+        "estar"
+      ],
+      "hints": [
+        {
+          "word": "go to bed",
+          "es": "acostarse"
+        },
+        {
+          "word": "tired",
+          "es": "cansado"
+        }
+      ],
+      "focus": "mismo sujeto: para (no) + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-t019",
+      "en": "We can eat outside unless it's too cold.",
+      "answers": [
+        "podemos comer fuera a no ser que haga demasiado frío",
+        "podemos comer fuera a menos que haga demasiado frío",
+        "podemos comer fuera salvo que haga demasiado frío",
+        "podríamos comer fuera a no ser que haga demasiado frío",
+        "podríamos comer fuera a menos que haga demasiado frío",
+        "podríamos comer fuera salvo que haga demasiado frío"
+      ],
+      "forms": [
+        "haga"
+      ],
+      "hints": [],
+      "focus": "a no ser que / a menos que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t020",
+      "en": "I'm bringing water in case the kids get thirsty.",
+      "answers": [
+        "llevo agua por si los niños tienen sed",
+        "traigo agua por si los niños tienen sed",
+        "llevo agua por si tienen sed los niños",
+        "voy a llevar agua por si los niños tienen sed",
+        "llevo agua en caso de que los niños tengan sed",
+        "traigo agua en caso de que los niños tengan sed"
+      ],
+      "forms": [
+        "tienen",
+        "tengan"
+      ],
+      "hints": [
+        {
+          "word": "get thirsty",
+          "es": "tener sed"
+        }
+      ],
+      "focus": "por si + indicativo (en caso de que + subjuntivo)"
+    },
+    {
+      "id": "finalidad-condicion-t021",
+      "en": "Put the milk in the fridge so it doesn't go off.",
+      "answers": [
+        "pon la leche en la nevera para que no se estropee",
+        "pon la leche en la nevera para que no se ponga mala",
+        "pon la leche en el frigorífico para que no se estropee",
+        "pon la leche en el frigorífico para que no se ponga mala",
+        "mete la leche en la nevera para que no se estropee",
+        "mete la leche en la nevera para que no se ponga mala",
+        "mete la leche en el frigorífico para que no se estropee",
+        "mete la leche en el frigorífico para que no se ponga mala"
+      ],
+      "forms": [
+        "estropee",
+        "ponga"
+      ],
+      "hints": [
+        {
+          "word": "fridge",
+          "es": "la nevera"
+        },
+        {
+          "word": "go off",
+          "es": "estropearse / ponerse malo"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t022",
+      "en": "I'll sign the contract on condition that they raise my salary.",
+      "answers": [
+        "firmaré el contrato a condición de que me suban el sueldo",
+        "firmaré el contrato siempre que me suban el sueldo",
+        "firmaré el contrato con tal de que me suban el sueldo",
+        "firmo el contrato a condición de que me suban el sueldo",
+        "firmo el contrato siempre que me suban el sueldo",
+        "firmo el contrato con tal de que me suban el sueldo",
+        "voy a firmar el contrato a condición de que me suban el sueldo",
+        "voy a firmar el contrato siempre que me suban el sueldo",
+        "voy a firmar el contrato con tal de que me suban el sueldo"
+      ],
+      "forms": [
+        "suban"
+      ],
+      "hints": [
+        {
+          "word": "sign",
+          "es": "firmar"
+        },
+        {
+          "word": "raise",
+          "es": "subir"
+        },
+        {
+          "word": "salary",
+          "es": "el sueldo"
+        }
+      ],
+      "focus": "a condición de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t023",
+      "en": "She lives near the office, so she walks to work.",
+      "answers": [
+        "vive cerca de la oficina así que va andando al trabajo",
+        "vive cerca de la oficina así que va al trabajo andando",
+        "vive cerca de la oficina así que va a pie al trabajo",
+        "vive cerca de la oficina así que va al trabajo a pie",
+        "vive cerca de la oficina de modo que va andando al trabajo",
+        "vive cerca de la oficina de modo que va al trabajo andando",
+        "vive cerca de la oficina por eso va andando al trabajo"
+      ],
+      "forms": [
+        "va"
+      ],
+      "hints": [
+        {
+          "word": "walks to work",
+          "es": "ir andando / a pie al trabajo"
+        }
+      ],
+      "focus": "así que / de modo que + indicativo (consecuencia)"
+    },
+    {
+      "id": "finalidad-condicion-t024",
+      "en": "The teacher explains it again so that everyone understands.",
+      "answers": [
+        "el profesor lo explica otra vez para que todos lo entiendan",
+        "el profesor lo explica otra vez para que todo el mundo lo entienda",
+        "el profesor lo explica otra vez a fin de que todos lo entiendan",
+        "el profesor lo explica otra vez a fin de que todo el mundo lo entienda",
+        "el profesor lo explica de nuevo para que todos lo entiendan",
+        "el profesor lo explica de nuevo para que todo el mundo lo entienda",
+        "el profesor lo explica de nuevo a fin de que todos lo entiendan",
+        "el profesor lo explica de nuevo a fin de que todo el mundo lo entienda"
+      ],
+      "forms": [
+        "entiendan",
+        "entienda"
+      ],
+      "hints": [
+        {
+          "word": "understands",
+          "es": "entender"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t025",
+      "en": "Unless you hurry, you'll miss the bus.",
+      "answers": [
+        "a menos que te des prisa vas a perder el autobús",
+        "a menos que te des prisa perderás el autobús",
+        "a no ser que te des prisa vas a perder el autobús",
+        "a no ser que te des prisa perderás el autobús",
+        "si no te das prisa vas a perder el autobús",
+        "si no te das prisa perderás el autobús",
+        "a menos que se dé prisa va a perder el autobús",
+        "a menos que os deis prisa vais a perder el autobús"
+      ],
+      "forms": [
+        "des",
+        "das",
+        "dé",
+        "deis"
+      ],
+      "hints": [
+        {
+          "word": "hurry",
+          "es": "darse prisa"
+        },
+        {
+          "word": "miss",
+          "es": "perder"
+        }
+      ],
+      "focus": "a menos que + subjuntivo (si no + indicativo)"
+    },
+    {
+      "id": "finalidad-condicion-t026",
+      "en": "Before you go to bed, turn off the heating.",
+      "answers": [
+        "antes de acostarte apaga la calefacción",
+        "apaga la calefacción antes de acostarte",
+        "antes de irte a la cama apaga la calefacción",
+        "apaga la calefacción antes de irte a la cama",
+        "antes de que te acuestes apaga la calefacción",
+        "antes de acostarse apague la calefacción",
+        "antes de acostaros apagad la calefacción"
+      ],
+      "forms": [
+        "acostarte",
+        "irte",
+        "acuestes",
+        "acostarse",
+        "acostaros"
+      ],
+      "hints": [
+        {
+          "word": "go to bed",
+          "es": "acostarse"
+        },
+        {
+          "word": "turn off",
+          "es": "apagar"
+        },
+        {
+          "word": "heating",
+          "es": "la calefacción"
+        }
+      ],
+      "focus": "mismo sujeto: antes de + infinitivo"
+    },
+    {
+      "id": "finalidad-condicion-t027",
+      "en": "They want to go on holiday before the baby is born.",
+      "answers": [
+        "quieren irse de vacaciones antes de que nazca el bebé",
+        "quieren irse de vacaciones antes de que el bebé nazca",
+        "quieren ir de vacaciones antes de que nazca el bebé",
+        "quieren ir de vacaciones antes de que el bebé nazca"
+      ],
+      "forms": [
+        "nazca"
+      ],
+      "hints": [
+        {
+          "word": "is born",
+          "es": "nacer"
+        }
+      ],
+      "focus": "antes de que + subjuntivo"
+    },
+    {
+      "id": "finalidad-condicion-t028",
+      "en": "Tell me the truth so I can help you.",
+      "answers": [
+        "dime la verdad para que pueda ayudarte",
+        "dime la verdad para que te pueda ayudar",
+        "dime la verdad a fin de que pueda ayudarte",
+        "dígame la verdad para que pueda ayudarle",
+        "dígame la verdad para que pueda ayudarlo",
+        "dígame la verdad para que le pueda ayudar",
+        "decidme la verdad para que pueda ayudaros"
+      ],
+      "forms": [
+        "pueda"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "para que + subjuntivo (sujetos distintos)"
+    },
+    {
+      "id": "finalidad-condicion-t029",
+      "en": "I'm leaving you the keys in case you arrive before me.",
+      "answers": [
+        "te dejo las llaves por si llegas antes que yo",
+        "te dejo las llaves por si acaso llegas antes que yo",
+        "le dejo las llaves por si llega antes que yo",
+        "os dejo las llaves por si llegáis antes que yo",
+        "les dejo las llaves por si llegan antes que yo",
+        "te dejo las llaves en caso de que llegues antes que yo"
+      ],
+      "forms": [
+        "llegas",
+        "llega",
+        "llegáis",
+        "llegan",
+        "llegues"
+      ],
+      "hints": [
+        {
+          "word": "keys",
+          "es": "las llaves"
+        },
+        {
+          "word": "arrive",
+          "es": "llegar"
+        }
+      ],
+      "focus": "por si + indicativo (en caso de que + subjuntivo)"
+    },
+    {
+      "id": "finalidad-condicion-t030",
+      "en": "I won't go to the wedding unless you come with me.",
+      "answers": [
+        "no voy a ir a la boda a menos que vengas conmigo",
+        "no voy a ir a la boda a no ser que vengas conmigo",
+        "no iré a la boda a menos que vengas conmigo",
+        "no iré a la boda a no ser que vengas conmigo",
+        "no voy a la boda a menos que vengas conmigo",
+        "no voy a la boda a no ser que vengas conmigo",
+        "no iré a la boda salvo que vengas conmigo",
+        "no iré a la boda a menos que venga conmigo",
+        "no iré a la boda a menos que vengáis conmigo"
+      ],
+      "forms": [
+        "vengas",
+        "venga",
+        "vengáis"
+      ],
+      "hints": [
+        {
+          "word": "wedding",
+          "es": "la boda"
+        },
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "a menos que / a no ser que + subjuntivo"
+    }
+  ],
+  "video": {
+    "src": "video/finalidad-condicion.mp4",
+    "captions": "video/finalidad-condicion.vtt",
+    "poster": "video/finalidad-condicion-poster.png"
+  }
+}

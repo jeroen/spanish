@@ -1,0 +1,1272 @@
+{
+  "id": "imperfecto",
+  "title": "Imperfecto de subjuntivo y correlación de tiempos",
+  "description": "Formas en -ra y su uso tras un verbo principal en pasado o en condicional; ojalá y quisiera.",
+  "source": "https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo/preterito-imperfecto",
+  "rules": [
+    {
+      "title": "Formación",
+      "intro": "Se parte de la 3.ª persona plural del indefinido y se cambia **-ron** por las terminaciones.",
+      "items": [
+        {
+          "rule": "**-ra, -ras, -ra, -ramos, -rais, -ran**",
+          "examples": [
+            "hablaron → **hablara**, comieron → **comiera**, vivieron → **viviera**"
+          ]
+        },
+        {
+          "rule": "**nosotros** lleva tilde",
+          "examples": [
+            "Querían que **fuéramos** con ellos.",
+            "Ojalá **tuviéramos** más tiempo."
+          ]
+        },
+        {
+          "rule": "también existe la forma en **-se** (tuviese, hiciese): significa lo mismo",
+          "examples": [
+            "Me pidió que lo **hiciera**. = Me pidió que lo **hiciese**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Formas irregulares",
+      "intro": "Si el indefinido es irregular, el imperfecto de subjuntivo también.",
+      "items": [
+        {
+          "rule": "**tuvieron → tuviera**, **hicieron → hiciera**, **dijeron → dijera**, **pusieron → pusiera**, **supieron → supiera**",
+          "examples": [
+            "Me dijo que no se lo **dijera** a nadie."
+          ]
+        },
+        {
+          "rule": "**fueron → fuera**: ser e ir tienen la misma forma",
+          "examples": [
+            "No creía que **fuera** verdad.",
+            "Quería que **fuera** con él."
+          ]
+        },
+        {
+          "rule": "cambio vocálico: **pidieron → pidiera**, **durmieron → durmiera**; con **y**: **leyeron → leyera**",
+          "examples": [
+            "Le pedí que **durmiera** un poco."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Correlación de tiempos",
+      "items": [
+        {
+          "rule": "principal en **presente** → presente de subjuntivo",
+          "examples": [
+            "Quiere que **vengas**."
+          ]
+        },
+        {
+          "rule": "principal en **pasado** (indefinido, imperfecto, pluscuamperfecto) → imperfecto de subjuntivo",
+          "examples": [
+            "Quería que **vinieras**.",
+            "Me pidió que lo **hiciera**."
+          ]
+        },
+        {
+          "rule": "principal en **condicional** → imperfecto de subjuntivo",
+          "examples": [
+            "Me gustaría que **vinieras**.",
+            "Preferiría que no se lo **dijeras**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Los mismos desencadenantes, en pasado",
+      "items": [
+        {
+          "rule": "sentimiento y valoración",
+          "examples": [
+            "Me sorprendió que no **llamara**.",
+            "Era importante que todos **estuvieran**."
+          ]
+        },
+        {
+          "rule": "duda y negación: **no creía que, dudaba que**",
+          "examples": [
+            "No creía que **fuera** posible."
+          ]
+        },
+        {
+          "rule": "relativas con antecedente desconocido o inexistente",
+          "examples": [
+            "Buscaba a alguien que **supiera** alemán."
+          ]
+        },
+        {
+          "rule": "finalidad y tiempo: **para que, sin que, antes de que**",
+          "examples": [
+            "Se fue sin que nadie lo **viera**.",
+            "Salimos antes de que **lloviera**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Deseos y cortesía",
+      "items": [
+        {
+          "rule": "**ojalá** + imperfecto: deseo improbable o imposible en el presente",
+          "examples": [
+            "Ojalá **tuviera** más tiempo.",
+            "Ojalá **estuvieras** aquí."
+          ]
+        },
+        {
+          "rule": "**quisiera**: forma cortés de querer",
+          "examples": [
+            "**Quisiera** hablar con la directora."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contraste: indicativo e infinitivo",
+      "items": [
+        {
+          "rule": "pasado + **indicativo** con **saber, creer, pensar, es evidente que**",
+          "examples": [
+            "Sabía que **venías**.",
+            "Creía que **tenía** razón."
+          ]
+        },
+        {
+          "rule": "**decir que**: información → indicativo; orden → subjuntivo",
+          "examples": [
+            "Me dijo que **estaba** cansado.",
+            "Me dijo que **esperara**."
+          ]
+        },
+        {
+          "rule": "mismo sujeto → **infinitivo**",
+          "examples": [
+            "Quería **venir**.",
+            "Nos alegramos de **llegar** a tiempo."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "imperfecto-001",
+      "sentence": "Mi madre quería que ___ Medicina, pero yo elegí Bellas Artes.",
+      "hint": "estudiar, yo",
+      "answers": [
+        "estudiara"
+      ],
+      "trigger": "querer que (pasado)",
+      "explanation": "querer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-002",
+      "sentence": "El jefe nos pidió que ___ el informe antes del viernes.",
+      "hint": "terminar, nosotros",
+      "answers": [
+        "termináramos"
+      ],
+      "trigger": "pedir que (pasado)",
+      "explanation": "pedir en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-003",
+      "sentence": "Me sorprendió que Raúl no me ___ por mi cumpleaños.",
+      "hint": "llamar",
+      "answers": [
+        "llamara"
+      ],
+      "trigger": "me sorprendió que",
+      "explanation": "sentimiento en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-004",
+      "sentence": "Era importante que todos ___ puntuales a la reunión.",
+      "hint": "estar",
+      "answers": [
+        "estuvieran"
+      ],
+      "trigger": "era importante que",
+      "explanation": "valoración en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-005",
+      "sentence": "No creía que el examen ___ tan difícil.",
+      "hint": "ser",
+      "answers": [
+        "fuera"
+      ],
+      "trigger": "no creía que",
+      "explanation": "no creer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-006",
+      "sentence": "Buscábamos a alguien que ___ programar en Python.",
+      "hint": "saber",
+      "answers": [
+        "supiera"
+      ],
+      "trigger": "relativa: antecedente desconocido (pasado)",
+      "explanation": "antecedente desconocido en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-007",
+      "sentence": "Se fue de la fiesta sin que nadie lo ___.",
+      "hint": "ver",
+      "answers": [
+        "viera"
+      ],
+      "trigger": "sin que",
+      "explanation": "sin que + subjuntivo; pasado: imperfecto"
+    },
+    {
+      "id": "imperfecto-008",
+      "sentence": "Me gustaría que ___ más a menudo; os echamos de menos.",
+      "hint": "venir, vosotros",
+      "answers": [
+        "vinierais"
+      ],
+      "trigger": "me gustaría que",
+      "explanation": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-009",
+      "sentence": "Ojalá ___ más tiempo libre, pero este año trabajo los fines de semana.",
+      "hint": "tener, yo",
+      "answers": [
+        "tuviera"
+      ],
+      "trigger": "ojalá (deseo improbable)",
+      "explanation": "ojalá + imperfecto: deseo poco probable en el presente"
+    },
+    {
+      "id": "imperfecto-010",
+      "sentence": "Quisiera que me ___ un poco más de información sobre el curso.",
+      "hint": "dar, usted",
+      "answers": [
+        "diera"
+      ],
+      "trigger": "quisiera que",
+      "explanation": "quisiera (cortesía) + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-011",
+      "sentence": "Mi hermana siempre quiere que le ___ la cena cuando llega tarde.",
+      "hint": "preparar, yo",
+      "answers": [
+        "prepare"
+      ],
+      "trigger": "querer que (presente)",
+      "explanation": "principal en presente: presente de subjuntivo"
+    },
+    {
+      "id": "imperfecto-012",
+      "sentence": "Sabía que Elena ___ en Berlín, pero no tenía su dirección.",
+      "hint": "vivir",
+      "answers": [
+        "vivía"
+      ],
+      "trigger": "saber que",
+      "explanation": "saber que + indicativo"
+    },
+    {
+      "id": "imperfecto-013",
+      "sentence": "Les dije a los niños que ___ la habitación antes de cenar.",
+      "hint": "recoger",
+      "answers": [
+        "recogieran"
+      ],
+      "trigger": "decir que (orden)",
+      "explanation": "decir que como orden + subjuntivo"
+    },
+    {
+      "id": "imperfecto-014",
+      "sentence": "El médico me aconsejó que ___ menos café.",
+      "hint": "tomar",
+      "answers": [
+        "tomara"
+      ],
+      "trigger": "aconsejar que",
+      "explanation": "consejo en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-015",
+      "sentence": "Me molestaba que mis compañeros de piso ___ la música tan alta.",
+      "hint": "poner",
+      "answers": [
+        "pusieran"
+      ],
+      "trigger": "me molestaba que",
+      "explanation": "sentimiento en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-016",
+      "sentence": "Te lo expliqué para que lo ___, no para que te enfadaras.",
+      "hint": "entender, tú",
+      "answers": [
+        "entendieras"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo; pasado: imperfecto"
+    },
+    {
+      "id": "imperfecto-017",
+      "sentence": "Quería ___ a Granada en tren, pero no quedaban billetes.",
+      "hint": "ir, yo",
+      "answers": [
+        "ir"
+      ],
+      "trigger": "mismo sujeto",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "imperfecto-018",
+      "sentence": "Nos pareció raro que el camarero no nos ___ la carta.",
+      "hint": "traer",
+      "answers": [
+        "trajera"
+      ],
+      "trigger": "nos pareció raro que",
+      "explanation": "valoración en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-019",
+      "sentence": "Mis padres no me dejaban que ___ solo por la noche.",
+      "hint": "salir",
+      "answers": [
+        "saliera"
+      ],
+      "trigger": "dejar que",
+      "explanation": "permiso en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-020",
+      "sentence": "Creía que ___ razón, pero me equivocaba.",
+      "hint": "tener, yo",
+      "answers": [
+        "tenía"
+      ],
+      "trigger": "creer que",
+      "explanation": "creer que (afirmativo) + indicativo"
+    },
+    {
+      "id": "imperfecto-021",
+      "sentence": "Fue una pena que no ___ venir a la boda de Carmen.",
+      "hint": "poder, vosotros",
+      "answers": [
+        "pudierais"
+      ],
+      "trigger": "fue una pena que",
+      "explanation": "valoración en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-022",
+      "sentence": "Le pedí a mi hermano que me ___ el coche para la mudanza.",
+      "hint": "dejar",
+      "answers": [
+        "dejara"
+      ],
+      "trigger": "pedir que (pasado)",
+      "explanation": "pedir en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-023",
+      "sentence": "Antes de que ___ la película, ya nos habíamos comido todas las palomitas.",
+      "hint": "empezar",
+      "answers": [
+        "empezara"
+      ],
+      "trigger": "antes de que",
+      "explanation": "antes de que + subjuntivo; pasado: imperfecto"
+    },
+    {
+      "id": "imperfecto-024",
+      "sentence": "Me encantaría que ___ conmigo a Lisboa este verano.",
+      "hint": "ir, tú",
+      "answers": [
+        "fueras"
+      ],
+      "trigger": "me encantaría que",
+      "explanation": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-025",
+      "sentence": "Es necesario que ___ el formulario antes del jueves.",
+      "hint": "rellenar, ustedes",
+      "answers": [
+        "rellenen"
+      ],
+      "trigger": "es necesario que (presente)",
+      "explanation": "principal en presente: presente de subjuntivo"
+    },
+    {
+      "id": "imperfecto-026",
+      "sentence": "En el pueblo había un señor que ___ inglés perfectamente.",
+      "hint": "hablar",
+      "answers": [
+        "hablaba"
+      ],
+      "trigger": "relativa: antecedente conocido",
+      "explanation": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "imperfecto-027",
+      "sentence": "Le prohibieron que ___ declaraciones a la prensa.",
+      "hint": "hacer, él",
+      "answers": [
+        "hiciera"
+      ],
+      "trigger": "prohibir que",
+      "explanation": "prohibición en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-028",
+      "sentence": "Ojalá ___ aquí ahora; te echo mucho de menos.",
+      "hint": "estar, tú",
+      "answers": [
+        "estuvieras"
+      ],
+      "trigger": "ojalá (deseo imposible)",
+      "explanation": "ojalá + imperfecto: deseo imposible en el presente"
+    },
+    {
+      "id": "imperfecto-029",
+      "sentence": "Era evidente que los niños ___ muy cansados.",
+      "hint": "estar",
+      "answers": [
+        "estaban"
+      ],
+      "trigger": "era evidente que",
+      "explanation": "es evidente que + indicativo"
+    },
+    {
+      "id": "imperfecto-030",
+      "sentence": "Dudábamos que el autobús ___ a tiempo con tanta nieve.",
+      "hint": "llegar",
+      "answers": [
+        "llegara"
+      ],
+      "trigger": "dudar que",
+      "explanation": "duda en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-031",
+      "sentence": "Te llamé para que me ___ qué había pasado.",
+      "hint": "contar",
+      "answers": [
+        "contaras"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo; pasado: imperfecto"
+    },
+    {
+      "id": "imperfecto-032",
+      "sentence": "Nos alegró mucho que ___ el primer premio.",
+      "hint": "ganar, vosotros",
+      "answers": [
+        "ganarais"
+      ],
+      "trigger": "nos alegró que",
+      "explanation": "sentimiento en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-033",
+      "sentence": "Me dijo que no le ___ nada a nadie de la sorpresa.",
+      "hint": "decir, yo",
+      "answers": [
+        "dijera"
+      ],
+      "trigger": "decir que (orden)",
+      "explanation": "decir que como orden + subjuntivo"
+    },
+    {
+      "id": "imperfecto-034",
+      "sentence": "Me dijo que ___ cansado y que se iba a casa.",
+      "hint": "estar, él",
+      "answers": [
+        "estaba"
+      ],
+      "trigger": "decir que (información)",
+      "explanation": "decir que como información + indicativo"
+    },
+    {
+      "id": "imperfecto-035",
+      "sentence": "Necesitaban un piso que ___ cerca del hospital.",
+      "hint": "quedar",
+      "answers": [
+        "quedara"
+      ],
+      "trigger": "relativa: antecedente desconocido (pasado)",
+      "explanation": "antecedente desconocido en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-036",
+      "sentence": "Nos alegramos mucho de ___ a tiempo para la cena.",
+      "hint": "llegar, nosotros",
+      "answers": [
+        "llegar"
+      ],
+      "trigger": "mismo sujeto",
+      "explanation": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "imperfecto-037",
+      "sentence": "Me extrañó que Andrea no ___ nada en toda la tarde.",
+      "hint": "decir",
+      "answers": [
+        "dijera"
+      ],
+      "trigger": "me extrañó que",
+      "explanation": "sentimiento en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-038",
+      "sentence": "Hablamos en voz baja para que el bebé no se ___.",
+      "hint": "despertar",
+      "answers": [
+        "despertara"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo; pasado: imperfecto"
+    },
+    {
+      "id": "imperfecto-039",
+      "sentence": "Los vecinos no creen que ___ a vender la casa este año.",
+      "hint": "ir, nosotros",
+      "answers": [
+        "vayamos"
+      ],
+      "trigger": "no creer que (presente)",
+      "explanation": "principal en presente: presente de subjuntivo"
+    },
+    {
+      "id": "imperfecto-040",
+      "sentence": "Mi abuela siempre nos daba dinero para que ___ caramelos.",
+      "hint": "comprar, nosotros",
+      "answers": [
+        "compráramos"
+      ],
+      "trigger": "para que",
+      "explanation": "para que + subjuntivo; pasado: imperfecto"
+    }
+  ],
+  "translations": [
+    {
+      "id": "imperfecto-t001",
+      "en": "She asked me to help her.",
+      "answers": [
+        "me pidió que la ayudara",
+        "me pedía que la ayudara",
+        "me pidió que le ayudara",
+        "me pedía que le ayudara"
+      ],
+      "forms": [
+        "ayudara"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "pedir en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t002",
+      "en": "I didn't think it was so expensive.",
+      "answers": [
+        "no creía que fuera tan caro",
+        "no pensaba que fuera tan caro",
+        "no creí que fuera tan caro",
+        "no pensé que fuera tan caro",
+        "no creía que fuera tan cara",
+        "no pensaba que fuera tan cara"
+      ],
+      "forms": [
+        "fuera"
+      ],
+      "hints": [
+        {
+          "word": "expensive",
+          "es": "caro"
+        }
+      ],
+      "focus": "no creer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t003",
+      "en": "It was strange that he didn't call.",
+      "answers": [
+        "fue raro que no llamara",
+        "era raro que no llamara",
+        "fue extraño que no llamara",
+        "era extraño que no llamara",
+        "me extrañó que no llamara",
+        "fue raro que no me llamara"
+      ],
+      "forms": [
+        "llamara"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "valoración en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t004",
+      "en": "I wish I had more time.",
+      "answers": [
+        "ojalá tuviera más tiempo",
+        "ojalá tuviese más tiempo",
+        "me gustaría tener más tiempo"
+      ],
+      "forms": [
+        "tuviera",
+        "tuviese",
+        "tener"
+      ],
+      "hints": [
+        {
+          "word": "had",
+          "es": "tener"
+        }
+      ],
+      "focus": "ojalá + imperfecto: deseo improbable en el presente"
+    },
+    {
+      "id": "imperfecto-t005",
+      "en": "My parents wanted me to study law.",
+      "answers": [
+        "mis padres querían que estudiara derecho",
+        "mis padres querían que yo estudiara derecho",
+        "mis padres quisieron que estudiara derecho"
+      ],
+      "forms": [
+        "estudiara"
+      ],
+      "hints": [
+        {
+          "word": "study",
+          "es": "estudiar"
+        },
+        {
+          "word": "law",
+          "es": "el derecho"
+        }
+      ],
+      "focus": "querer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t006",
+      "en": "I knew you were coming.",
+      "answers": [
+        "sabía que venías",
+        "sabía que venía",
+        "sabía que veníais",
+        "sabía que venían",
+        "sabía que ibas a venir",
+        "sabía que iba a venir",
+        "sabía que ibais a venir",
+        "sabía que iban a venir"
+      ],
+      "forms": [
+        "venías",
+        "venía",
+        "veníais",
+        "venían",
+        "ibas a venir",
+        "iba a venir",
+        "ibais a venir",
+        "iban a venir"
+      ],
+      "hints": [
+        {
+          "word": "coming",
+          "es": "venir"
+        }
+      ],
+      "focus": "saber que + indicativo"
+    },
+    {
+      "id": "imperfecto-t007",
+      "en": "We were looking for a flat that had a terrace.",
+      "answers": [
+        "buscábamos un piso que tuviera terraza",
+        "buscábamos un piso que tuviera una terraza",
+        "estábamos buscando un piso que tuviera terraza",
+        "estábamos buscando un piso que tuviera una terraza"
+      ],
+      "forms": [
+        "tuviera"
+      ],
+      "hints": [
+        {
+          "word": "had",
+          "es": "tener"
+        },
+        {
+          "word": "flat",
+          "es": "el piso"
+        },
+        {
+          "word": "terrace",
+          "es": "la terraza"
+        }
+      ],
+      "focus": "antecedente desconocido en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t008",
+      "en": "He left without anyone seeing him.",
+      "answers": [
+        "se fue sin que nadie lo viera",
+        "se fue sin que nadie le viera",
+        "se marchó sin que nadie lo viera",
+        "se marchó sin que nadie le viera",
+        "salió sin que nadie lo viera",
+        "salió sin que nadie le viera"
+      ],
+      "forms": [
+        "viera"
+      ],
+      "hints": [
+        {
+          "word": "seeing",
+          "es": "ver"
+        }
+      ],
+      "focus": "sin que + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t009",
+      "en": "I'd like you to come with us.",
+      "answers": [
+        "me gustaría que vinieras con nosotros",
+        "me gustaría que viniera con nosotros",
+        "me gustaría que vinierais con nosotros",
+        "me gustaría que vinieran con nosotros",
+        "me gustaría que vinieras con nosotras",
+        "me gustaría que vinierais con nosotras"
+      ],
+      "forms": [
+        "vinieras",
+        "viniera",
+        "vinierais",
+        "vinieran"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t010",
+      "en": "She wants me to call her tonight.",
+      "answers": [
+        "quiere que la llame esta noche",
+        "quiere que yo la llame esta noche",
+        "quiere que le llame esta noche",
+        "quiere que la llame esta noche a ella"
+      ],
+      "forms": [
+        "llame"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "principal en presente: presente de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t011",
+      "en": "The teacher told us to be quiet.",
+      "answers": [
+        "el profesor nos dijo que nos calláramos",
+        "la profesora nos dijo que nos calláramos",
+        "el profesor nos dijo que estuviéramos callados",
+        "la profesora nos dijo que estuviéramos callados",
+        "el profesor nos pidió que nos calláramos",
+        "la profesora nos pidió que nos calláramos"
+      ],
+      "forms": [
+        "calláramos",
+        "estuviéramos"
+      ],
+      "hints": [
+        {
+          "word": "teacher",
+          "es": "el profesor"
+        },
+        {
+          "word": "be quiet",
+          "es": "callarse"
+        }
+      ],
+      "focus": "decir que (orden) en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t012",
+      "en": "It was important that everyone knew the truth.",
+      "answers": [
+        "era importante que todos supieran la verdad",
+        "era importante que todo el mundo supiera la verdad",
+        "fue importante que todos supieran la verdad",
+        "fue importante que todo el mundo supiera la verdad"
+      ],
+      "forms": [
+        "supieran",
+        "supiera"
+      ],
+      "hints": [
+        {
+          "word": "knew",
+          "es": "saber"
+        }
+      ],
+      "focus": "valoración en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t013",
+      "en": "I thought you were right.",
+      "answers": [
+        "creía que tenías razón",
+        "creía que tenía razón",
+        "creía que teníais razón",
+        "creía que tenían razón",
+        "pensaba que tenías razón",
+        "pensaba que tenía razón",
+        "pensaba que teníais razón",
+        "pensaba que tenían razón"
+      ],
+      "forms": [
+        "tenías",
+        "tenía",
+        "teníais",
+        "tenían"
+      ],
+      "hints": [
+        {
+          "word": "were right",
+          "es": "tener razón"
+        }
+      ],
+      "focus": "creer que (afirmativo) + indicativo"
+    },
+    {
+      "id": "imperfecto-t014",
+      "en": "It surprised us that they didn't come.",
+      "answers": [
+        "nos sorprendió que no vinieran",
+        "nos extrañó que no vinieran",
+        "nos sorprendió que no hubieran venido",
+        "nos extrañó que no hubieran venido"
+      ],
+      "forms": [
+        "vinieran",
+        "hubieran venido"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "sentimiento en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t015",
+      "en": "I didn't want you to worry.",
+      "answers": [
+        "no quería que te preocuparas",
+        "no quería que se preocupara",
+        "no quería que os preocuparais",
+        "no quería que se preocuparan"
+      ],
+      "forms": [
+        "preocuparas",
+        "preocupara",
+        "preocuparais",
+        "preocuparan"
+      ],
+      "hints": [
+        {
+          "word": "worry",
+          "es": "preocuparse"
+        }
+      ],
+      "focus": "querer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t016",
+      "en": "I wanted to leave early.",
+      "answers": [
+        "quería irme pronto",
+        "quería irme temprano",
+        "quería marcharme pronto",
+        "quería marcharme temprano",
+        "quería salir pronto",
+        "quería salir temprano",
+        "me quería ir pronto",
+        "me quería ir temprano"
+      ],
+      "forms": [
+        "irme",
+        "marcharme",
+        "salir",
+        "ir"
+      ],
+      "hints": [
+        {
+          "word": "leave",
+          "es": "irse"
+        }
+      ],
+      "focus": "mismo sujeto: infinitivo"
+    },
+    {
+      "id": "imperfecto-t017",
+      "en": "Did you want me to bring something?",
+      "answers": [
+        "querías que trajera algo",
+        "quería que trajera algo",
+        "queríais que trajera algo",
+        "querían que trajera algo",
+        "querías que llevara algo",
+        "queríais que llevara algo"
+      ],
+      "forms": [
+        "trajera",
+        "llevara"
+      ],
+      "hints": [
+        {
+          "word": "bring",
+          "es": "traer"
+        }
+      ],
+      "focus": "querer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t018",
+      "en": "They gave him the keys so he could get in.",
+      "answers": [
+        "le dieron las llaves para que pudiera entrar",
+        "le dieron las llaves para que pudiera pasar",
+        "le dieron las llaves para que entrara",
+        "le dieron las llaves a fin de que pudiera entrar"
+      ],
+      "forms": [
+        "pudiera",
+        "entrara"
+      ],
+      "hints": [
+        {
+          "word": "keys",
+          "es": "las llaves"
+        },
+        {
+          "word": "get in",
+          "es": "entrar"
+        }
+      ],
+      "focus": "para que + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t019",
+      "en": "Would you like me to help you?",
+      "answers": [
+        "te gustaría que te ayudara",
+        "le gustaría que le ayudara",
+        "le gustaría que lo ayudara",
+        "le gustaría que la ayudara",
+        "os gustaría que os ayudara",
+        "les gustaría que les ayudara",
+        "quieres que te ayude",
+        "quiere que le ayude",
+        "queréis que os ayude"
+      ],
+      "forms": [
+        "ayudara",
+        "ayude"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t020",
+      "en": "She said she was tired.",
+      "answers": [
+        "dijo que estaba cansada",
+        "me dijo que estaba cansada",
+        "nos dijo que estaba cansada",
+        "decía que estaba cansada"
+      ],
+      "forms": [
+        "estaba"
+      ],
+      "hints": [
+        {
+          "word": "tired",
+          "es": "cansado"
+        }
+      ],
+      "focus": "decir que (información) + indicativo"
+    },
+    {
+      "id": "imperfecto-t021",
+      "en": "I didn't know anyone who spoke Chinese.",
+      "answers": [
+        "no conocía a nadie que hablara chino",
+        "no conocía a nadie que supiera chino",
+        "no conocía a nadie que hablara en chino"
+      ],
+      "forms": [
+        "hablara",
+        "supiera"
+      ],
+      "hints": [
+        {
+          "word": "spoke",
+          "es": "hablar"
+        }
+      ],
+      "focus": "antecedente inexistente en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t022",
+      "en": "If only it were Friday already.",
+      "answers": [
+        "ojalá fuera viernes ya",
+        "ojalá ya fuera viernes",
+        "ojalá fuese viernes ya",
+        "ojalá ya fuese viernes"
+      ],
+      "forms": [
+        "fuera",
+        "fuese"
+      ],
+      "hints": [
+        {
+          "word": "were",
+          "es": "ser"
+        }
+      ],
+      "focus": "ojalá + imperfecto: deseo imposible en el presente"
+    },
+    {
+      "id": "imperfecto-t023",
+      "en": "It's normal that you're nervous.",
+      "answers": [
+        "es normal que estés nervioso",
+        "es normal que estés nerviosa",
+        "es normal que esté nervioso",
+        "es normal que esté nerviosa",
+        "es normal que estéis nerviosos",
+        "es normal que estéis nerviosas",
+        "es normal que estén nerviosos",
+        "es normal que estén nerviosas"
+      ],
+      "forms": [
+        "estés",
+        "esté",
+        "estéis",
+        "estén"
+      ],
+      "hints": [
+        {
+          "word": "nervous",
+          "es": "nervioso"
+        }
+      ],
+      "focus": "principal en presente: presente de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t024",
+      "en": "We left before it started to rain.",
+      "answers": [
+        "nos fuimos antes de que empezara a llover",
+        "nos marchamos antes de que empezara a llover",
+        "salimos antes de que empezara a llover",
+        "nos fuimos antes de que comenzara a llover",
+        "nos fuimos antes de que se pusiera a llover",
+        "nos marchamos antes de que se pusiera a llover",
+        "nos fuimos antes de que lloviera"
+      ],
+      "forms": [
+        "empezara",
+        "comenzara",
+        "pusiera",
+        "lloviera"
+      ],
+      "hints": [
+        {
+          "word": "started",
+          "es": "empezar"
+        }
+      ],
+      "focus": "antes de que + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t025",
+      "en": "I'd prefer you not to tell anyone.",
+      "answers": [
+        "preferiría que no se lo dijeras a nadie",
+        "preferiría que no se lo contaras a nadie",
+        "preferiría que no dijeras nada a nadie",
+        "preferiría que no se lo dijera a nadie",
+        "preferiría que no se lo dijerais a nadie",
+        "preferiría que no se lo contarais a nadie",
+        "preferiría que no se lo dijeran a nadie"
+      ],
+      "forms": [
+        "dijeras",
+        "contaras",
+        "dijera",
+        "dijerais",
+        "contarais",
+        "dijeran"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        }
+      ],
+      "focus": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t026",
+      "en": "Everyone knew that it was a lie.",
+      "answers": [
+        "todos sabían que era mentira",
+        "todo el mundo sabía que era mentira",
+        "todos sabían que era una mentira",
+        "todo el mundo sabía que era una mentira"
+      ],
+      "forms": [
+        "era"
+      ],
+      "hints": [
+        {
+          "word": "lie",
+          "es": "la mentira"
+        }
+      ],
+      "focus": "saber que + indicativo"
+    },
+    {
+      "id": "imperfecto-t027",
+      "en": "The doctor advised me to rest.",
+      "answers": [
+        "el médico me aconsejó que descansara",
+        "la médica me aconsejó que descansara",
+        "el médico me recomendó que descansara",
+        "la médica me recomendó que descansara",
+        "la doctora me aconsejó que descansara",
+        "el doctor me aconsejó que descansara"
+      ],
+      "forms": [
+        "descansara"
+      ],
+      "hints": [
+        {
+          "word": "rest",
+          "es": "descansar"
+        }
+      ],
+      "focus": "consejo en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t028",
+      "en": "It was a pity you couldn't come.",
+      "answers": [
+        "fue una pena que no pudieras venir",
+        "fue una pena que no pudiera venir",
+        "fue una pena que no pudierais venir",
+        "fue una pena que no pudieran venir",
+        "fue una lástima que no pudieras venir",
+        "es una pena que no pudieras venir",
+        "qué pena que no pudieras venir"
+      ],
+      "forms": [
+        "pudieras",
+        "pudiera",
+        "pudierais",
+        "pudieran"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "valoración en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t029",
+      "en": "Tell him to call me.",
+      "answers": [
+        "dile que me llame",
+        "dígale que me llame",
+        "decidle que me llame",
+        "díganle que me llame"
+      ],
+      "forms": [
+        "llame"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "imperativo: presente de subjuntivo"
+    },
+    {
+      "id": "imperfecto-t030",
+      "en": "We needed someone who could drive.",
+      "answers": [
+        "necesitábamos a alguien que supiera conducir",
+        "necesitábamos a alguien que pudiera conducir",
+        "necesitábamos alguien que supiera conducir",
+        "necesitábamos alguien que pudiera conducir"
+      ],
+      "forms": [
+        "supiera",
+        "pudiera"
+      ],
+      "hints": [
+        {
+          "word": "drive",
+          "es": "conducir"
+        }
+      ],
+      "focus": "antecedente desconocido en pasado + imperfecto de subjuntivo"
+    }
+  ],
+  "video": {
+    "src": "video/imperfecto.mp4",
+    "captions": "video/imperfecto.vtt",
+    "poster": "video/imperfecto-poster.png"
+  }
+}
