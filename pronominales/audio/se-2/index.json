@@ -1,0 +1,362 @@
+{
+  "se-2-001": {
+    "text": "En Valencia se come mucho arroz.",
+    "speaker": "nestor"
+  },
+  "se-2-002": {
+    "text": "¿Cómo se dice «thank you» en español?",
+    "speaker": "sirio"
+  },
+  "se-2-003": {
+    "text": "Desde mi casa se tarda media hora en llegar al centro.",
+    "speaker": "diana"
+  },
+  "se-2-004": {
+    "text": "Ayer se detuvo a tres sospechosos del robo.",
+    "speaker": "aquila"
+  },
+  "se-2-005": {
+    "text": "En verano uno se acuesta más tarde.",
+    "speaker": "nestor"
+  },
+  "se-2-006": {
+    "text": "En esta ciudad se ve a mucha gente en bicicleta.",
+    "speaker": "javier"
+  },
+  "se-2-007": {
+    "text": "Se dice que el ministro va a dimitir.",
+    "speaker": "celeste"
+  },
+  "se-2-008": {
+    "text": "Las invitaciones se enviaron la semana pasada.",
+    "speaker": "sirio"
+  },
+  "se-2-009": {
+    "text": "Se sospecha que el incendio fue provocado.",
+    "speaker": "alvaro"
+  },
+  "se-2-010": {
+    "text": "Para el próximo curso se ha contratado a dos profesores nuevos.",
+    "speaker": "carina"
+  },
+  "se-2-011": {
+    "text": "Se vende piso de tres habitaciones con terraza.",
+    "speaker": "diana"
+  },
+  "se-2-012": {
+    "text": "Perdone, ¿por dónde se va a la estación?",
+    "speaker": "sirio"
+  },
+  "se-2-013": {
+    "text": "Desde mi habitación se oyen los coches de la autopista.",
+    "speaker": "celeste"
+  },
+  "se-2-014": {
+    "text": "En esta oficina se trabaja muchísimo.",
+    "speaker": "javier"
+  },
+  "se-2-015": {
+    "text": "Ya se han publicado los resultados del examen.",
+    "speaker": "estrella"
+  },
+  "se-2-016": {
+    "text": "En verano, en esta terraza se está de maravilla.",
+    "speaker": "carina"
+  },
+  "se-2-017": {
+    "text": "Se prohíbe la entrada a menores de dieciocho años.",
+    "speaker": "diana"
+  },
+  "se-2-018": {
+    "text": "La semana pasada se entrevistó a todos los candidatos.",
+    "speaker": "alvaro"
+  },
+  "se-2-019": {
+    "text": "En este bar se sirven los mejores churros de Madrid.",
+    "speaker": "nestor"
+  },
+  "se-2-020": {
+    "text": "Este año se han construido más de mil viviendas nuevas.",
+    "speaker": "aquila"
+  },
+  "se-2-021": {
+    "text": "La policía no sabe quién fue: se busca a los responsables del accidente.",
+    "speaker": "nestor"
+  },
+  "se-2-022": {
+    "text": "Al final del curso se premia a los mejores alumnos.",
+    "speaker": "aquila"
+  },
+  "se-2-023": {
+    "text": "«Hola» se escribe con hache.",
+    "speaker": "javier"
+  },
+  "se-2-024": {
+    "text": "En esta ciudad se ven muchas bicicletas.",
+    "speaker": "alvaro"
+  },
+  "se-2-025": {
+    "text": "En este restaurante se come muy bien y no es caro.",
+    "speaker": "selena"
+  },
+  "se-2-026": {
+    "text": "Se alquilan habitaciones para estudiantes.",
+    "speaker": "sirio"
+  },
+  "se-2-027": {
+    "text": "Estas palabras se escriben con tilde.",
+    "speaker": "selena"
+  },
+  "se-2-028": {
+    "text": "En esta biblioteca no se puede hablar en voz alta.",
+    "speaker": "celeste"
+  },
+  "se-2-029": {
+    "text": "Se buscan actores para una película de época.",
+    "speaker": "celeste"
+  },
+  "se-2-030": {
+    "text": "En este pueblo se hablan dos idiomas.",
+    "speaker": "celeste"
+  },
+  "se-2-031": {
+    "text": "Las facturas se deben pagar antes del día cinco.",
+    "speaker": "estrella"
+  },
+  "se-2-032": {
+    "text": "Hoy en día se vive mejor que hace cincuenta años.",
+    "speaker": "javier"
+  },
+  "se-2-033": {
+    "text": "Desde la torre se pueden ver todas las montañas.",
+    "speaker": "javier"
+  },
+  "se-2-034": {
+    "text": "Se necesitan camareros con experiencia.",
+    "speaker": "celeste"
+  },
+  "se-2-035": {
+    "text": "En la reunión de ayer se tomaron varias decisiones importantes.",
+    "speaker": "nestor"
+  },
+  "se-2-036": {
+    "text": "En España se cena muy tarde, a veces a las diez.",
+    "speaker": "javier"
+  },
+  "se-2-037": {
+    "text": "En esta empresa se trata muy bien a los empleados.",
+    "speaker": "aquila"
+  },
+  "se-2-038": {
+    "text": "El año pasado se vendieron más coches eléctricos que nunca.",
+    "speaker": "estrella"
+  },
+  "se-2-039": {
+    "text": "Se invitó a todos los vecinos a la fiesta del barrio.",
+    "speaker": "diana"
+  },
+  "se-2-040": {
+    "text": "En los hospitales se prohíbe fumar.",
+    "speaker": "estrella"
+  },
+  "se-2-041": {
+    "text": "En esta tienda se aceptan tarjetas de crédito.",
+    "speaker": "celeste"
+  },
+  "se-2-042": {
+    "text": "Se necesitan voluntarios para la carrera solidaria.",
+    "speaker": "selena"
+  },
+  "se-2-043": {
+    "text": "Todavía no se sabe cuándo abrirá el nuevo aeropuerto.",
+    "speaker": "estrella"
+  },
+  "se-2-044": {
+    "text": "En la costa se comen muchas sardinas a la plancha.",
+    "speaker": "diana"
+  },
+  "se-2-045": {
+    "text": "En urgencias se atiende a los pacientes por orden de gravedad.",
+    "speaker": "selena"
+  },
+  "se-2-046": {
+    "text": "Con el tiempo, uno se acostumbra a todo.",
+    "speaker": "aquila"
+  },
+  "se-2-047": {
+    "text": "Ya se ha avisado a los padres de los alumnos.",
+    "speaker": "carina"
+  },
+  "se-2-048": {
+    "text": "Se necesita a alguien que hable chino.",
+    "speaker": "diana"
+  },
+  "se-2-049": {
+    "text": "En la tienda de la esquina se arreglan bicicletas.",
+    "speaker": "diana"
+  },
+  "se-2-050": {
+    "text": "Antes se creía que la Tierra era plana.",
+    "speaker": "sirio"
+  },
+  "se-2-t001": {
+    "text": "En esta oficina se trabaja mucho.",
+    "speaker": "sirio"
+  },
+  "se-2-t002": {
+    "text": "Se tarda una hora en llegar.",
+    "speaker": "selena"
+  },
+  "se-2-t003": {
+    "text": "Antes se creía que la tierra era plana.",
+    "speaker": "javier"
+  },
+  "se-2-t004": {
+    "text": "Se aceptan tarjetas de crédito.",
+    "speaker": "estrella"
+  },
+  "se-2-t005": {
+    "text": "Se prohíbe la entrada a menores.",
+    "speaker": "alvaro"
+  },
+  "se-2-t006": {
+    "text": "Ya se ha avisado a los padres.",
+    "speaker": "estrella"
+  },
+  "se-2-t007": {
+    "text": "Se prohíbe fumar.",
+    "speaker": "celeste"
+  },
+  "se-2-t008": {
+    "text": "Se necesitan voluntarios.",
+    "speaker": "celeste"
+  },
+  "se-2-t009": {
+    "text": "Se necesita a alguien que hable chino.",
+    "speaker": "diana"
+  },
+  "se-2-t010": {
+    "text": "Se vendieron más coches eléctricos que nunca.",
+    "speaker": "nestor"
+  },
+  "se-2-t011": {
+    "text": "Las invitaciones se enviaron la semana pasada.",
+    "speaker": "sirio"
+  },
+  "se-2-t012": {
+    "text": "Las facturas se deben pagar antes del viernes.",
+    "speaker": "carina"
+  },
+  "se-2-t013": {
+    "text": "Se invitó a todos los vecinos.",
+    "speaker": "alvaro"
+  },
+  "se-2-t014": {
+    "text": "¿Cómo se dice window en español?",
+    "speaker": "estrella"
+  },
+  "se-2-t015": {
+    "text": "Se dice que va a llover.",
+    "speaker": "alvaro"
+  },
+  "se-2-t016": {
+    "text": "Se tomaron varias decisiones.",
+    "speaker": "diana"
+  },
+  "se-2-t017": {
+    "text": "Se buscan camareros.",
+    "speaker": "diana"
+  },
+  "se-2-t018": {
+    "text": "Se ve a mucha gente en bici.",
+    "speaker": "nestor"
+  },
+  "se-2-t019": {
+    "text": "Se busca a los ladrones.",
+    "speaker": "javier"
+  },
+  "se-2-t020": {
+    "text": "En españa se come tarde.",
+    "speaker": "carina"
+  },
+  "se-2-t021": {
+    "text": "Esta palabra se escribe con tilde.",
+    "speaker": "diana"
+  },
+  "se-2-t022": {
+    "text": "Uno se acostumbra a todo.",
+    "speaker": "nestor"
+  },
+  "se-2-t023": {
+    "text": "Se construyeron muchas casas.",
+    "speaker": "celeste"
+  },
+  "se-2-t024": {
+    "text": "Se atiende a los pacientes por orden de llegada.",
+    "speaker": "selena"
+  },
+  "se-2-t025": {
+    "text": "Se contrató a dos profesores.",
+    "speaker": "sirio"
+  },
+  "se-2-t026": {
+    "text": "En valencia se come mucho arroz.",
+    "speaker": "sirio"
+  },
+  "se-2-t027": {
+    "text": "Todavía no se sabe.",
+    "speaker": "alvaro"
+  },
+  "se-2-t028": {
+    "text": "Se arreglan bicicletas.",
+    "speaker": "nestor"
+  },
+  "se-2-t029": {
+    "text": "Aquí se habla español.",
+    "speaker": "selena"
+  },
+  "se-2-t030": {
+    "text": "¿Cómo se va a la estación?",
+    "speaker": "selena"
+  },
+  "se-2-t031": {
+    "text": "Por la noche se oye el tráfico.",
+    "speaker": "estrella"
+  },
+  "se-2-t032": {
+    "text": "Desde aquí se pueden ver las montañas.",
+    "speaker": "sirio"
+  },
+  "se-2-t033": {
+    "text": "Aquí no se puede aparcar.",
+    "speaker": "celeste"
+  },
+  "se-2-t034": {
+    "text": "Se detuvo a tres sospechosos.",
+    "speaker": "diana"
+  },
+  "se-2-t035": {
+    "text": "Se vende piso.",
+    "speaker": "diana"
+  },
+  "se-2-t036": {
+    "text": "En este país se hablan tres idiomas.",
+    "speaker": "selena"
+  },
+  "se-2-t037": {
+    "text": "En verano uno se acuesta más tarde.",
+    "speaker": "javier"
+  },
+  "se-2-t038": {
+    "text": "Aquí se vive bien.",
+    "speaker": "aquila"
+  },
+  "se-2-t039": {
+    "text": "Se han publicado los resultados.",
+    "speaker": "nestor"
+  },
+  "se-2-t040": {
+    "text": "Se alquilan habitaciones.",
+    "speaker": "celeste"
+  }
+}

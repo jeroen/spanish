@@ -6,6 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 COURSES = {
     "preposiciones": dict(root=ROOT / "preposiciones", title="Preposiciones B1–B2"),
     "subjuntivo": dict(root=ROOT / "subjuntivo", title="Subjuntivo B1–B2"),
+    "pronominales": dict(root=ROOT / "pronominales", title="Verbos pronominales B1–B2"),
 }
 
 

@@ -75,10 +75,12 @@ def plain(s):
 def spoken(s):
     """Text for the voice: no markup, slashes and parentheses become pauses, + and = are read out."""
     s = re.sub(r"\(=[^)]*\)", "", plain(s))  # glosses like "(= sobre)" are only shown, not read
-    s = s.replace("/", ",").replace(" = ", ", ").replace("+", " más ").replace("→", ",")
+    s = s.replace("/", ",").replace(" = ", ", ").replace("+", " más ").replace("→", ",").replace("≈", "como")
     s = re.sub(r"[()]", ",", s)
     s = re.sub(r"(?<!\w)-(?=\w)", "", s)  # word endings such as "-ar" or "-áis" are read without the hyphen
     s = re.sub(r"\s*,[\s,]*", ", ", s)
+    s = re.sub(r",\s*([:;.])", r"\1", s)  # "(≈ estar):" → "como estar:", not "como estar, :"
+    s = re.sub(r"([:;.?!])\s*,\s*", r"\1 ", s)  # "manos. (no: …)" → "manos. no: …"
     return re.sub(r"\s+", " ", s).strip(" ,")
 
 

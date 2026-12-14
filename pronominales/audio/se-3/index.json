@@ -1,0 +1,362 @@
+{
+  "se-3-001": {
+    "text": "Los niños se vieron todas las películas de Harry Potter en un fin de semana.",
+    "speaker": "sirio"
+  },
+  "se-3-002": {
+    "text": "Mañana voy al médico a las nueve.",
+    "speaker": "nestor"
+  },
+  "se-3-003": {
+    "text": "Tienes que tomarte estas pastillas después de cada comida.",
+    "speaker": "diana"
+  },
+  "se-3-004": {
+    "text": "Mi hermano lee muchísimo: unos cincuenta libros al año.",
+    "speaker": "carina"
+  },
+  "se-3-005": {
+    "text": "En el desayuno tomo café con leche.",
+    "speaker": "nestor"
+  },
+  "se-3-006": {
+    "text": "Con el hielo, el coche se salió de la carretera.",
+    "speaker": "aquila"
+  },
+  "se-3-007": {
+    "text": "Estaba agotado: se bebió la cerveza de un trago y se fue a dormir.",
+    "speaker": "carina"
+  },
+  "se-3-008": {
+    "text": "¿te has estudiado ya los diez temas del examen?",
+    "speaker": "diana"
+  },
+  "se-3-009": {
+    "text": "Normalmente salgo de trabajar a las seis.",
+    "speaker": "aquila"
+  },
+  "se-3-010": {
+    "text": "¿ves mucha televisión?",
+    "speaker": "carina"
+  },
+  "se-3-011": {
+    "text": "La película era tan mala que nos salimos del cine a la mitad.",
+    "speaker": "celeste"
+  },
+  "se-3-012": {
+    "text": "¡Cuidado, que te caes!",
+    "speaker": "javier"
+  },
+  "se-3-013": {
+    "text": "Hoy he comido demasiado y me duele la barriga.",
+    "speaker": "alvaro"
+  },
+  "se-3-014": {
+    "text": "Tres personas murieron en el accidente de tráfico.",
+    "speaker": "alvaro"
+  },
+  "se-3-015": {
+    "text": "Mi hijo no come verdura.",
+    "speaker": "sirio"
+  },
+  "se-3-016": {
+    "text": "Me encanta leer novelas de misterio.",
+    "speaker": "sirio"
+  },
+  "se-3-017": {
+    "text": "Antes de los exámenes, los estudiantes estudian mucho.",
+    "speaker": "sirio"
+  },
+  "se-3-018": {
+    "text": "En otoño caen las hojas de los árboles.",
+    "speaker": "carina"
+  },
+  "se-3-019": {
+    "text": "¿te sabes ya la canción entera?",
+    "speaker": "estrella"
+  },
+  "se-3-020": {
+    "text": "Se cree muy listo, pero no sabe nada.",
+    "speaker": "carina"
+  },
+  "se-3-021": {
+    "text": "Los caballos beben agua del río.",
+    "speaker": "celeste"
+  },
+  "se-3-022": {
+    "text": "Esta lavadora gasta muy poca agua.",
+    "speaker": "sirio"
+  },
+  "se-3-023": {
+    "text": "Esta mañana me quedé dormida y llegué tarde al trabajo.",
+    "speaker": "alvaro"
+  },
+  "se-3-024": {
+    "text": "Has trabajado muchísimo: te mereces unas vacaciones.",
+    "speaker": "nestor"
+  },
+  "se-3-025": {
+    "text": "Con su trabajo, mi hermano se ganó el respeto de todos.",
+    "speaker": "alvaro"
+  },
+  "se-3-026": {
+    "text": "Mi abuela aprendió inglés a los setenta años.",
+    "speaker": "nestor"
+  },
+  "se-3-027": {
+    "text": "Mi hermana se ríe de todos mis chistes.",
+    "speaker": "javier"
+  },
+  "se-3-028": {
+    "text": "¡vente a la playa con nosotros este fin de semana!",
+    "speaker": "alvaro"
+  },
+  "se-3-029": {
+    "text": "Mi abuela se murió el año pasado, a los noventa años.",
+    "speaker": "estrella"
+  },
+  "se-3-030": {
+    "text": "Mi padre ya no fuma.",
+    "speaker": "javier"
+  },
+  "se-3-031": {
+    "text": "Mi hija se aprendió el poema de memoria en una tarde.",
+    "speaker": "carina"
+  },
+  "se-3-032": {
+    "text": "Me gusta beber vino tinto con la comida.",
+    "speaker": "carina"
+  },
+  "se-3-033": {
+    "text": "Lo siento, tengo que irme: mi tren sale en diez minutos.",
+    "speaker": "diana"
+  },
+  "se-3-034": {
+    "text": "Mi hijo se cayó de la bici y se rompió un brazo.",
+    "speaker": "estrella"
+  },
+  "se-3-035": {
+    "text": "Me muero de hambre: ¿comemos ya?",
+    "speaker": "nestor"
+  },
+  "se-3-036": {
+    "text": "Antes de cada reunión, siempre me tomo un café en el bar de abajo.",
+    "speaker": "nestor"
+  },
+  "se-3-037": {
+    "text": "¿Qué te pasa? Te veo preocupado.",
+    "speaker": "aquila"
+  },
+  "se-3-038": {
+    "text": "No me creo nada de lo que me dice: siempre miente.",
+    "speaker": "nestor"
+  },
+  "se-3-039": {
+    "text": "Te has pasado con la sal: la sopa está incomible.",
+    "speaker": "sirio"
+  },
+  "se-3-040": {
+    "text": "Por las mañanas solo bebo agua.",
+    "speaker": "nestor"
+  },
+  "se-3-041": {
+    "text": "Mientras hablaba por teléfono, la leche se salió del cazo.",
+    "speaker": "celeste"
+  },
+  "se-3-042": {
+    "text": "Creo que mañana va a llover.",
+    "speaker": "javier"
+  },
+  "se-3-043": {
+    "text": "El perro se comió mi bocadillo cuando no miraba.",
+    "speaker": "diana"
+  },
+  "se-3-044": {
+    "text": "Este fin de semana me he leído la novela entera.",
+    "speaker": "sirio"
+  },
+  "se-3-045": {
+    "text": "Pásate por mi casa cuando quieras.",
+    "speaker": "sirio"
+  },
+  "se-3-046": {
+    "text": "Después de comer, mi abuelo siempre se fuma un puro.",
+    "speaker": "aquila"
+  },
+  "se-3-047": {
+    "text": "Los vegetarianos no comen carne.",
+    "speaker": "aquila"
+  },
+  "se-3-048": {
+    "text": "Mi hermano se gastó todo el sueldo en ropa.",
+    "speaker": "sirio"
+  },
+  "se-3-049": {
+    "text": "¿Ya te vas? ¡Pero si acabas de llegar!",
+    "speaker": "nestor"
+  },
+  "se-3-050": {
+    "text": "Tenía tanta hambre que me comí una pizza entera yo solo.",
+    "speaker": "carina"
+  },
+  "se-3-t001": {
+    "text": "¿Ya te vas?",
+    "speaker": "aquila"
+  },
+  "se-3-t002": {
+    "text": "Te mereces unas vacaciones.",
+    "speaker": "nestor"
+  },
+  "se-3-t003": {
+    "text": "Se tomó una pastilla y se acostó.",
+    "speaker": "selena"
+  },
+  "se-3-t004": {
+    "text": "¿Qué te pasa?",
+    "speaker": "nestor"
+  },
+  "se-3-t005": {
+    "text": "Me muero de hambre.",
+    "speaker": "carina"
+  },
+  "se-3-t006": {
+    "text": "Salgo con mis amigos los viernes.",
+    "speaker": "nestor"
+  },
+  "se-3-t007": {
+    "text": "Creo que va a llover.",
+    "speaker": "estrella"
+  },
+  "se-3-t008": {
+    "text": "Mi hijo no come pescado.",
+    "speaker": "selena"
+  },
+  "se-3-t009": {
+    "text": "Mi padre ya no fuma.",
+    "speaker": "carina"
+  },
+  "se-3-t010": {
+    "text": "Se gastó todo su dinero.",
+    "speaker": "sirio"
+  },
+  "se-3-t011": {
+    "text": "Nos quedamos hasta el final.",
+    "speaker": "aquila"
+  },
+  "se-3-t012": {
+    "text": "Pásate por mi casa.",
+    "speaker": "alvaro"
+  },
+  "se-3-t013": {
+    "text": "¿Nos tomamos un café?",
+    "speaker": "alvaro"
+  },
+  "se-3-t014": {
+    "text": "¡Vente con nosotros!",
+    "speaker": "aquila"
+  },
+  "se-3-t015": {
+    "text": "Me vi toda la serie en un fin de semana.",
+    "speaker": "alvaro"
+  },
+  "se-3-t016": {
+    "text": "Se ríe de todo.",
+    "speaker": "javier"
+  },
+  "se-3-t017": {
+    "text": "No me lo creo.",
+    "speaker": "javier"
+  },
+  "se-3-t018": {
+    "text": "Se comieron todas las galletas.",
+    "speaker": "selena"
+  },
+  "se-3-t019": {
+    "text": "Me voy a la cama.",
+    "speaker": "nestor"
+  },
+  "se-3-t020": {
+    "text": "Te has pasado con la sal.",
+    "speaker": "alvaro"
+  },
+  "se-3-t021": {
+    "text": "Me comí toda la pizza.",
+    "speaker": "sirio"
+  },
+  "se-3-t022": {
+    "text": "Las hojas caen en otoño.",
+    "speaker": "selena"
+  },
+  "se-3-t023": {
+    "text": "El coche se salió de la carretera.",
+    "speaker": "estrella"
+  },
+  "se-3-t024": {
+    "text": "¡Cuidado que te caes!",
+    "speaker": "diana"
+  },
+  "se-3-t025": {
+    "text": "Se quedó dormida en clase.",
+    "speaker": "alvaro"
+  },
+  "se-3-t026": {
+    "text": "¿Te aprendiste el vocabulario?",
+    "speaker": "javier"
+  },
+  "se-3-t027": {
+    "text": "La leche se salió.",
+    "speaker": "aquila"
+  },
+  "se-3-t028": {
+    "text": "Me fumo un puro después de cenar.",
+    "speaker": "aquila"
+  },
+  "se-3-t029": {
+    "text": "Me gusta beber vino tinto.",
+    "speaker": "sirio"
+  },
+  "se-3-t030": {
+    "text": "Se cayó de la bici.",
+    "speaker": "nestor"
+  },
+  "se-3-t031": {
+    "text": "Nos salimos del cine a la mitad.",
+    "speaker": "diana"
+  },
+  "se-3-t032": {
+    "text": "Se sabe la canción de memoria.",
+    "speaker": "alvaro"
+  },
+  "se-3-t033": {
+    "text": "Me leí el libro en dos días.",
+    "speaker": "celeste"
+  },
+  "se-3-t034": {
+    "text": "Se bebió la cerveza de un trago.",
+    "speaker": "celeste"
+  },
+  "se-3-t035": {
+    "text": "¿Ya has comido?",
+    "speaker": "carina"
+  },
+  "se-3-t036": {
+    "text": "Mi abuelo se murió el año pasado.",
+    "speaker": "sirio"
+  },
+  "se-3-t037": {
+    "text": "Se cree muy listo.",
+    "speaker": "carina"
+  },
+  "se-3-t038": {
+    "text": "Mañana voy al médico.",
+    "speaker": "alvaro"
+  },
+  "se-3-t039": {
+    "text": "Murieron tres personas en el accidente.",
+    "speaker": "sirio"
+  },
+  "se-3-t040": {
+    "text": "Bebo agua.",
+    "speaker": "diana"
+  }
+}

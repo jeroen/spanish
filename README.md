@@ -1,9 +1,10 @@
 # Spanish B1–B2
 
-Practice apps for Spanish, live at https://jeroen.github.io/spanish/. There are two courses, each in its own folder, sharing the same design and code (`app.js`, `app.css`):
+Practice apps for Spanish, live at https://jeroen.github.io/spanish/. There are three courses, each in its own folder, sharing the same design and code (`app.js`, `app.css`):
 
 - **Preposiciones** (`preposiciones/`, https://jeroen.github.io/spanish/preposiciones/), based on https://espanol.lingolia.com/es/gramatica/preposiciones.
 - **Subjuntivo** (`subjuntivo/`, https://jeroen.github.io/spanish/subjuntivo/), based on https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo. In *Completar* you conjugate the verb given in brackets. In *Traducir* you choose the connector (dudo que, para que, sin que…) yourself and decide between indicative, subjunctive and infinitive. When a translation is wrong, the app tells you whether the verb looks right.
+- **Verbos pronominales** (`pronominales/`, https://jeroen.github.io/spanish/pronominales/): verbos de cambio (ponerse, quedarse, hacerse, volverse, convertirse en, llegar a ser), verbs with and without se, and the values of se (reflexive, reciprocal, causative, middle, accidental, impersonal, pasiva refleja, emphatic). In *Completar* you type the verb with its pronouns (*se puso*, *se le cayó*).
 
 ## Run
 
@@ -11,7 +12,7 @@ Practice apps for Spanish, live at https://jeroen.github.io/spanish/. There are 
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000/preposiciones/ or http://localhost:8000/subjuntivo/. A server is needed because browsers block `fetch` on `file://`.
+Then open http://localhost:8000/preposiciones/, http://localhost:8000/subjuntivo/ or http://localhost:8000/pronominales/. A server is needed because browsers block `fetch` on `file://`.
 
 ## Use
 

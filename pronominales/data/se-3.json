@@ -1,0 +1,1499 @@
+{
+  "id": "se-3",
+  "title": "Valores de se III: el se enfático",
+  "description": "Me comí una pizza, me voy a casa, me salí del cine: cuándo se añade énfasis, cuándo no se puede y cuándo cambia el matiz.",
+  "source": "https://spanish.kwiziq.com/revision/grammar/se-aspectual",
+  "gapHelp": "Elige la forma con o sin se y conjúgala. A veces las dos son correctas: entonces se acepta cualquiera y la explicación dice qué aporta se.",
+  "rules": [
+    {
+      "title": "Qué aporta el se enfático",
+      "intro": "Con algunos verbos se añade me, te, se, nos u os sin cambiar el significado básico. El pronombre concuerda con el sujeto y subraya que la acción se hace entera, con ganas o con implicación personal. Es opcional: la frase sin pronombre también es correcta. La gramática lo llama dativo aspectual.",
+      "items": [
+        {
+          "rule": "**comerse**, **beberse**, **tomarse**: consumir algo entero",
+          "examples": [
+            "**Me comí** una pizza entera.",
+            "**Se tomó** un café y se fue."
+          ]
+        },
+        {
+          "rule": "**leerse**, **verse**, **estudiarse**, **aprenderse**, **saberse**: de principio a fin, o de memoria",
+          "examples": [
+            "**Me leí** el libro en un fin de semana.",
+            "**Se sabe** la lección de memoria."
+          ]
+        },
+        {
+          "rule": "**fumarse**, **gastarse**, **ganarse**, **merecerse**",
+          "examples": [
+            "**Se gastó** todo el sueldo en ropa.",
+            "**Te mereces** unas vacaciones."
+          ]
+        },
+        {
+          "rule": "es muy frecuente en la lengua hablada; en textos formales se usa menos",
+          "examples": [
+            "(Me) tomo un café. / (Me) comí una pizza."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "La regla del objeto delimitado",
+      "intro": "El se enfático necesita un objeto concreto y delimitado: con artículo, número, posesivo o demostrativo, o con todo, entero, de un trago. Con un objeto genérico, sin artículo, o sin objeto, no se usa.",
+      "items": [
+        {
+          "rule": "objeto delimitado: con o sin se",
+          "examples": [
+            "**Me comí** la pizza. / **Me comí** dos manzanas."
+          ]
+        },
+        {
+          "rule": "objeto genérico: solo sin se",
+          "examples": [
+            "Comí pizza. (no: me comí pizza)",
+            "Por las mañanas bebo agua."
+          ]
+        },
+        {
+          "rule": "sin objeto: solo sin se",
+          "examples": [
+            "Ya he comido. (no: ya me he comido)"
+          ]
+        },
+        {
+          "rule": "todo, entero y de un trago refuerzan la idea de acción completa",
+          "examples": [
+            "**Se bebió** la cerveza de un trago."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos de movimiento y de estado",
+      "intro": "Con algunos verbos intransitivos, se cambia el punto de vista: subraya el lugar que se deja, el comienzo de algo o una implicación personal. Aquí la diferencia sí importa.",
+      "items": [
+        {
+          "rule": "**ir** / **irse**: con irse importa el lugar que se deja",
+          "examples": [
+            "Mañana voy al médico. / Es tarde, **me voy** a casa."
+          ]
+        },
+        {
+          "rule": "**salir** / **salirse**: salirse es abandonar algo antes de tiempo, o salir de un límite o de un recipiente",
+          "examples": [
+            "Salgo de trabajar a las seis. / **Me salí** del cine a la mitad.",
+            "El coche **se salió** de la carretera."
+          ]
+        },
+        {
+          "rule": "**venir** / **venirse**: venirse implica dejar otro lugar para acompañar a alguien",
+          "examples": [
+            "¡**Vente** a la playa con nosotros!"
+          ]
+        },
+        {
+          "rule": "**morir** / **morirse**: morirse es más personal y coloquial; en accidentes y muertes violentas, solo morir",
+          "examples": [
+            "Mi abuela **se murió** el año pasado. / Murieron tres personas en el accidente.",
+            "**Me muero** de hambre."
+          ]
+        },
+        {
+          "rule": "**caer** / **caerse**: caerse es perder el equilibrio o soltarse",
+          "examples": [
+            "La lluvia cae. / **Me caí** por la escalera."
+          ]
+        },
+        {
+          "rule": "**pasar** / **pasarse**: pasarse es excederse; pasarse por, visitar un momento",
+          "examples": [
+            "**Te has pasado** con la sal.",
+            "**Pásate** por casa mañana."
+          ]
+        },
+        {
+          "rule": "**creer** / **creerse**: creerse es aceptar algo como cierto, o considerarse algo; creer que, opinar",
+          "examples": [
+            "No **me creo** nada de lo que dice.",
+            "**Se cree** muy listo. / Creo que va a llover."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "se-3-001",
+      "sentence": "Los niños ___ todas las películas de Harry Potter en un fin de semana.",
+      "hint": "ver/verse",
+      "answers": [
+        "se vieron",
+        "se han visto",
+        "vieron",
+        "han visto"
+      ],
+      "explanation": "las dos son correctas; todas: acción completa",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-002",
+      "sentence": "Mañana ___ al médico a las nueve.",
+      "hint": "ir/irse",
+      "answers": [
+        "voy"
+      ],
+      "explanation": "ir: importa el destino",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-003",
+      "sentence": "Tienes que ___ estas pastillas después de cada comida.",
+      "hint": "tomar/tomarse",
+      "answers": [
+        "tomarte",
+        "tomar"
+      ],
+      "explanation": "las dos son correctas; estas pastillas: objeto delimitado",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-004",
+      "sentence": "Mi hermano ___ muchísimo: unos cincuenta libros al año.",
+      "hint": "leer/leerse",
+      "answers": [
+        "lee"
+      ],
+      "explanation": "sin objeto concreto: sin se",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-005",
+      "sentence": "En el desayuno ___ café con leche.",
+      "hint": "tomar/tomarse",
+      "answers": [
+        "tomo"
+      ],
+      "explanation": "café, sin artículo: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-006",
+      "sentence": "Con el hielo, el coche ___ de la carretera.",
+      "hint": "salir/salirse",
+      "answers": [
+        "se salió"
+      ],
+      "explanation": "salirse: salir de un límite",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-007",
+      "sentence": "Estaba agotado: ___ la cerveza de un trago y se fue a dormir.",
+      "hint": "beber/beberse",
+      "answers": [
+        "se bebió",
+        "bebió"
+      ],
+      "explanation": "las dos son correctas; de un trago: acción completa",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-008",
+      "sentence": "¿___ ya los diez temas del examen?",
+      "hint": "estudiar/estudiarse",
+      "answers": [
+        "te has estudiado",
+        "has estudiado",
+        "os habéis estudiado",
+        "habéis estudiado"
+      ],
+      "explanation": "las dos son correctas; se: todos los temas, de principio a fin",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-009",
+      "sentence": "Normalmente ___ de trabajar a las seis.",
+      "hint": "salir/salirse",
+      "answers": [
+        "salgo"
+      ],
+      "explanation": "salir: acción normal, sin se",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-010",
+      "sentence": "¿___ mucha televisión?",
+      "hint": "ver/verse",
+      "answers": [
+        "ves",
+        "ve",
+        "veis",
+        "ven"
+      ],
+      "explanation": "mucha televisión: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-011",
+      "sentence": "La película era tan mala que ___ del cine a la mitad.",
+      "hint": "salir/salirse",
+      "answers": [
+        "nos salimos",
+        "me salí"
+      ],
+      "explanation": "salirse: abandonar antes de tiempo",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-012",
+      "sentence": "¡Cuidado, que ___!",
+      "hint": "caer/caerse",
+      "answers": [
+        "te caes",
+        "te vas a caer",
+        "se cae",
+        "se va a caer"
+      ],
+      "explanation": "caerse: perder el equilibrio",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-013",
+      "sentence": "Hoy ___ demasiado y me duele la barriga.",
+      "hint": "comer/comerse",
+      "answers": [
+        "he comido",
+        "comí"
+      ],
+      "explanation": "sin objeto: sin se",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-014",
+      "sentence": "Tres personas ___ en el accidente de tráfico.",
+      "hint": "morir/morirse",
+      "answers": [
+        "murieron"
+      ],
+      "explanation": "muerte en un accidente: solo morir",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-015",
+      "sentence": "Mi hijo no ___ verdura.",
+      "hint": "comer/comerse",
+      "answers": [
+        "come"
+      ],
+      "explanation": "verdura, sin artículo: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-016",
+      "sentence": "Me encanta ___ novelas de misterio.",
+      "hint": "leer/leerse",
+      "answers": [
+        "leer"
+      ],
+      "explanation": "novelas en general: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-017",
+      "sentence": "Antes de los exámenes, los estudiantes ___ mucho.",
+      "hint": "estudiar/estudiarse",
+      "answers": [
+        "estudian"
+      ],
+      "explanation": "sin objeto: sin se",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-018",
+      "sentence": "En otoño ___ las hojas de los árboles.",
+      "hint": "caer/caerse",
+      "answers": [
+        "caen",
+        "se caen"
+      ],
+      "explanation": "las dos son correctas; caerse: se sueltan del árbol",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-019",
+      "sentence": "¿___ ya la canción entera?",
+      "hint": "saber/saberse",
+      "answers": [
+        "te sabes",
+        "sabes"
+      ],
+      "explanation": "las dos son correctas; saberse algo: de memoria",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-020",
+      "sentence": "___ muy listo, pero no sabe nada.",
+      "hint": "creer/creerse",
+      "answers": [
+        "se cree"
+      ],
+      "explanation": "creerse algo: considerarse",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-021",
+      "sentence": "Los caballos ___ agua del río.",
+      "hint": "beber/beberse",
+      "answers": [
+        "beben"
+      ],
+      "explanation": "agua, sin artículo: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-022",
+      "sentence": "Esta lavadora ___ muy poca agua.",
+      "hint": "gastar/gastarse",
+      "answers": [
+        "gasta"
+      ],
+      "explanation": "consumir en general: sin se",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-023",
+      "sentence": "Esta mañana ___ dormida y llegué tarde al trabajo.",
+      "hint": "quedar/quedarse",
+      "answers": [
+        "me quedé"
+      ],
+      "explanation": "quedarse dormido: dormirse sin querer",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-024",
+      "sentence": "Has trabajado muchísimo: ___ unas vacaciones.",
+      "hint": "merecer/merecerse",
+      "answers": [
+        "te mereces",
+        "mereces"
+      ],
+      "explanation": "las dos son correctas; se: implicación personal",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-025",
+      "sentence": "Con su trabajo, mi hermano ___ el respeto de todos.",
+      "hint": "ganar/ganarse",
+      "answers": [
+        "se ganó",
+        "se ha ganado",
+        "ganó",
+        "ha ganado"
+      ],
+      "explanation": "las dos son correctas; ganarse algo con esfuerzo",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-026",
+      "sentence": "Mi abuela ___ inglés a los setenta años.",
+      "hint": "aprender/aprenderse",
+      "answers": [
+        "aprendió"
+      ],
+      "explanation": "aprender un idioma: no se aprende de memoria",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-027",
+      "sentence": "Mi hermana ___ de todos mis chistes.",
+      "hint": "reír/reírse",
+      "answers": [
+        "se ríe"
+      ],
+      "explanation": "reírse de algo o alguien",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-028",
+      "sentence": "¡___ a la playa con nosotros este fin de semana!",
+      "hint": "venir/venirse",
+      "answers": [
+        "vente",
+        "véngase",
+        "veníos",
+        "vénganse"
+      ],
+      "explanation": "venirse: dejar otro lugar para acompañarnos",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-029",
+      "sentence": "Mi abuela ___ el año pasado, a los noventa años.",
+      "hint": "morir/morirse",
+      "answers": [
+        "se murió",
+        "murió"
+      ],
+      "explanation": "las dos son correctas; morirse, más personal",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-030",
+      "sentence": "Mi padre ya no ___.",
+      "hint": "fumar/fumarse",
+      "answers": [
+        "fuma"
+      ],
+      "explanation": "sin objeto: sin se",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-031",
+      "sentence": "Mi hija ___ el poema de memoria en una tarde.",
+      "hint": "aprender/aprenderse",
+      "answers": [
+        "se aprendió",
+        "aprendió"
+      ],
+      "explanation": "las dos son correctas; aprenderse algo de memoria",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-032",
+      "sentence": "Me gusta ___ vino tinto con la comida.",
+      "hint": "beber/beberse",
+      "answers": [
+        "beber"
+      ],
+      "explanation": "vino en general: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-033",
+      "sentence": "Lo siento, tengo que ___: mi tren sale en diez minutos.",
+      "hint": "ir/irse",
+      "answers": [
+        "irme"
+      ],
+      "explanation": "irse: importa el lugar que dejo",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-034",
+      "sentence": "Mi hijo ___ de la bici y se rompió un brazo.",
+      "hint": "caer/caerse",
+      "answers": [
+        "se cayó"
+      ],
+      "explanation": "caerse: perder el equilibrio",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-035",
+      "sentence": "___ de hambre: ¿comemos ya?",
+      "hint": "morir/morirse",
+      "answers": [
+        "me muero"
+      ],
+      "explanation": "morirse de hambre: expresión, siempre con se",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-036",
+      "sentence": "Antes de cada reunión, siempre ___ un café en el bar de abajo.",
+      "hint": "tomar/tomarse",
+      "answers": [
+        "me tomo",
+        "tomo"
+      ],
+      "explanation": "las dos son correctas; se: implicación personal",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-037",
+      "sentence": "¿Qué te ___? Te veo preocupado.",
+      "hint": "pasar/pasarse",
+      "answers": [
+        "pasa"
+      ],
+      "explanation": "pasar: ocurrir, sin se",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-038",
+      "sentence": "No ___ nada de lo que me dice: siempre miente.",
+      "hint": "creer/creerse",
+      "answers": [
+        "me creo",
+        "creo"
+      ],
+      "explanation": "las dos son correctas; creerse algo: aceptarlo como cierto",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-039",
+      "sentence": "___ con la sal: la sopa está incomible.",
+      "hint": "pasar/pasarse",
+      "answers": [
+        "te has pasado",
+        "te pasaste",
+        "se ha pasado"
+      ],
+      "explanation": "pasarse: excederse",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-040",
+      "sentence": "Por las mañanas solo ___ agua.",
+      "hint": "beber/beberse",
+      "answers": [
+        "bebo"
+      ],
+      "explanation": "agua, sin artículo: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-041",
+      "sentence": "Mientras hablaba por teléfono, la leche ___ del cazo.",
+      "hint": "salir/salirse",
+      "answers": [
+        "se salió"
+      ],
+      "explanation": "salirse: rebosar de un recipiente",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-042",
+      "sentence": "___ que mañana va a llover.",
+      "hint": "creer/creerse",
+      "answers": [
+        "creo"
+      ],
+      "explanation": "creer que: opinar, sin se",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-043",
+      "sentence": "El perro ___ mi bocadillo cuando no miraba.",
+      "hint": "comer/comerse",
+      "answers": [
+        "se comió",
+        "comió"
+      ],
+      "explanation": "las dos son correctas; mi bocadillo: objeto delimitado",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-044",
+      "sentence": "Este fin de semana ___ la novela entera.",
+      "hint": "leer/leerse",
+      "answers": [
+        "me he leído",
+        "me leí",
+        "he leído",
+        "leí"
+      ],
+      "explanation": "las dos son correctas; se: de principio a fin",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-045",
+      "sentence": "___ por mi casa cuando quieras.",
+      "hint": "pasar/pasarse",
+      "answers": [
+        "pásate",
+        "pásese",
+        "pasaos",
+        "pásense"
+      ],
+      "explanation": "pasarse por: visitar un momento",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-046",
+      "sentence": "Después de comer, mi abuelo siempre ___ un puro.",
+      "hint": "fumar/fumarse",
+      "answers": [
+        "se fuma",
+        "fuma"
+      ],
+      "explanation": "las dos son correctas; un puro: objeto delimitado",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-047",
+      "sentence": "Los vegetarianos no ___ carne.",
+      "hint": "comer/comerse",
+      "answers": [
+        "comen"
+      ],
+      "explanation": "carne, sin artículo: objeto genérico",
+      "verb": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-048",
+      "sentence": "Mi hermano ___ todo el sueldo en ropa.",
+      "hint": "gastar/gastarse",
+      "answers": [
+        "se gastó",
+        "se ha gastado",
+        "gastó",
+        "ha gastado"
+      ],
+      "explanation": "las dos son correctas; todo el sueldo: acción completa",
+      "verb": "se enfático"
+    },
+    {
+      "id": "se-3-049",
+      "sentence": "¿Ya ___? ¡Pero si acabas de llegar!",
+      "hint": "ir/irse",
+      "answers": [
+        "te vas",
+        "se va",
+        "os vais"
+      ],
+      "explanation": "irse: marcharse",
+      "verb": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-050",
+      "sentence": "Tenía tanta hambre que ___ una pizza entera yo solo.",
+      "hint": "comer/comerse",
+      "answers": [
+        "me comí",
+        "comí"
+      ],
+      "explanation": "las dos son correctas; se subraya que la comió entera",
+      "verb": "se enfático"
+    }
+  ],
+  "translations": [
+    {
+      "id": "se-3-t001",
+      "en": "Are you leaving already?",
+      "answers": [
+        "ya te vas",
+        "te vas ya",
+        "ya se va",
+        "se va ya",
+        "ya os vais",
+        "os vais ya"
+      ],
+      "key": [
+        "va",
+        "vai"
+      ],
+      "hints": [
+        {
+          "word": "leaving",
+          "es": "ir / irse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t002",
+      "en": "You deserve a holiday.",
+      "answers": [
+        "te mereces unas vacaciones",
+        "mereces unas vacaciones",
+        "se merece unas vacaciones",
+        "merece unas vacaciones",
+        "os merecéis unas vacaciones",
+        "merecéis unas vacaciones"
+      ],
+      "key": [
+        "merec"
+      ],
+      "hints": [
+        {
+          "word": "deserve",
+          "es": "merecer / merecerse"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t003",
+      "en": "She took a pill and went to bed.",
+      "answers": [
+        "se tomó una pastilla y se acostó",
+        "se tomó una pastilla y se fue a la cama",
+        "tomó una pastilla y se acostó",
+        "tomó una pastilla y se fue a la cama"
+      ],
+      "key": [
+        "tom"
+      ],
+      "hints": [
+        {
+          "word": "took",
+          "es": "tomar / tomarse"
+        },
+        {
+          "word": "pill",
+          "es": "la pastilla"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t004",
+      "en": "What's wrong with you?",
+      "answers": [
+        "qué te pasa",
+        "qué le pasa",
+        "qué os pasa"
+      ],
+      "key": [
+        "pas"
+      ],
+      "hints": [
+        {
+          "word": "What's wrong",
+          "es": "pasar / pasarse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t005",
+      "en": "I'm starving.",
+      "answers": [
+        "me muero de hambre",
+        "me estoy muriendo de hambre"
+      ],
+      "key": [
+        "mue",
+        "mur"
+      ],
+      "hints": [
+        {
+          "word": "starving",
+          "es": "morir / morirse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t006",
+      "en": "I go out with my friends on Fridays.",
+      "answers": [
+        "salgo con mis amigos los viernes",
+        "salgo con mis amigas los viernes",
+        "los viernes salgo con mis amigos",
+        "los viernes salgo con mis amigas"
+      ],
+      "key": [
+        "salg"
+      ],
+      "hints": [
+        {
+          "word": "go out",
+          "es": "salir / salirse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t007",
+      "en": "I think it will rain.",
+      "answers": [
+        "creo que va a llover",
+        "creo que lloverá"
+      ],
+      "key": [
+        "cre"
+      ],
+      "hints": [
+        {
+          "word": "think",
+          "es": "creer / creerse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t008",
+      "en": "My son doesn't eat fish.",
+      "answers": [
+        "mi hijo no come pescado"
+      ],
+      "key": [
+        "com"
+      ],
+      "hints": [
+        {
+          "word": "eat",
+          "es": "comer / comerse"
+        }
+      ],
+      "focus": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-t009",
+      "en": "My father doesn't smoke any more.",
+      "answers": [
+        "mi padre ya no fuma"
+      ],
+      "key": [
+        "fum"
+      ],
+      "hints": [
+        {
+          "word": "smoke",
+          "es": "fumar / fumarse"
+        }
+      ],
+      "focus": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-t010",
+      "en": "He spent all his money.",
+      "answers": [
+        "se gastó todo su dinero",
+        "se gastó todo el dinero",
+        "se ha gastado todo su dinero",
+        "se ha gastado todo el dinero",
+        "gastó todo su dinero",
+        "gastó todo el dinero",
+        "ha gastado todo su dinero",
+        "ha gastado todo el dinero"
+      ],
+      "key": [
+        "gast"
+      ],
+      "hints": [
+        {
+          "word": "spent",
+          "es": "gastar / gastarse"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t011",
+      "en": "We stayed until the end.",
+      "answers": [
+        "nos quedamos hasta el final",
+        "nos hemos quedado hasta el final"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "stayed",
+          "es": "quedar / quedarse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t012",
+      "en": "Drop by my house.",
+      "answers": [
+        "pásate por mi casa",
+        "pásese por mi casa",
+        "pasaos por mi casa"
+      ],
+      "key": [
+        "pas"
+      ],
+      "hints": [
+        {
+          "word": "Drop by",
+          "es": "pasar / pasarse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t013",
+      "en": "Shall we have a coffee?",
+      "answers": [
+        "nos tomamos un café",
+        "tomamos un café"
+      ],
+      "key": [
+        "tom"
+      ],
+      "hints": [
+        {
+          "word": "have",
+          "es": "tomar / tomarse"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t014",
+      "en": "Come with us!",
+      "answers": [
+        "vente con nosotros",
+        "vente con nosotras",
+        "venga con nosotros",
+        "venga con nosotras",
+        "veníos con nosotros",
+        "veníos con nosotras",
+        "ven con nosotros",
+        "ven con nosotras"
+      ],
+      "key": [
+        "ven"
+      ],
+      "hints": [
+        {
+          "word": "Come",
+          "es": "venir / venirse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t015",
+      "en": "I watched the whole series in one weekend.",
+      "answers": [
+        "me vi toda la serie en un fin de semana",
+        "me he visto toda la serie en un fin de semana",
+        "vi toda la serie en un fin de semana",
+        "he visto toda la serie en un fin de semana"
+      ],
+      "key": [
+        "vi",
+        "vist"
+      ],
+      "hints": [
+        {
+          "word": "watched",
+          "es": "ver / verse"
+        },
+        {
+          "word": "series",
+          "es": "la serie"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t016",
+      "en": "He laughs at everything.",
+      "answers": [
+        "se ríe de todo"
+      ],
+      "key": [
+        "rí",
+        "ri"
+      ],
+      "hints": [
+        {
+          "word": "laughs",
+          "es": "reír / reírse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t017",
+      "en": "I don't believe it.",
+      "answers": [
+        "no me lo creo",
+        "no lo creo"
+      ],
+      "key": [
+        "cre"
+      ],
+      "hints": [
+        {
+          "word": "believe",
+          "es": "creer / creerse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t018",
+      "en": "They ate all the biscuits.",
+      "answers": [
+        "se comieron todas las galletas",
+        "se han comido todas las galletas",
+        "comieron todas las galletas",
+        "han comido todas las galletas"
+      ],
+      "key": [
+        "com"
+      ],
+      "hints": [
+        {
+          "word": "ate",
+          "es": "comer / comerse"
+        },
+        {
+          "word": "biscuits",
+          "es": "las galletas"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t019",
+      "en": "I'm off to bed.",
+      "answers": [
+        "me voy a la cama",
+        "me voy a dormir",
+        "me voy a acostar",
+        "voy a acostarme"
+      ],
+      "key": [
+        "voy"
+      ],
+      "hints": [
+        {
+          "word": "off",
+          "es": "ir / irse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t020",
+      "en": "You've overdone the salt.",
+      "answers": [
+        "te has pasado con la sal",
+        "te pasaste con la sal",
+        "se ha pasado con la sal"
+      ],
+      "key": [
+        "pas"
+      ],
+      "hints": [
+        {
+          "word": "overdone",
+          "es": "pasar / pasarse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t021",
+      "en": "I ate the whole pizza.",
+      "answers": [
+        "me comí toda la pizza",
+        "me comí la pizza entera",
+        "me he comido toda la pizza",
+        "me he comido la pizza entera",
+        "comí toda la pizza",
+        "comí la pizza entera",
+        "he comido toda la pizza",
+        "he comido la pizza entera"
+      ],
+      "key": [
+        "com"
+      ],
+      "hints": [
+        {
+          "word": "ate",
+          "es": "comer / comerse"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t022",
+      "en": "The leaves fall in autumn.",
+      "answers": [
+        "las hojas caen en otoño",
+        "las hojas se caen en otoño",
+        "en otoño caen las hojas",
+        "en otoño se caen las hojas"
+      ],
+      "key": [
+        "ca"
+      ],
+      "hints": [
+        {
+          "word": "fall",
+          "es": "caer / caerse"
+        },
+        {
+          "word": "leaves",
+          "es": "las hojas"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t023",
+      "en": "The car went off the road.",
+      "answers": [
+        "el coche se salió de la carretera",
+        "el coche se ha salido de la carretera"
+      ],
+      "key": [
+        "sal"
+      ],
+      "hints": [
+        {
+          "word": "went off",
+          "es": "salir / salirse"
+        },
+        {
+          "word": "road",
+          "es": "la carretera"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t024",
+      "en": "Careful, you'll fall!",
+      "answers": [
+        "cuidado que te caes",
+        "cuidado que te vas a caer",
+        "cuidado te caes",
+        "cuidado te vas a caer"
+      ],
+      "key": [
+        "ca"
+      ],
+      "hints": [
+        {
+          "word": "fall",
+          "es": "caer / caerse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t025",
+      "en": "She fell asleep in class.",
+      "answers": [
+        "se quedó dormida en clase",
+        "se ha quedado dormida en clase",
+        "se durmió en clase",
+        "se ha dormido en clase"
+      ],
+      "key": [
+        "qued",
+        "durm",
+        "dorm"
+      ],
+      "hints": [
+        {
+          "word": "fell asleep",
+          "es": "quedarse dormido"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t026",
+      "en": "Did you learn the vocabulary?",
+      "answers": [
+        "te aprendiste el vocabulario",
+        "te has aprendido el vocabulario",
+        "aprendiste el vocabulario",
+        "has aprendido el vocabulario"
+      ],
+      "key": [
+        "aprend"
+      ],
+      "hints": [
+        {
+          "word": "learn",
+          "es": "aprender / aprenderse"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t027",
+      "en": "The milk boiled over.",
+      "answers": [
+        "la leche se salió",
+        "la leche se ha salido",
+        "se salió la leche"
+      ],
+      "key": [
+        "sal"
+      ],
+      "hints": [
+        {
+          "word": "boiled over",
+          "es": "salir / salirse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t028",
+      "en": "I smoke a cigar after dinner.",
+      "answers": [
+        "me fumo un puro después de cenar",
+        "fumo un puro después de cenar",
+        "después de cenar me fumo un puro",
+        "después de cenar fumo un puro"
+      ],
+      "key": [
+        "fum"
+      ],
+      "hints": [
+        {
+          "word": "smoke",
+          "es": "fumar / fumarse"
+        },
+        {
+          "word": "cigar",
+          "es": "el puro"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t029",
+      "en": "I like drinking red wine.",
+      "answers": [
+        "me gusta beber vino tinto",
+        "me gusta tomar vino tinto"
+      ],
+      "key": [
+        "beb",
+        "tom"
+      ],
+      "hints": [
+        {
+          "word": "drinking",
+          "es": "beber / beberse"
+        }
+      ],
+      "focus": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-t030",
+      "en": "She fell off her bike.",
+      "answers": [
+        "se cayó de la bici",
+        "se cayó de la bicicleta",
+        "se ha caído de la bici",
+        "se ha caído de la bicicleta"
+      ],
+      "key": [
+        "ca"
+      ],
+      "hints": [
+        {
+          "word": "fell",
+          "es": "caer / caerse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t031",
+      "en": "We left the cinema halfway through.",
+      "answers": [
+        "nos salimos del cine a la mitad",
+        "nos salimos del cine a mitad de la película",
+        "nos fuimos del cine a la mitad",
+        "nos fuimos del cine a mitad de la película"
+      ],
+      "key": [
+        "sal",
+        "fui"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "salir / salirse"
+        },
+        {
+          "word": "halfway through",
+          "es": "a la mitad"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t032",
+      "en": "She knows the song by heart.",
+      "answers": [
+        "se sabe la canción de memoria",
+        "sabe la canción de memoria"
+      ],
+      "key": [
+        "sab"
+      ],
+      "hints": [
+        {
+          "word": "knows",
+          "es": "saber / saberse"
+        },
+        {
+          "word": "by heart",
+          "es": "de memoria"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t033",
+      "en": "I read the book in two days.",
+      "answers": [
+        "me leí el libro en dos días",
+        "me he leído el libro en dos días",
+        "leí el libro en dos días",
+        "he leído el libro en dos días"
+      ],
+      "key": [
+        "le"
+      ],
+      "hints": [
+        {
+          "word": "read",
+          "es": "leer / leerse"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t034",
+      "en": "He drank the beer in one gulp.",
+      "answers": [
+        "se bebió la cerveza de un trago",
+        "se ha bebido la cerveza de un trago",
+        "bebió la cerveza de un trago"
+      ],
+      "key": [
+        "beb"
+      ],
+      "hints": [
+        {
+          "word": "drank",
+          "es": "beber / beberse"
+        },
+        {
+          "word": "in one gulp",
+          "es": "de un trago"
+        }
+      ],
+      "focus": "se enfático"
+    },
+    {
+      "id": "se-3-t035",
+      "en": "Have you eaten yet?",
+      "answers": [
+        "ya has comido",
+        "has comido ya",
+        "ya ha comido",
+        "ya habéis comido"
+      ],
+      "key": [
+        "com"
+      ],
+      "hints": [
+        {
+          "word": "eaten",
+          "es": "comer / comerse"
+        }
+      ],
+      "focus": "sin se: objeto genérico o sin objeto"
+    },
+    {
+      "id": "se-3-t036",
+      "en": "My grandfather died last year.",
+      "answers": [
+        "mi abuelo se murió el año pasado",
+        "mi abuelo murió el año pasado"
+      ],
+      "key": [
+        "mur"
+      ],
+      "hints": [
+        {
+          "word": "died",
+          "es": "morir / morirse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t037",
+      "en": "He thinks he's very clever.",
+      "answers": [
+        "se cree muy listo",
+        "se cree muy inteligente"
+      ],
+      "key": [
+        "cre"
+      ],
+      "hints": [
+        {
+          "word": "thinks",
+          "es": "creer / creerse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t038",
+      "en": "I'm going to the doctor tomorrow.",
+      "answers": [
+        "mañana voy al médico",
+        "voy al médico mañana"
+      ],
+      "key": [
+        "voy"
+      ],
+      "hints": [
+        {
+          "word": "going",
+          "es": "ir / irse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t039",
+      "en": "Three people died in the accident.",
+      "answers": [
+        "murieron tres personas en el accidente",
+        "tres personas murieron en el accidente",
+        "en el accidente murieron tres personas"
+      ],
+      "key": [
+        "mur"
+      ],
+      "hints": [
+        {
+          "word": "died",
+          "es": "morir / morirse"
+        }
+      ],
+      "focus": "con se cambia el matiz"
+    },
+    {
+      "id": "se-3-t040",
+      "en": "I drink water.",
+      "answers": [
+        "bebo agua"
+      ],
+      "key": [
+        "beb"
+      ],
+      "hints": [
+        {
+          "word": "drink",
+          "es": "beber / beberse"
+        }
+      ],
+      "focus": "sin se: objeto genérico o sin objeto"
+    }
+  ],
+  "video": {
+    "src": "video/se-3.mp4",
+    "captions": "video/se-3.vtt",
+    "poster": "video/se-3-poster.png"
+  }
+}

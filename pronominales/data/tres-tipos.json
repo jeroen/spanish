@@ -1,0 +1,1595 @@
+{
+  "id": "tres-tipos",
+  "title": "¿Con o sin se? Tres tipos de verbos",
+  "description": "Verbos que significan lo mismo con y sin se, verbos que cambian de significado y verbos que solo existen con se.",
+  "source": "https://espanol.lingolia.com/es/gramatica/verbos/verbos-reflexivos",
+  "gapHelp": "Elige entre la forma con o sin se y conjúgala, con el pronombre si hace falta (por ejemplo, «me dormí» o «duermen»).",
+  "rules": [
+    {
+      "title": "Tipo 1: el mismo significado, cambia el objeto",
+      "intro": "Con se, la acción recae sobre el propio sujeto; sin se, sobre otra persona o cosa. El verbo significa lo mismo: baño al niño / me baño (yo).",
+      "items": [
+        {
+          "rule": "**bañar** / **bañarse**, **duchar** / **ducharse**, **lavar** / **lavarse**: la higiene",
+          "examples": [
+            "Primero baño a los niños y después **me baño** yo."
+          ]
+        },
+        {
+          "rule": "**vestir** / **vestirse**, **peinar** / **peinarse**, **afeitar** / **afeitarse**, **maquillar** / **maquillarse**",
+          "examples": [
+            "La madre peina a la niña. La niña **se peina** sola."
+          ]
+        },
+        {
+          "rule": "**despertar** / **despertarse**, **acostar** / **acostarse**, **levantar** / **levantarse**, **sentar** / **sentarse**: la rutina y la posición",
+          "examples": [
+            "Despierto a mi hija a las siete, pero yo **me despierto** a las seis."
+          ]
+        },
+        {
+          "rule": "con partes del cuerpo y ropa se usa el artículo, no el posesivo",
+          "examples": [
+            "**Me lavo** las manos. (no: lavo mis manos)"
+          ]
+        },
+        {
+          "rule": "**preocupar** / **preocuparse**, **aburrir** / **aburrirse**, **enfadar** / **enfadarse**, **alegrar** / **alegrarse**: sin se, algo causa la emoción; con se, la persona la siente",
+          "examples": [
+            "Me preocupa tu salud. / **Me preocupo** por tu salud."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tipo 2: con se cambia el significado",
+      "intro": "Estos verbos significan otra cosa con se. Apréndelos como dos verbos distintos; a menudo la forma con se lleva además una preposición fija.",
+      "items": [
+        {
+          "rule": "**ir** / **irse**: ir a un lugar / marcharse de un lugar",
+          "examples": [
+            "Voy al cine. / **Me voy**, que es tarde."
+          ]
+        },
+        {
+          "rule": "**dormir** / **dormirse**: estar dormido / empezar a dormir",
+          "examples": [
+            "Duermo ocho horas. / **Me dormí** en el sofá."
+          ]
+        },
+        {
+          "rule": "**acordar** / **acordarse de**: llegar a un acuerdo / recordar",
+          "examples": [
+            "Acordamos una fecha. / ¿**Te acuerdas** de mí?"
+          ]
+        },
+        {
+          "rule": "**quedar** / **quedarse**: citarse con alguien / permanecer en un lugar",
+          "examples": [
+            "He quedado con Ana. / Hoy **me quedo** en casa."
+          ]
+        },
+        {
+          "rule": "**llevar** / **llevarse**: transportar / tomar algo y marcharse con ello; llevarse bien o mal con alguien",
+          "examples": [
+            "Llevo a los niños al colegio. / **Me llevo** muy bien con mi hermana."
+          ]
+        },
+        {
+          "rule": "**parecer** / **parecerse a**: dar una impresión / ser físicamente parecido",
+          "examples": [
+            "Pareces cansado. / **Te pareces** a tu padre."
+          ]
+        },
+        {
+          "rule": "**llamar** / **llamarse**: llamar a alguien / tener un nombre",
+          "examples": [
+            "Llamo a mi madre. / Mi madre **se llama** Rosa."
+          ]
+        },
+        {
+          "rule": "**encontrar** / **encontrarse**: hallar / sentirse",
+          "examples": [
+            "Encontré las llaves. / Hoy no **me encuentro** bien."
+          ]
+        },
+        {
+          "rule": "**negar** / **negarse a**: decir que algo no es verdad / no querer hacer algo",
+          "examples": [
+            "Negó los hechos. / **Se negó** a firmar."
+          ]
+        },
+        {
+          "rule": "**poner** / **ponerse**: colocar / vestirse con una prenda; cambiar de estado",
+          "examples": [
+            "Pon la mesa. / **Ponte** el abrigo. / **Se puso** nervioso."
+          ]
+        },
+        {
+          "rule": "**volver** / **volverse**: regresar / girarse; cambiar de carácter",
+          "examples": [
+            "Vuelvo a las ocho. / **Se volvió** muy desconfiado."
+          ]
+        },
+        {
+          "rule": "**hacer** / **hacerse**: realizar / llegar a ser",
+          "examples": [
+            "Hago la cena. / **Se hizo** médico."
+          ]
+        },
+        {
+          "rule": "**despedir** / **despedirse de**: echar a alguien del trabajo / decir adiós",
+          "examples": [
+            "Despidieron a veinte empleados. / Se fue sin **despedirse**."
+          ]
+        },
+        {
+          "rule": "**ocupar** / **ocuparse de**: llenar un espacio / encargarse de algo",
+          "examples": [
+            "La mesa ocupa mucho sitio. / ¿Quién **se ocupa** del perro?"
+          ]
+        },
+        {
+          "rule": "**fijar** / **fijarse en**: sujetar o establecer / prestar atención",
+          "examples": [
+            "Fijamos la fecha. / ¿**Te has fijado** en su sombrero?"
+          ]
+        },
+        {
+          "rule": "**probar** / **probarse**: saborear o intentar / ponerse ropa para ver cómo queda",
+          "examples": [
+            "Prueba la sopa. / **Pruébate** estos zapatos."
+          ]
+        },
+        {
+          "rule": "**tratar de** / **tratarse de**: tener como tema (con sujeto) / ser algo (impersonal)",
+          "examples": [
+            "La novela trata de una familia. / **Se trata** de un asunto serio."
+          ]
+        },
+        {
+          "rule": "**dedicar** / **dedicarse a**: ofrecer / tener como profesión",
+          "examples": [
+            "Le dedicó el libro a su madre. / ¿A qué **te dedicas**?"
+          ]
+        },
+        {
+          "rule": "**perder** / **perderse**: dejar de tener / no encontrar el camino",
+          "examples": [
+            "Perdí el móvil. / **Me perdí** en el centro."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tipo 3: verbos que solo existen con se",
+      "intro": "Estos verbos siempre llevan pronombre: sin él no existen o casi no se usan. Muchos llevan una preposición fija.",
+      "items": [
+        {
+          "rule": "**arrepentirse de**: lamentar lo que uno ha hecho",
+          "examples": [
+            "**Me arrepiento** de no haber estudiado más."
+          ]
+        },
+        {
+          "rule": "**quejarse de**: protestar",
+          "examples": [
+            "Siempre **se queja** del tiempo."
+          ]
+        },
+        {
+          "rule": "**atreverse a**: tener valor para hacer algo",
+          "examples": [
+            "No **me atrevo** a decírselo."
+          ]
+        },
+        {
+          "rule": "**enterarse de**: llegar a saber una noticia",
+          "examples": [
+            "¿**Te has enterado** de lo de Juan?"
+          ]
+        },
+        {
+          "rule": "**darse cuenta de**: notar, comprender",
+          "examples": [
+            "**Me di cuenta** de que no tenía el pasaporte."
+          ]
+        },
+        {
+          "rule": "**esforzarse**: hacer un esfuerzo",
+          "examples": [
+            "Si **te esfuerzas** un poco más, aprobarás."
+          ]
+        },
+        {
+          "rule": "**jactarse de**: presumir",
+          "examples": [
+            "**Se jacta** de hablar seis idiomas."
+          ]
+        },
+        {
+          "rule": "**fugarse**, **desmayarse**, **rebelarse**: escaparse, perder el conocimiento, sublevarse",
+          "examples": [
+            "Dos presos **se fugaron** anoche."
+          ]
+        },
+        {
+          "rule": "**abstenerse de**, **adueñarse de**, **percatarse de**: no hacer algo, apropiarse, darse cuenta (registro formal)",
+          "examples": [
+            "Varios diputados **se abstuvieron** en la votación."
+          ]
+        },
+        {
+          "rule": "**antojarse**: tener un capricho; funciona como gustar (se me antoja, se le antoja)",
+          "examples": [
+            "Ahora **se me antoja** un helado."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tres-tipos-001",
+      "sentence": "¿___ de cuando íbamos juntos al colegio?",
+      "hint": "acordar/acordarse",
+      "answers": [
+        "te acuerdas",
+        "se acuerda",
+        "os acordáis",
+        "se acuerdan"
+      ],
+      "explanation": "tipo 2: cambia el significado; acordarse de: recordar",
+      "verb": "acordarse de"
+    },
+    {
+      "id": "tres-tipos-002",
+      "sentence": "Mi vecino siempre ___ del ruido de la calle.",
+      "hint": "quejarse",
+      "answers": [
+        "se queja"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "quejarse de"
+    },
+    {
+      "id": "tres-tipos-003",
+      "sentence": "¿Dónde ___ las llaves? No las encuentro.",
+      "hint": "poner/ponerse",
+      "answers": [
+        "has puesto",
+        "pusiste",
+        "ha puesto",
+        "puso"
+      ],
+      "explanation": "tipo 2: cambia el significado; poner: colocar",
+      "verb": "poner"
+    },
+    {
+      "id": "tres-tipos-004",
+      "sentence": "___, por favor; el doctor le atenderá enseguida.",
+      "hint": "sentar/sentarse",
+      "answers": [
+        "siéntese"
+      ],
+      "explanation": "tipo 1: mismo significado; imperativo de usted: siéntese",
+      "verb": "sentarse"
+    },
+    {
+      "id": "tres-tipos-005",
+      "sentence": "Nunca ___ a decirle la verdad a su jefe.",
+      "hint": "atreverse",
+      "answers": [
+        "se atrevió",
+        "se atreve",
+        "se ha atrevido"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "atreverse a"
+    },
+    {
+      "id": "tres-tipos-006",
+      "sentence": "Las noticias de la guerra me ___ mucho.",
+      "hint": "preocupar/preocuparse",
+      "answers": [
+        "preocupan"
+      ],
+      "explanation": "tipo 1: mismo significado; las noticias causan la emoción: sin se",
+      "verb": "preocupar"
+    },
+    {
+      "id": "tres-tipos-007",
+      "sentence": "Todas las mañanas ___ con agua fría.",
+      "hint": "duchar/ducharse",
+      "answers": [
+        "me ducho"
+      ],
+      "explanation": "tipo 1: mismo significado; me ducho yo mismo",
+      "verb": "ducharse"
+    },
+    {
+      "id": "tres-tipos-008",
+      "sentence": "He ___ con Laura a las seis en la plaza.",
+      "hint": "quedar/quedarse",
+      "answers": [
+        "quedado"
+      ],
+      "explanation": "tipo 2: cambia el significado; quedar con alguien: citarse",
+      "verb": "quedar con"
+    },
+    {
+      "id": "tres-tipos-009",
+      "sentence": "Es muy tarde: ___ a casa.",
+      "hint": "ir/irse",
+      "answers": [
+        "me voy",
+        "nos vamos"
+      ],
+      "explanation": "tipo 2: cambia el significado; irse: marcharse de un lugar",
+      "verb": "irse"
+    },
+    {
+      "id": "tres-tipos-010",
+      "sentence": "A mi hermana siempre ___ algo dulce después de comer.",
+      "hint": "antojarse",
+      "answers": [
+        "se le antoja"
+      ],
+      "explanation": "tipo 3: solo con se; como gustar: se le antoja",
+      "verb": "antojarse"
+    },
+    {
+      "id": "tres-tipos-011",
+      "sentence": "Los bebés ___ muchas horas al día.",
+      "hint": "dormir/dormirse",
+      "answers": [
+        "duermen"
+      ],
+      "explanation": "tipo 2: cambia el significado; dormir: estar dormido",
+      "verb": "dormir"
+    },
+    {
+      "id": "tres-tipos-012",
+      "sentence": "Estoy muy cansada; hoy ___ pronto.",
+      "hint": "acostar/acostarse",
+      "answers": [
+        "me acuesto",
+        "me voy a acostar",
+        "voy a acostarme",
+        "me acostaré"
+      ],
+      "explanation": "tipo 1: mismo significado; me acuesto yo",
+      "verb": "acostarse"
+    },
+    {
+      "id": "tres-tipos-013",
+      "sentence": "No ___ de nada de lo que he hecho.",
+      "hint": "arrepentirse",
+      "answers": [
+        "me arrepiento"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "arrepentirse de"
+    },
+    {
+      "id": "tres-tipos-014",
+      "sentence": "Dos presos ___ de la cárcel anoche.",
+      "hint": "fugarse",
+      "answers": [
+        "se fugaron"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "fugarse"
+    },
+    {
+      "id": "tres-tipos-015",
+      "sentence": "¿Quién ___ de los niños mientras trabajas?",
+      "hint": "ocupar/ocuparse",
+      "answers": [
+        "se ocupa"
+      ],
+      "explanation": "tipo 2: cambia el significado; ocuparse de: encargarse",
+      "verb": "ocuparse de"
+    },
+    {
+      "id": "tres-tipos-016",
+      "sentence": "Varios diputados ___ en la votación.",
+      "hint": "abstenerse",
+      "answers": [
+        "se abstuvieron"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "abstenerse"
+    },
+    {
+      "id": "tres-tipos-017",
+      "sentence": "Hoy ___ cansada. ¿Has dormido mal?",
+      "hint": "parecer/parecerse",
+      "answers": [
+        "pareces"
+      ],
+      "explanation": "tipo 2: cambia el significado; parecer: dar una impresión",
+      "verb": "parecer"
+    },
+    {
+      "id": "tres-tipos-018",
+      "sentence": "Mi nieta ___ Lucía, como su abuela.",
+      "hint": "llamar/llamarse",
+      "answers": [
+        "se llama"
+      ],
+      "explanation": "tipo 2: cambia el significado; llamarse: tener un nombre",
+      "verb": "llamarse"
+    },
+    {
+      "id": "tres-tipos-019",
+      "sentence": "Alguien ___ mi paraguas de la oficina.",
+      "hint": "llevar/llevarse",
+      "answers": [
+        "se ha llevado",
+        "se llevó"
+      ],
+      "explanation": "tipo 2: cambia el significado; llevarse: tomar algo y marcharse con ello",
+      "verb": "llevarse"
+    },
+    {
+      "id": "tres-tipos-020",
+      "sentence": "No ___ por mí, estoy bien.",
+      "hint": "preocupar/preocuparse",
+      "answers": [
+        "te preocupes",
+        "se preocupe",
+        "os preocupéis",
+        "se preocupen"
+      ],
+      "explanation": "tipo 1: mismo significado; la persona siente la emoción",
+      "verb": "preocuparse"
+    },
+    {
+      "id": "tres-tipos-021",
+      "sentence": "Mi hermana y yo ___ muy bien.",
+      "hint": "llevar/llevarse",
+      "answers": [
+        "nos llevamos"
+      ],
+      "explanation": "tipo 2: cambia el significado; llevarse bien: tener buena relación",
+      "verb": "llevarse bien"
+    },
+    {
+      "id": "tres-tipos-022",
+      "sentence": "Siempre ___ de lo bien que habla inglés.",
+      "hint": "jactarse",
+      "answers": [
+        "se jacta"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "jactarse de"
+    },
+    {
+      "id": "tres-tipos-023",
+      "sentence": "___ el abrigo, que hace frío.",
+      "hint": "poner/ponerse",
+      "answers": [
+        "ponte",
+        "póngase",
+        "poneos",
+        "pónganse"
+      ],
+      "explanation": "tipo 2: cambia el significado; ponerse una prenda: vestirse con ella",
+      "verb": "ponerse"
+    },
+    {
+      "id": "tres-tipos-024",
+      "sentence": "El testigo ___ a declarar.",
+      "hint": "negar/negarse",
+      "answers": [
+        "se negó",
+        "se niega",
+        "se ha negado"
+      ],
+      "explanation": "tipo 2: cambia el significado; negarse a: no querer hacer algo",
+      "verb": "negarse a"
+    },
+    {
+      "id": "tres-tipos-025",
+      "sentence": "Si ___ un poco más, aprobarás el examen.",
+      "hint": "esforzarse",
+      "answers": [
+        "te esfuerzas"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "esforzarse"
+    },
+    {
+      "id": "tres-tipos-026",
+      "sentence": "En 1520 los comuneros ___ contra el rey.",
+      "hint": "rebelarse",
+      "answers": [
+        "se rebelaron"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "rebelarse"
+    },
+    {
+      "id": "tres-tipos-027",
+      "sentence": "Anoche ___ a los niños a las nueve y luego vimos una película.",
+      "hint": "acostar/acostarse",
+      "answers": [
+        "acostamos"
+      ],
+      "explanation": "tipo 1: mismo significado; acostar a otros: sin se",
+      "verb": "acostar"
+    },
+    {
+      "id": "tres-tipos-028",
+      "sentence": "Nadie ___ de que faltaba un cuadro en el museo.",
+      "hint": "percatarse",
+      "answers": [
+        "se percató"
+      ],
+      "explanation": "tipo 3: solo con se; solo existe con se; formal",
+      "verb": "percatarse de"
+    },
+    {
+      "id": "tres-tipos-029",
+      "sentence": "Después de dos horas de reunión, ___ una nueva fecha de entrega.",
+      "hint": "acordar/acordarse",
+      "answers": [
+        "acordamos",
+        "acordaron",
+        "hemos acordado",
+        "han acordado"
+      ],
+      "explanation": "tipo 2: cambia el significado; acordar: llegar a un acuerdo",
+      "verb": "acordar"
+    },
+    {
+      "id": "tres-tipos-030",
+      "sentence": "¿A qué ___ tu madre?",
+      "hint": "dedicar/dedicarse",
+      "answers": [
+        "se dedica"
+      ],
+      "explanation": "tipo 2: cambia el significado; dedicarse a: tener como profesión",
+      "verb": "dedicarse a"
+    },
+    {
+      "id": "tres-tipos-031",
+      "sentence": "Primero ___ a los niños y después me baño yo.",
+      "hint": "bañar/bañarse",
+      "answers": [
+        "baño"
+      ],
+      "explanation": "tipo 1: mismo significado; baño a otra persona: sin se",
+      "verb": "bañar"
+    },
+    {
+      "id": "tres-tipos-032",
+      "sentence": "La novela ___ de una familia durante la Guerra Civil.",
+      "hint": "tratar/tratarse",
+      "answers": [
+        "trata"
+      ],
+      "explanation": "tipo 2: cambia el significado; con sujeto (la novela): tratar de",
+      "verb": "tratar de"
+    },
+    {
+      "id": "tres-tipos-033",
+      "sentence": "Al llegar al aeropuerto ___ de que no tenía el pasaporte.",
+      "hint": "darse cuenta",
+      "answers": [
+        "me di cuenta",
+        "se dio cuenta"
+      ],
+      "explanation": "tipo 3: solo con se; en este sentido siempre con se",
+      "verb": "darse cuenta de"
+    },
+    {
+      "id": "tres-tipos-034",
+      "sentence": "Estaba tan cansado que ___ en el cine.",
+      "hint": "dormir/dormirse",
+      "answers": [
+        "me dormí",
+        "se durmió"
+      ],
+      "explanation": "tipo 2: cambia el significado; dormirse: empezar a dormir",
+      "verb": "dormirse"
+    },
+    {
+      "id": "tres-tipos-035",
+      "sentence": "Con el calor, una señora ___ en el metro.",
+      "hint": "desmayarse",
+      "answers": [
+        "se desmayó"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "desmayarse"
+    },
+    {
+      "id": "tres-tipos-036",
+      "sentence": "Por fin ___ las llaves: estaban en el coche.",
+      "hint": "encontrar/encontrarse",
+      "answers": [
+        "encontré",
+        "he encontrado"
+      ],
+      "explanation": "tipo 2: cambia el significado; encontrar: hallar",
+      "verb": "encontrar"
+    },
+    {
+      "id": "tres-tipos-037",
+      "sentence": "El acusado ___ todo ante el juez.",
+      "hint": "negar/negarse",
+      "answers": [
+        "negó",
+        "niega",
+        "ha negado"
+      ],
+      "explanation": "tipo 2: cambia el significado; negar: decir que no es verdad",
+      "verb": "negar"
+    },
+    {
+      "id": "tres-tipos-038",
+      "sentence": "Los sábados ___ tarde, sobre las once.",
+      "hint": "despertar/despertarse",
+      "answers": [
+        "me despierto"
+      ],
+      "explanation": "tipo 1: mismo significado; me despierto yo",
+      "verb": "despertarse"
+    },
+    {
+      "id": "tres-tipos-039",
+      "sentence": "Mi padre ___ cada mañana antes de desayunar.",
+      "hint": "afeitar/afeitarse",
+      "answers": [
+        "se afeita"
+      ],
+      "explanation": "tipo 1: mismo significado; se afeita a sí mismo",
+      "verb": "afeitarse"
+    },
+    {
+      "id": "tres-tipos-040",
+      "sentence": "Los niños siempre ___ en las bodas.",
+      "hint": "aburrir/aburrirse",
+      "answers": [
+        "se aburren"
+      ],
+      "explanation": "tipo 1: mismo significado; los niños sienten el aburrimiento",
+      "verb": "aburrirse"
+    },
+    {
+      "id": "tres-tipos-041",
+      "sentence": "Se fue de la fiesta sin ___ de nadie.",
+      "hint": "despedir/despedirse",
+      "answers": [
+        "despedirse"
+      ],
+      "explanation": "tipo 2: cambia el significado; despedirse: decir adiós",
+      "verb": "despedirse de"
+    },
+    {
+      "id": "tres-tipos-042",
+      "sentence": "Los soldados ___ de la ciudad en pocas horas.",
+      "hint": "adueñarse",
+      "answers": [
+        "se adueñaron"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "adueñarse de"
+    },
+    {
+      "id": "tres-tipos-043",
+      "sentence": "No es ninguna broma: ___ de un asunto muy serio.",
+      "hint": "tratar/tratarse",
+      "answers": [
+        "se trata"
+      ],
+      "explanation": "tipo 2: cambia el significado; sin sujeto, impersonal: se trata de",
+      "verb": "tratarse de"
+    },
+    {
+      "id": "tres-tipos-044",
+      "sentence": "Tu hijo ___ mucho a ti.",
+      "hint": "parecer/parecerse",
+      "answers": [
+        "se parece"
+      ],
+      "explanation": "tipo 2: cambia el significado; parecerse a: ser similar",
+      "verb": "parecerse a"
+    },
+    {
+      "id": "tres-tipos-045",
+      "sentence": "Por favor, ___ mañana a las siete: tengo una entrevista.",
+      "hint": "despertar/despertarse",
+      "answers": [
+        "despiértame",
+        "despiérteme",
+        "me despiertas",
+        "me despierta"
+      ],
+      "explanation": "tipo 1: mismo significado; despertar a otra persona: a mí",
+      "verb": "despertar"
+    },
+    {
+      "id": "tres-tipos-046",
+      "sentence": "¿___ en lo nervioso que estaba Pablo?",
+      "hint": "fijar/fijarse",
+      "answers": [
+        "te fijaste",
+        "te has fijado",
+        "os fijasteis",
+        "se fijó"
+      ],
+      "explanation": "tipo 2: cambia el significado; fijarse en: prestar atención",
+      "verb": "fijarse en"
+    },
+    {
+      "id": "tres-tipos-047",
+      "sentence": "Mi hija ya tiene cinco años y ___ sola.",
+      "hint": "vestir/vestirse",
+      "answers": [
+        "se viste"
+      ],
+      "explanation": "tipo 1: mismo significado; se viste a sí misma",
+      "verb": "vestirse"
+    },
+    {
+      "id": "tres-tipos-048",
+      "sentence": "¡Niños, ___ las manos antes de comer!",
+      "hint": "lavar/lavarse",
+      "answers": [
+        "lavaos",
+        "lávense"
+      ],
+      "explanation": "tipo 1: mismo significado; partes del cuerpo: verbo con se + artículo",
+      "verb": "lavarse"
+    },
+    {
+      "id": "tres-tipos-049",
+      "sentence": "¿___ de que Marta se casa en junio?",
+      "hint": "enterarse",
+      "answers": [
+        "te has enterado",
+        "te enteraste",
+        "os habéis enterado",
+        "se ha enterado"
+      ],
+      "explanation": "tipo 3: solo con se",
+      "verb": "enterarse de"
+    },
+    {
+      "id": "tres-tipos-050",
+      "sentence": "Hoy no ___ bien; creo que tengo fiebre.",
+      "hint": "encontrar/encontrarse",
+      "answers": [
+        "me encuentro"
+      ],
+      "explanation": "tipo 2: cambia el significado; encontrarse: sentirse",
+      "verb": "encontrarse"
+    },
+    {
+      "id": "tres-tipos-051",
+      "sentence": "Antes de salir, Clara siempre ___ delante del espejo.",
+      "hint": "maquillar/maquillarse",
+      "answers": [
+        "se maquilla"
+      ],
+      "explanation": "tipo 1: mismo significado; se maquilla a sí misma",
+      "verb": "maquillarse"
+    },
+    {
+      "id": "tres-tipos-052",
+      "sentence": "Hace mal tiempo, así que hoy ___ en casa.",
+      "hint": "quedar/quedarse",
+      "answers": [
+        "me quedo",
+        "nos quedamos"
+      ],
+      "explanation": "tipo 2: cambia el significado; quedarse: permanecer",
+      "verb": "quedarse"
+    }
+  ],
+  "translations": [
+    {
+      "id": "tres-tipos-t001",
+      "en": "I shower every morning.",
+      "answers": [
+        "me ducho todas las mañanas",
+        "todas las mañanas me ducho",
+        "me ducho cada mañana"
+      ],
+      "key": [
+        "duch"
+      ],
+      "hints": [
+        {
+          "word": "shower",
+          "es": "duchar / ducharse"
+        }
+      ],
+      "focus": "ducharse"
+    },
+    {
+      "id": "tres-tipos-t002",
+      "en": "She dresses her son.",
+      "answers": [
+        "viste a su hijo",
+        "está vistiendo a su hijo"
+      ],
+      "key": [
+        "vist"
+      ],
+      "hints": [
+        {
+          "word": "dresses",
+          "es": "vestir / vestirse"
+        }
+      ],
+      "focus": "vestir a alguien"
+    },
+    {
+      "id": "tres-tipos-t003",
+      "en": "He gets dressed very fast.",
+      "answers": [
+        "se viste muy rápido",
+        "se viste muy deprisa"
+      ],
+      "key": [
+        "vist"
+      ],
+      "hints": [
+        {
+          "word": "gets dressed",
+          "es": "vestir / vestirse"
+        }
+      ],
+      "focus": "vestirse"
+    },
+    {
+      "id": "tres-tipos-t004",
+      "en": "Wash your hands.",
+      "answers": [
+        "lávate las manos",
+        "lávese las manos",
+        "lavaos las manos",
+        "lávense las manos"
+      ],
+      "key": [
+        "lav"
+      ],
+      "hints": [
+        {
+          "word": "Wash",
+          "es": "lavar / lavarse"
+        }
+      ],
+      "focus": "lavarse las manos"
+    },
+    {
+      "id": "tres-tipos-t005",
+      "en": "I went to bed late.",
+      "answers": [
+        "me acosté tarde",
+        "me he acostado tarde",
+        "me fui a la cama tarde"
+      ],
+      "key": [
+        "acost",
+        "fui"
+      ],
+      "hints": [
+        {
+          "word": "went to bed",
+          "es": "acostar / acostarse"
+        }
+      ],
+      "focus": "acostarse"
+    },
+    {
+      "id": "tres-tipos-t006",
+      "en": "She puts the children to bed at eight.",
+      "answers": [
+        "acuesta a los niños a las ocho"
+      ],
+      "key": [
+        "acuest"
+      ],
+      "hints": [
+        {
+          "word": "puts the children to bed",
+          "es": "acostar / acostarse"
+        }
+      ],
+      "focus": "acostar a alguien"
+    },
+    {
+      "id": "tres-tipos-t007",
+      "en": "Your health worries me.",
+      "answers": [
+        "me preocupa tu salud",
+        "me preocupa su salud",
+        "tu salud me preocupa",
+        "su salud me preocupa"
+      ],
+      "key": [
+        "preocup"
+      ],
+      "hints": [
+        {
+          "word": "worries",
+          "es": "preocupar / preocuparse"
+        },
+        {
+          "word": "health",
+          "es": "la salud"
+        }
+      ],
+      "focus": "preocupar"
+    },
+    {
+      "id": "tres-tipos-t008",
+      "en": "Don't worry.",
+      "answers": [
+        "no te preocupes",
+        "no se preocupe",
+        "no os preocupéis",
+        "no se preocupen"
+      ],
+      "key": [
+        "preocup"
+      ],
+      "hints": [
+        {
+          "word": "worry",
+          "es": "preocupar / preocuparse"
+        }
+      ],
+      "focus": "preocuparse"
+    },
+    {
+      "id": "tres-tipos-t009",
+      "en": "I get bored in meetings.",
+      "answers": [
+        "me aburro en las reuniones"
+      ],
+      "key": [
+        "aburr"
+      ],
+      "hints": [
+        {
+          "word": "get bored",
+          "es": "aburrir / aburrirse"
+        }
+      ],
+      "focus": "aburrirse"
+    },
+    {
+      "id": "tres-tipos-t010",
+      "en": "Sit down, please.",
+      "answers": [
+        "siéntate por favor",
+        "siéntese por favor",
+        "sentaos por favor",
+        "siéntense por favor",
+        "por favor siéntate",
+        "por favor siéntese",
+        "por favor sentaos",
+        "por favor siéntense"
+      ],
+      "key": [
+        "sient",
+        "sent"
+      ],
+      "hints": [
+        {
+          "word": "Sit down",
+          "es": "sentar / sentarse"
+        }
+      ],
+      "focus": "sentarse"
+    },
+    {
+      "id": "tres-tipos-t011",
+      "en": "I'm leaving.",
+      "answers": [
+        "me voy",
+        "me marcho",
+        "nos vamos"
+      ],
+      "key": [
+        "voy",
+        "vam",
+        "march"
+      ],
+      "hints": [
+        {
+          "word": "leaving",
+          "es": "ir / irse"
+        }
+      ],
+      "focus": "irse"
+    },
+    {
+      "id": "tres-tipos-t012",
+      "en": "I'm going to Madrid tomorrow.",
+      "answers": [
+        "mañana voy a madrid",
+        "mañana me voy a madrid",
+        "voy a madrid mañana",
+        "me voy a madrid mañana"
+      ],
+      "key": [
+        "voy"
+      ],
+      "hints": [
+        {
+          "word": "going",
+          "es": "ir / irse"
+        }
+      ],
+      "focus": "ir a"
+    },
+    {
+      "id": "tres-tipos-t013",
+      "en": "I fell asleep on the train.",
+      "answers": [
+        "me dormí en el tren",
+        "me quedé dormido en el tren",
+        "me quedé dormida en el tren"
+      ],
+      "key": [
+        "dorm",
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "fell asleep",
+          "es": "dormir / dormirse"
+        }
+      ],
+      "focus": "dormirse"
+    },
+    {
+      "id": "tres-tipos-t014",
+      "en": "I slept very badly.",
+      "answers": [
+        "dormí muy mal",
+        "he dormido muy mal"
+      ],
+      "key": [
+        "dorm"
+      ],
+      "hints": [
+        {
+          "word": "slept",
+          "es": "dormir / dormirse"
+        }
+      ],
+      "focus": "dormir"
+    },
+    {
+      "id": "tres-tipos-t015",
+      "en": "Do you remember me?",
+      "answers": [
+        "te acuerdas de mí",
+        "se acuerda de mí",
+        "os acordáis de mí",
+        "se acuerdan de mí"
+      ],
+      "key": [
+        "acuerd",
+        "acord"
+      ],
+      "hints": [
+        {
+          "word": "remember",
+          "es": "acordar / acordarse"
+        }
+      ],
+      "focus": "acordarse de"
+    },
+    {
+      "id": "tres-tipos-t016",
+      "en": "We agreed on a price.",
+      "answers": [
+        "acordamos un precio",
+        "hemos acordado un precio"
+      ],
+      "key": [
+        "acord"
+      ],
+      "hints": [
+        {
+          "word": "agreed",
+          "es": "acordar / acordarse"
+        }
+      ],
+      "focus": "acordar"
+    },
+    {
+      "id": "tres-tipos-t017",
+      "en": "I've arranged to meet Ana.",
+      "answers": [
+        "he quedado con ana",
+        "quedé con ana"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "arranged to meet",
+          "es": "quedar / quedarse"
+        }
+      ],
+      "focus": "quedar con"
+    },
+    {
+      "id": "tres-tipos-t018",
+      "en": "We stayed at home.",
+      "answers": [
+        "nos quedamos en casa",
+        "nos hemos quedado en casa"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "stayed",
+          "es": "quedar / quedarse"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "tres-tipos-t019",
+      "en": "I get on well with my sister.",
+      "answers": [
+        "me llevo bien con mi hermana"
+      ],
+      "key": [
+        "llev"
+      ],
+      "hints": [
+        {
+          "word": "get on",
+          "es": "llevar / llevarse"
+        }
+      ],
+      "focus": "llevarse bien"
+    },
+    {
+      "id": "tres-tipos-t020",
+      "en": "He took my umbrella.",
+      "answers": [
+        "se llevó mi paraguas",
+        "se ha llevado mi paraguas"
+      ],
+      "key": [
+        "llev"
+      ],
+      "hints": [
+        {
+          "word": "took",
+          "es": "llevar / llevarse"
+        },
+        {
+          "word": "umbrella",
+          "es": "el paraguas"
+        }
+      ],
+      "focus": "llevarse"
+    },
+    {
+      "id": "tres-tipos-t021",
+      "en": "You look like your mother.",
+      "answers": [
+        "te pareces a tu madre",
+        "se parece a su madre",
+        "os parecéis a vuestra madre"
+      ],
+      "key": [
+        "parec"
+      ],
+      "hints": [
+        {
+          "word": "look like",
+          "es": "parecer / parecerse"
+        }
+      ],
+      "focus": "parecerse a"
+    },
+    {
+      "id": "tres-tipos-t022",
+      "en": "It seems easy.",
+      "answers": [
+        "parece fácil"
+      ],
+      "key": [
+        "parec"
+      ],
+      "hints": [
+        {
+          "word": "seems",
+          "es": "parecer / parecerse"
+        }
+      ],
+      "focus": "parecer"
+    },
+    {
+      "id": "tres-tipos-t023",
+      "en": "I don't feel well.",
+      "answers": [
+        "no me encuentro bien",
+        "no me siento bien"
+      ],
+      "key": [
+        "encuentr",
+        "sient"
+      ],
+      "hints": [
+        {
+          "word": "feel",
+          "es": "encontrar / encontrarse"
+        }
+      ],
+      "focus": "encontrarse"
+    },
+    {
+      "id": "tres-tipos-t024",
+      "en": "She refused to sign.",
+      "answers": [
+        "se negó a firmar",
+        "se ha negado a firmar",
+        "se niega a firmar"
+      ],
+      "key": [
+        "neg",
+        "nieg"
+      ],
+      "hints": [
+        {
+          "word": "refused",
+          "es": "negar / negarse"
+        }
+      ],
+      "focus": "negarse a"
+    },
+    {
+      "id": "tres-tipos-t025",
+      "en": "He denied everything.",
+      "answers": [
+        "lo negó todo",
+        "negó todo",
+        "lo ha negado todo",
+        "ha negado todo"
+      ],
+      "key": [
+        "neg"
+      ],
+      "hints": [
+        {
+          "word": "denied",
+          "es": "negar / negarse"
+        }
+      ],
+      "focus": "negar"
+    },
+    {
+      "id": "tres-tipos-t026",
+      "en": "Put on your coat.",
+      "answers": [
+        "ponte el abrigo",
+        "póngase el abrigo",
+        "poneos el abrigo",
+        "pónganse el abrigo"
+      ],
+      "key": [
+        "pon"
+      ],
+      "hints": [
+        {
+          "word": "Put on",
+          "es": "poner / ponerse"
+        }
+      ],
+      "focus": "ponerse"
+    },
+    {
+      "id": "tres-tipos-t027",
+      "en": "Where did you put the keys?",
+      "answers": [
+        "dónde pusiste las llaves",
+        "dónde has puesto las llaves",
+        "dónde puso las llaves",
+        "dónde ha puesto las llaves"
+      ],
+      "key": [
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "put",
+          "es": "poner / ponerse"
+        }
+      ],
+      "focus": "poner"
+    },
+    {
+      "id": "tres-tipos-t028",
+      "en": "He left without saying goodbye.",
+      "answers": [
+        "se fue sin despedirse",
+        "se marchó sin despedirse",
+        "se ha ido sin despedirse"
+      ],
+      "key": [
+        "desped"
+      ],
+      "hints": [
+        {
+          "word": "saying goodbye",
+          "es": "despedir / despedirse"
+        }
+      ],
+      "focus": "despedirse"
+    },
+    {
+      "id": "tres-tipos-t029",
+      "en": "Who takes care of the dog?",
+      "answers": [
+        "quién se ocupa del perro"
+      ],
+      "key": [
+        "ocup"
+      ],
+      "hints": [
+        {
+          "word": "takes care",
+          "es": "ocupar / ocuparse"
+        }
+      ],
+      "focus": "ocuparse de"
+    },
+    {
+      "id": "tres-tipos-t030",
+      "en": "What do you do for a living?",
+      "answers": [
+        "a qué te dedicas",
+        "a qué se dedica",
+        "a qué os dedicáis",
+        "a qué se dedican"
+      ],
+      "key": [
+        "dedic"
+      ],
+      "hints": [
+        {
+          "word": "do for a living",
+          "es": "dedicar / dedicarse"
+        }
+      ],
+      "focus": "dedicarse a"
+    },
+    {
+      "id": "tres-tipos-t031",
+      "en": "It's about a serious problem.",
+      "answers": [
+        "se trata de un problema serio",
+        "se trata de un problema grave"
+      ],
+      "key": [
+        "trat"
+      ],
+      "hints": [
+        {
+          "word": "It's about",
+          "es": "tratar / tratarse"
+        }
+      ],
+      "focus": "tratarse de"
+    },
+    {
+      "id": "tres-tipos-t032",
+      "en": "Did you notice his hat?",
+      "answers": [
+        "te fijaste en su sombrero",
+        "te has fijado en su sombrero",
+        "se fijó en su sombrero",
+        "se ha fijado en su sombrero",
+        "os fijasteis en su sombrero",
+        "os habéis fijado en su sombrero"
+      ],
+      "key": [
+        "fij"
+      ],
+      "hints": [
+        {
+          "word": "notice",
+          "es": "fijar / fijarse"
+        },
+        {
+          "word": "hat",
+          "es": "el sombrero"
+        }
+      ],
+      "focus": "fijarse en"
+    },
+    {
+      "id": "tres-tipos-t033",
+      "en": "I got lost in the old town.",
+      "answers": [
+        "me perdí en el casco antiguo",
+        "me perdí en el centro histórico",
+        "me he perdido en el casco antiguo",
+        "me he perdido en el centro histórico"
+      ],
+      "key": [
+        "perd"
+      ],
+      "hints": [
+        {
+          "word": "got lost",
+          "es": "perder / perderse"
+        },
+        {
+          "word": "old town",
+          "es": "el casco antiguo"
+        }
+      ],
+      "focus": "perderse"
+    },
+    {
+      "id": "tres-tipos-t034",
+      "en": "I regret it.",
+      "answers": [
+        "me arrepiento",
+        "me arrepiento de ello"
+      ],
+      "key": [
+        "arrepient"
+      ],
+      "hints": [
+        {
+          "word": "regret",
+          "es": "arrepentirse"
+        }
+      ],
+      "focus": "arrepentirse"
+    },
+    {
+      "id": "tres-tipos-t035",
+      "en": "He always complains about the weather.",
+      "answers": [
+        "siempre se queja del tiempo",
+        "se queja siempre del tiempo"
+      ],
+      "key": [
+        "quej"
+      ],
+      "hints": [
+        {
+          "word": "complains",
+          "es": "quejarse"
+        }
+      ],
+      "focus": "quejarse de"
+    },
+    {
+      "id": "tres-tipos-t036",
+      "en": "I didn't dare to tell her.",
+      "answers": [
+        "no me atreví a decírselo",
+        "no me atreví a decirle",
+        "no me atreví a decírselo a ella",
+        "no me he atrevido a decírselo",
+        "no me he atrevido a decirle",
+        "no me he atrevido a decírselo a ella",
+        "no me atrevía a decírselo",
+        "no me atrevía a decirle",
+        "no me atrevía a decírselo a ella"
+      ],
+      "key": [
+        "atrev"
+      ],
+      "hints": [
+        {
+          "word": "dare",
+          "es": "atreverse"
+        }
+      ],
+      "focus": "atreverse a"
+    },
+    {
+      "id": "tres-tipos-t037",
+      "en": "Did you hear about the accident?",
+      "answers": [
+        "te enteraste del accidente",
+        "te has enterado del accidente",
+        "se enteró del accidente",
+        "se ha enterado del accidente",
+        "os enterasteis del accidente",
+        "os habéis enterado del accidente"
+      ],
+      "key": [
+        "enter"
+      ],
+      "hints": [
+        {
+          "word": "hear about",
+          "es": "enterarse"
+        }
+      ],
+      "focus": "enterarse de"
+    },
+    {
+      "id": "tres-tipos-t038",
+      "en": "I realised I didn't have my keys.",
+      "answers": [
+        "me di cuenta de que no tenía las llaves",
+        "me di cuenta de que no tenía mis llaves"
+      ],
+      "key": [
+        "cuenta"
+      ],
+      "hints": [
+        {
+          "word": "realised",
+          "es": "darse cuenta"
+        }
+      ],
+      "focus": "darse cuenta de"
+    },
+    {
+      "id": "tres-tipos-t039",
+      "en": "The prisoners escaped.",
+      "answers": [
+        "los presos se fugaron",
+        "los presos se han fugado",
+        "los presos se escaparon",
+        "los presos se han escapado"
+      ],
+      "key": [
+        "fug",
+        "escap"
+      ],
+      "hints": [
+        {
+          "word": "prisoners",
+          "es": "los presos"
+        },
+        {
+          "word": "escaped",
+          "es": "fugarse"
+        }
+      ],
+      "focus": "fugarse"
+    },
+    {
+      "id": "tres-tipos-t040",
+      "en": "She fainted.",
+      "answers": [
+        "se desmayó",
+        "se ha desmayado"
+      ],
+      "key": [
+        "desmay"
+      ],
+      "hints": [
+        {
+          "word": "fainted",
+          "es": "desmayarse"
+        }
+      ],
+      "focus": "desmayarse"
+    }
+  ],
+  "video": {
+    "src": "video/tres-tipos.mp4",
+    "captions": "video/tres-tipos.vtt",
+    "poster": "video/tres-tipos-poster.png"
+  }
+}

@@ -1,0 +1,1433 @@
+{
+  "id": "se-1",
+  "title": "Valores de se I: reflexivo, recíproco, causativo y medio",
+  "description": "Para qué sirve se: acciones sobre uno mismo, el uno al otro, encargadas a otra persona, cambios que ocurren solos y accidentes.",
+  "source": "https://cvc.cervantes.es/ENSENANZA/ese/programa_08/usos_se_Castaneda_Melguizo_Mosaico18.pdf",
+  "gapHelp": "Conjuga el verbo entre paréntesis y decide si lleva se (o me, te, nos, os). En el se accidental añade el pronombre de la persona: «se me cayó», «se le olvidaron».",
+  "rules": [
+    {
+      "title": "Reflexivo: el sujeto actúa sobre sí mismo",
+      "intro": "El sujeto hace la acción y también la recibe. Se puede añadir a mí mismo, a sí mismo… El pronombre concuerda con el sujeto: me, te, se, nos, os, se.",
+      "items": [
+        {
+          "rule": "se como objeto directo: mirarse, lavarse, defenderse, prepararse",
+          "examples": [
+            "Lucía **se mira** en el espejo. (se mira a sí misma)"
+          ]
+        },
+        {
+          "rule": "se como objeto indirecto, con otro objeto: lavarse las manos, ponerse los zapatos, hacerse daño",
+          "examples": [
+            "Cada noche **me lavo** los dientes."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Recíproco: el uno al otro",
+      "intro": "Con un sujeto plural, cada uno hace la acción al otro. Solo con nos, os y se.",
+      "items": [
+        {
+          "rule": "**quererse**, **besarse**, **abrazarse**, **conocerse**, **escribirse**, **saludarse**, **pelearse**, **verse**",
+          "examples": [
+            "Ana y Pablo **se quieren** mucho.",
+            "**Nos conocimos** en una fiesta."
+          ]
+        },
+        {
+          "rule": "**el uno al otro**, **mutuamente**, **entre sí**: deshacen la ambigüedad con el reflexivo",
+          "examples": [
+            "**Se miraron** el uno al otro sin decir nada."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Causativo: otra persona lo hace por mí",
+      "intro": "El sujeto no hace la acción: hace que otra persona, normalmente un profesional, la haga. En inglés: to have something done.",
+      "items": [
+        {
+          "rule": "**cortarse el pelo**, **teñirse**, **hacerse un tatuaje**, **hacerse un análisis**, **operarse**, **construirse una casa**",
+          "examples": [
+            "Ayer **me corté** el pelo en la peluquería.",
+            "Mi madre **se operó** de la rodilla."
+          ]
+        },
+        {
+          "rule": "el contexto decide si lo hace uno mismo (reflexivo) u otra persona (causativo)",
+          "examples": [
+            "**Me corté** el pelo yo sola, ¡y mira cómo ha quedado!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Medio o anticausativo: el cambio ocurre solo",
+      "intro": "Con se, un verbo transitivo pasa a ser intransitivo: el objeto se convierte en sujeto y no se dice quién causa el cambio. El verbo concuerda con el nuevo sujeto.",
+      "items": [
+        {
+          "rule": "**romper** / **romperse**: alguien rompe algo / algo se rompe",
+          "examples": [
+            "Juan rompió el jarrón. / El jarrón **se rompió**."
+          ]
+        },
+        {
+          "rule": "**abrirse**, **cerrarse**, **apagarse**, **encenderse**, **secarse**, **hundirse**, **derretirse**, **quemarse**, **alargarse**",
+          "examples": [
+            "Con el viento, la puerta **se cerró** de golpe.",
+            "El hielo **se derritió**."
+          ]
+        },
+        {
+          "rule": "sin se, estos verbos necesitan un objeto: no se dice el vaso rompió",
+          "examples": [
+            "La luz **se apagó**. / Apaga la luz."
+          ]
+        },
+        {
+          "rule": "los cambios de ánimo funcionan igual: algo enfada a alguien / alguien se enfada (ver verbos de cambio)",
+          "examples": [
+            "La noticia alegró a todos. / Todos **se alegraron**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Se accidental: se me rompió",
+      "intro": "Para presentar algo como un accidente, sin culpa: se, después me, te, le, nos, os o les, y el verbo. La persona afectada es el objeto indirecto; el verbo concuerda con la cosa.",
+      "items": [
+        {
+          "rule": "**se me cayó**, **se te olvidó**, **se le rompió**, **se nos acabó**, **se les perdió**…",
+          "examples": [
+            "**Se me cayó** el móvil.",
+            "Al camarero **se le cayó** la bandeja."
+          ]
+        },
+        {
+          "rule": "concordancia: singular o plural según la cosa, no según la persona",
+          "examples": [
+            "**Se me olvidó** la llave. / **Se me olvidaron** las llaves."
+          ]
+        },
+        {
+          "rule": "rompí el vaso (lo hice yo) / **se me rompió** el vaso (fue sin querer)",
+          "examples": [
+            "**Se nos acabó** la gasolina en la autopista."
+          ]
+        },
+        {
+          "rule": "**ocurrírsele** algo a alguien: tener una idea de repente",
+          "examples": [
+            "**Se me ha ocurrido** una idea genial."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "se-1-001",
+      "sentence": "Mi madre ___ de la rodilla el mes pasado.",
+      "hint": "operar",
+      "answers": [
+        "se operó"
+      ],
+      "explanation": "la operó un cirujano",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-002",
+      "sentence": "¿Por qué no ___ el abrigo? Hace mucho frío.",
+      "hint": "poner",
+      "answers": [
+        "te pones"
+      ],
+      "explanation": "ponerse una prenda",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-003",
+      "sentence": "Ayer ___ el pelo en la peluquería de mi barrio.",
+      "hint": "cortar",
+      "answers": [
+        "me corté"
+      ],
+      "explanation": "me lo cortó el peluquero",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-004",
+      "sentence": "Ana y Luis ___ el uno al otro sin decir nada.",
+      "hint": "mirar",
+      "answers": [
+        "se miraron",
+        "se miran"
+      ],
+      "explanation": "el uno al otro: recíproco",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-005",
+      "sentence": "A mí siempre ___ las llaves en casa.",
+      "hint": "olvidar",
+      "answers": [
+        "se me olvidan"
+      ],
+      "explanation": "concuerda con las llaves",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-006",
+      "sentence": "El barco ___ cerca de la costa.",
+      "hint": "hundir",
+      "answers": [
+        "se hundió"
+      ],
+      "explanation": "cambio sin agente",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-007",
+      "sentence": "Con los nervios, a mí ___ todos los papeles al suelo.",
+      "hint": "caer",
+      "answers": [
+        "se me cayeron"
+      ],
+      "explanation": "concuerda con los papeles",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-008",
+      "sentence": "Al final del partido, los dos jugadores ___.",
+      "hint": "abrazar",
+      "answers": [
+        "se abrazaron"
+      ],
+      "explanation": "el uno al otro",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-009",
+      "sentence": "Ana y Pablo ___ mucho y piensan casarse.",
+      "hint": "querer",
+      "answers": [
+        "se quieren"
+      ],
+      "explanation": "el uno al otro",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-010",
+      "sentence": "En el juicio, el acusado ___ a sí mismo, sin abogado.",
+      "hint": "defender",
+      "answers": [
+        "se defendió",
+        "se defiende"
+      ],
+      "explanation": "a sí mismo: reflexivo",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-011",
+      "sentence": "Con la tormenta, la ventana ___ sola.",
+      "hint": "abrir",
+      "answers": [
+        "se abrió"
+      ],
+      "explanation": "sola: no hay agente",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-012",
+      "sentence": "¿Vosotros ___ a menudo?",
+      "hint": "ver",
+      "answers": [
+        "os veis"
+      ],
+      "explanation": "verse: el uno al otro",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-013",
+      "sentence": "Mi hermano ___ el tatuaje con láser.",
+      "hint": "quitar",
+      "answers": [
+        "se quitó",
+        "se ha quitado"
+      ],
+      "explanation": "se lo quitó un médico",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-014",
+      "sentence": "Mañana tengo que ___ un análisis de sangre.",
+      "hint": "hacer",
+      "answers": [
+        "hacerme"
+      ],
+      "explanation": "me lo hace una enfermera",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-015",
+      "sentence": "A nosotros ___ la gasolina en mitad de la autopista.",
+      "hint": "acabar",
+      "answers": [
+        "se nos acabó"
+      ],
+      "explanation": "a nosotros: se nos",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-016",
+      "sentence": "¿Dónde ___ ese tatuaje? Me encanta.",
+      "hint": "hacer",
+      "answers": [
+        "te hiciste",
+        "te has hecho"
+      ],
+      "explanation": "te lo hizo un tatuador",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-017",
+      "sentence": "Mi abuelo ___ las manos con la toalla.",
+      "hint": "secar",
+      "answers": [
+        "se secó",
+        "se seca"
+      ],
+      "explanation": "se + las manos",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-018",
+      "sentence": "¿A ti ___ otra vez las gafas?",
+      "hint": "perder",
+      "answers": [
+        "se te han perdido",
+        "se te perdieron"
+      ],
+      "explanation": "concuerda con las gafas",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-019",
+      "sentence": "Juan ___ el jarrón al limpiar el salón.",
+      "hint": "romper",
+      "answers": [
+        "rompió"
+      ],
+      "explanation": "hay agente y objeto: sin se",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-020",
+      "sentence": "El niño ___ con un cuchillo mientras jugaba en la cocina.",
+      "hint": "cortar",
+      "answers": [
+        "se cortó"
+      ],
+      "explanation": "se hizo un corte a sí mismo",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-021",
+      "sentence": "A los niños ___ la ventana del vecino con el balón.",
+      "hint": "romper",
+      "answers": [
+        "se les rompió"
+      ],
+      "explanation": "a los niños: se les",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-022",
+      "sentence": "En España, cuando nos saludamos, ___ dos besos.",
+      "hint": "dar",
+      "answers": [
+        "nos damos"
+      ],
+      "explanation": "nos damos besos el uno al otro",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-023",
+      "sentence": "Antes de salir, Clara ___ en el espejo.",
+      "hint": "mirar",
+      "answers": [
+        "se mira",
+        "se miró"
+      ],
+      "explanation": "se mira a sí misma",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-024",
+      "sentence": "El hielo ___ con el calor.",
+      "hint": "derretir",
+      "answers": [
+        "se derritió",
+        "se derrite",
+        "se ha derretido"
+      ],
+      "explanation": "cambio sin agente",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-025",
+      "sentence": "Con este sol, la ropa ___ muy rápido.",
+      "hint": "secar",
+      "answers": [
+        "se seca"
+      ],
+      "explanation": "la ropa es el sujeto",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-026",
+      "sentence": "La reunión ___ hasta las nueve de la noche.",
+      "hint": "alargar",
+      "answers": [
+        "se alargó"
+      ],
+      "explanation": "cambio sin agente",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-027",
+      "sentence": "A mis padres ___ el perro el año pasado.",
+      "hint": "morir",
+      "answers": [
+        "se les murió"
+      ],
+      "explanation": "a mis padres: se les",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-028",
+      "sentence": "Mi hermana ___ el pelo de rojo en la peluquería.",
+      "hint": "teñir",
+      "answers": [
+        "se tiñó",
+        "se ha teñido"
+      ],
+      "explanation": "se lo tiñó la peluquera",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-029",
+      "sentence": "Mis tíos ___ una casa en la playa.",
+      "hint": "construir",
+      "answers": [
+        "se han construido",
+        "se construyeron"
+      ],
+      "explanation": "la construyeron unos albañiles",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-030",
+      "sentence": "Mis dos hijos ___ por cualquier tontería.",
+      "hint": "pelear",
+      "answers": [
+        "se pelean"
+      ],
+      "explanation": "el uno con el otro",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-031",
+      "sentence": "¡Cuidado, ___ la tortilla!",
+      "hint": "quemar",
+      "answers": [
+        "se te quema",
+        "se te está quemando",
+        "se está quemando",
+        "se quema"
+      ],
+      "explanation": "accidente que afecta a la persona",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-032",
+      "sentence": "Con el viento, la puerta ___ de golpe.",
+      "hint": "cerrar",
+      "answers": [
+        "se cerró"
+      ],
+      "explanation": "la puerta cambia sola",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-033",
+      "sentence": "Cada noche ___ los dientes antes de acostarme.",
+      "hint": "lavar",
+      "answers": [
+        "me lavo"
+      ],
+      "explanation": "se como objeto indirecto + los dientes",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-034",
+      "sentence": "Los ciclistas ___ para la carrera desde las seis de la mañana.",
+      "hint": "preparar",
+      "answers": [
+        "se preparan",
+        "se preparaban",
+        "se prepararon",
+        "se están preparando"
+      ],
+      "explanation": "se preparan a sí mismos",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-035",
+      "sentence": "Mi novio y yo ___ en una fiesta hace tres años.",
+      "hint": "conocer",
+      "answers": [
+        "nos conocimos"
+      ],
+      "explanation": "nos conocimos mutuamente",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-036",
+      "sentence": "Antes del viaje ___ una foto para el pasaporte.",
+      "hint": "hacer",
+      "answers": [
+        "me hice"
+      ],
+      "explanation": "me la hizo un fotógrafo",
+      "verb": "causativo"
+    },
+    {
+      "id": "se-1-037",
+      "sentence": "A Marta ___ una idea genial para la fiesta.",
+      "hint": "ocurrir",
+      "answers": [
+        "se le ocurrió",
+        "se le ha ocurrido"
+      ],
+      "explanation": "ocurrírsele algo a alguien",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-038",
+      "sentence": "¿___ daño cuando te caíste de la bici?",
+      "hint": "hacer",
+      "answers": [
+        "te hiciste"
+      ],
+      "explanation": "hacerse daño a uno mismo",
+      "verb": "reflexivo"
+    },
+    {
+      "id": "se-1-039",
+      "sentence": "Lo siento mucho, ___ completamente tu cumpleaños.",
+      "hint": "olvidar",
+      "answers": [
+        "se me olvidó",
+        "se me ha olvidado",
+        "olvidé"
+      ],
+      "explanation": "sin culpa: se me olvidó",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-040",
+      "sentence": "Al camarero ___ la bandeja con todas las copas.",
+      "hint": "caer",
+      "answers": [
+        "se le cayó"
+      ],
+      "explanation": "al camarero: se le",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-041",
+      "sentence": "Por favor, ___ la luz al salir.",
+      "hint": "apagar",
+      "answers": [
+        "apaga",
+        "apague",
+        "apagad",
+        "apaguen"
+      ],
+      "explanation": "con objeto (la luz): sin se",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-042",
+      "sentence": "Ayer a mi hermano ___ el coche en la autopista.",
+      "hint": "estropear",
+      "answers": [
+        "se le estropeó"
+      ],
+      "explanation": "a mi hermano: se le",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-043",
+      "sentence": "Desde que vivo en Chile, mi madre y yo ___ cada semana.",
+      "hint": "escribir",
+      "answers": [
+        "nos escribimos"
+      ],
+      "explanation": "la una a la otra",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-044",
+      "sentence": "Desde la pelea, los vecinos ya no ___.",
+      "hint": "saludar",
+      "answers": [
+        "se saludan"
+      ],
+      "explanation": "el uno al otro",
+      "verb": "recíproco"
+    },
+    {
+      "id": "se-1-045",
+      "sentence": "El ordenador ___ y perdí todo el trabajo.",
+      "hint": "bloquear",
+      "answers": [
+        "se bloqueó"
+      ],
+      "explanation": "cambio sin agente",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-046",
+      "sentence": "Las plantas ___ porque no ha llovido en todo el verano.",
+      "hint": "secar",
+      "answers": [
+        "se han secado",
+        "se secaron",
+        "se secan"
+      ],
+      "explanation": "cambio sin agente",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-047",
+      "sentence": "A Pedro siempre ___ los nombres de la gente.",
+      "hint": "olvidar",
+      "answers": [
+        "se le olvidan"
+      ],
+      "explanation": "concuerda con los nombres",
+      "verb": "se accidental"
+    },
+    {
+      "id": "se-1-048",
+      "sentence": "De repente ___ todas las luces del edificio.",
+      "hint": "apagar",
+      "answers": [
+        "se apagaron"
+      ],
+      "explanation": "concuerda con el sujeto: las luces",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-049",
+      "sentence": "El portero ___ la puerta a los invitados.",
+      "hint": "abrir",
+      "answers": [
+        "abrió",
+        "abre"
+      ],
+      "explanation": "hay agente y objeto: sin se",
+      "verb": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-050",
+      "sentence": "El jarrón ___ al caer al suelo.",
+      "hint": "romper",
+      "answers": [
+        "se rompió"
+      ],
+      "explanation": "el jarrón es el sujeto",
+      "verb": "medio (anticausativo)"
+    }
+  ],
+  "translations": [
+    {
+      "id": "se-1-t001",
+      "en": "The lights went out.",
+      "answers": [
+        "las luces se apagaron",
+        "las luces se han apagado",
+        "se apagaron las luces"
+      ],
+      "key": [
+        "apag"
+      ],
+      "hints": [
+        {
+          "word": "went out",
+          "es": "apagar"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t002",
+      "en": "The ship sank.",
+      "answers": [
+        "el barco se hundió",
+        "el barco se ha hundido"
+      ],
+      "key": [
+        "hund"
+      ],
+      "hints": [
+        {
+          "word": "ship",
+          "es": "el barco"
+        },
+        {
+          "word": "sank",
+          "es": "hundir"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t003",
+      "en": "Put your shoes on.",
+      "answers": [
+        "ponte los zapatos",
+        "póngase los zapatos",
+        "poneos los zapatos",
+        "pónganse los zapatos"
+      ],
+      "key": [
+        "pon"
+      ],
+      "hints": [
+        {
+          "word": "shoes",
+          "es": "los zapatos"
+        }
+      ],
+      "focus": "reflexivo"
+    },
+    {
+      "id": "se-1-t004",
+      "en": "The door opened.",
+      "answers": [
+        "la puerta se abrió",
+        "la puerta se ha abierto",
+        "se abrió la puerta"
+      ],
+      "key": [
+        "abr",
+        "abiert"
+      ],
+      "hints": [],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t005",
+      "en": "I forgot your birthday.",
+      "answers": [
+        "se me olvidó tu cumpleaños",
+        "se me ha olvidado tu cumpleaños",
+        "olvidé tu cumpleaños",
+        "he olvidado tu cumpleaños",
+        "me olvidé de tu cumpleaños",
+        "me he olvidado de tu cumpleaños"
+      ],
+      "key": [
+        "olvid"
+      ],
+      "hints": [
+        {
+          "word": "forgot",
+          "es": "olvidar"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t006",
+      "en": "The vase broke.",
+      "answers": [
+        "el jarrón se rompió",
+        "el jarrón se ha roto",
+        "el florero se rompió",
+        "el florero se ha roto"
+      ],
+      "key": [
+        "romp",
+        "rot"
+      ],
+      "hints": [
+        {
+          "word": "vase",
+          "es": "el jarrón"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t007",
+      "en": "I've had an idea.",
+      "answers": [
+        "se me ha ocurrido una idea",
+        "se me ocurrió una idea",
+        "he tenido una idea"
+      ],
+      "key": [
+        "ocurr",
+        "ten"
+      ],
+      "hints": [
+        {
+          "word": "had an idea",
+          "es": "ocurrir"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t008",
+      "en": "We ran out of milk.",
+      "answers": [
+        "se nos acabó la leche",
+        "se nos ha acabado la leche",
+        "se nos terminó la leche",
+        "se nos ha terminado la leche"
+      ],
+      "key": [
+        "acab",
+        "termin"
+      ],
+      "hints": [
+        {
+          "word": "ran out",
+          "es": "acabar"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t009",
+      "en": "He broke the vase.",
+      "answers": [
+        "rompió el jarrón",
+        "rompió el florero",
+        "ha roto el jarrón",
+        "ha roto el florero"
+      ],
+      "key": [
+        "romp",
+        "rot"
+      ],
+      "hints": [
+        {
+          "word": "vase",
+          "es": "el jarrón"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t010",
+      "en": "They don't talk to each other.",
+      "answers": [
+        "no se hablan"
+      ],
+      "key": [
+        "habl"
+      ],
+      "hints": [],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t011",
+      "en": "She had an operation on her knee.",
+      "answers": [
+        "se operó de la rodilla",
+        "se ha operado de la rodilla",
+        "la operaron de la rodilla",
+        "la han operado de la rodilla"
+      ],
+      "key": [
+        "oper"
+      ],
+      "hints": [
+        {
+          "word": "knee",
+          "es": "la rodilla"
+        }
+      ],
+      "focus": "causativo"
+    },
+    {
+      "id": "se-1-t012",
+      "en": "Did your car break down?",
+      "answers": [
+        "se te estropeó el coche",
+        "se te ha estropeado el coche",
+        "se te averió el coche",
+        "se te ha averiado el coche",
+        "se le estropeó el coche",
+        "se le ha estropeado el coche",
+        "se le averió el coche",
+        "se le ha averiado el coche"
+      ],
+      "key": [
+        "estrope",
+        "aver"
+      ],
+      "hints": [
+        {
+          "word": "break down",
+          "es": "estropear"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t013",
+      "en": "I burnt the rice.",
+      "answers": [
+        "se me quemó el arroz",
+        "se me ha quemado el arroz",
+        "quemé el arroz",
+        "he quemado el arroz"
+      ],
+      "key": [
+        "quem"
+      ],
+      "hints": [
+        {
+          "word": "burnt",
+          "es": "quemar"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t014",
+      "en": "The computer froze.",
+      "answers": [
+        "el ordenador se bloqueó",
+        "el ordenador se colgó",
+        "el ordenador se ha bloqueado",
+        "el ordenador se ha colgado",
+        "la computadora se bloqueó",
+        "la computadora se colgó"
+      ],
+      "key": [
+        "bloq",
+        "colg"
+      ],
+      "hints": [
+        {
+          "word": "froze",
+          "es": "bloquear"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t015",
+      "en": "He brushes his teeth.",
+      "answers": [
+        "se lava los dientes",
+        "se cepilla los dientes"
+      ],
+      "key": [
+        "lav",
+        "cepill"
+      ],
+      "hints": [
+        {
+          "word": "teeth",
+          "es": "los dientes"
+        }
+      ],
+      "focus": "reflexivo"
+    },
+    {
+      "id": "se-1-t016",
+      "en": "The window closed by itself.",
+      "answers": [
+        "la ventana se cerró sola",
+        "la ventana se ha cerrado sola"
+      ],
+      "key": [
+        "cerr"
+      ],
+      "hints": [],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t017",
+      "en": "They love each other.",
+      "answers": [
+        "se quieren",
+        "se aman"
+      ],
+      "key": [
+        "quier",
+        "am"
+      ],
+      "hints": [],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t018",
+      "en": "We write to each other every week.",
+      "answers": [
+        "nos escribimos todas las semanas",
+        "nos escribimos cada semana"
+      ],
+      "key": [
+        "escrib"
+      ],
+      "hints": [],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t019",
+      "en": "I had my hair cut.",
+      "answers": [
+        "me corté el pelo",
+        "me he cortado el pelo"
+      ],
+      "key": [
+        "cort"
+      ],
+      "hints": [
+        {
+          "word": "hair",
+          "es": "el pelo"
+        }
+      ],
+      "focus": "causativo"
+    },
+    {
+      "id": "se-1-t020",
+      "en": "We met in Paris.",
+      "answers": [
+        "nos conocimos en parís"
+      ],
+      "key": [
+        "conoc"
+      ],
+      "hints": [
+        {
+          "word": "met",
+          "es": "conocer"
+        }
+      ],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t021",
+      "en": "She looked at herself in the mirror.",
+      "answers": [
+        "se miró en el espejo",
+        "se miraba en el espejo"
+      ],
+      "key": [
+        "mir"
+      ],
+      "hints": [
+        {
+          "word": "mirror",
+          "es": "el espejo"
+        }
+      ],
+      "focus": "reflexivo"
+    },
+    {
+      "id": "se-1-t022",
+      "en": "Clothes dry quickly in the sun.",
+      "answers": [
+        "la ropa se seca rápido al sol",
+        "la ropa se seca deprisa al sol",
+        "al sol la ropa se seca rápido",
+        "al sol la ropa se seca deprisa"
+      ],
+      "key": [
+        "sec"
+      ],
+      "hints": [
+        {
+          "word": "Clothes",
+          "es": "la ropa"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t023",
+      "en": "She dyed her hair.",
+      "answers": [
+        "se tiñó el pelo",
+        "se ha teñido el pelo"
+      ],
+      "key": [
+        "tiñ",
+        "teñ"
+      ],
+      "hints": [
+        {
+          "word": "dyed",
+          "es": "teñir"
+        }
+      ],
+      "focus": "causativo"
+    },
+    {
+      "id": "se-1-t024",
+      "en": "I forgot my keys.",
+      "answers": [
+        "se me olvidaron las llaves",
+        "se me han olvidado las llaves",
+        "olvidé las llaves",
+        "he olvidado las llaves",
+        "me olvidé de las llaves"
+      ],
+      "key": [
+        "olvid"
+      ],
+      "hints": [
+        {
+          "word": "forgot",
+          "es": "olvidar"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t025",
+      "en": "I had a blood test.",
+      "answers": [
+        "me hice un análisis de sangre",
+        "me he hecho un análisis de sangre"
+      ],
+      "key": [
+        "hic",
+        "hech"
+      ],
+      "hints": [
+        {
+          "word": "blood test",
+          "es": "un análisis de sangre"
+        }
+      ],
+      "focus": "causativo"
+    },
+    {
+      "id": "se-1-t026",
+      "en": "They kissed.",
+      "answers": [
+        "se besaron",
+        "se han besado",
+        "se dieron un beso",
+        "se han dado un beso"
+      ],
+      "key": [
+        "bes",
+        "dier",
+        "dad"
+      ],
+      "hints": [],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t027",
+      "en": "They hugged each other.",
+      "answers": [
+        "se abrazaron",
+        "se han abrazado"
+      ],
+      "key": [
+        "abraz"
+      ],
+      "hints": [
+        {
+          "word": "hugged",
+          "es": "abrazar"
+        }
+      ],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t028",
+      "en": "The meeting went on until nine.",
+      "answers": [
+        "la reunión se alargó hasta las nueve",
+        "la reunión se ha alargado hasta las nueve",
+        "la reunión duró hasta las nueve",
+        "la reunión ha durado hasta las nueve"
+      ],
+      "key": [
+        "alarg",
+        "dur"
+      ],
+      "hints": [
+        {
+          "word": "went on",
+          "es": "alargar"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t029",
+      "en": "Their dog died.",
+      "answers": [
+        "se les murió el perro",
+        "se les ha muerto el perro",
+        "su perro murió",
+        "su perro ha muerto",
+        "su perro se murió",
+        "su perro se ha muerto"
+      ],
+      "key": [
+        "mur",
+        "muer"
+      ],
+      "hints": [],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t030",
+      "en": "The brothers fight a lot.",
+      "answers": [
+        "los hermanos se pelean mucho"
+      ],
+      "key": [
+        "pele"
+      ],
+      "hints": [
+        {
+          "word": "fight",
+          "es": "pelear"
+        }
+      ],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t031",
+      "en": "He lost his wallet.",
+      "answers": [
+        "se le perdió la cartera",
+        "se le ha perdido la cartera",
+        "perdió la cartera",
+        "ha perdido la cartera"
+      ],
+      "key": [
+        "perd"
+      ],
+      "hints": [
+        {
+          "word": "wallet",
+          "es": "la cartera"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t032",
+      "en": "Do you two see each other often?",
+      "answers": [
+        "os veis a menudo",
+        "os veis mucho",
+        "se ven a menudo",
+        "se ven mucho"
+      ],
+      "key": [
+        "ve"
+      ],
+      "hints": [],
+      "focus": "recíproco"
+    },
+    {
+      "id": "se-1-t033",
+      "en": "Did you hurt yourself?",
+      "answers": [
+        "te hiciste daño",
+        "te has hecho daño",
+        "se hizo daño",
+        "se ha hecho daño",
+        "os hicisteis daño",
+        "os habéis hecho daño"
+      ],
+      "key": [
+        "hic",
+        "hiz",
+        "hech"
+      ],
+      "hints": [
+        {
+          "word": "hurt",
+          "es": "hacer daño"
+        }
+      ],
+      "focus": "reflexivo"
+    },
+    {
+      "id": "se-1-t034",
+      "en": "I'm going to get a tattoo.",
+      "answers": [
+        "me voy a hacer un tatuaje",
+        "voy a hacerme un tatuaje"
+      ],
+      "key": [
+        "hac"
+      ],
+      "hints": [
+        {
+          "word": "tattoo",
+          "es": "el tatuaje"
+        }
+      ],
+      "focus": "causativo"
+    },
+    {
+      "id": "se-1-t035",
+      "en": "I dropped my phone.",
+      "answers": [
+        "se me cayó el móvil",
+        "se me cayó el teléfono",
+        "se me cayó el celular",
+        "se me ha caído el móvil",
+        "se me ha caído el teléfono",
+        "se me ha caído el celular"
+      ],
+      "key": [
+        "ca"
+      ],
+      "hints": [
+        {
+          "word": "dropped",
+          "es": "caer"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t036",
+      "en": "I cut myself.",
+      "answers": [
+        "me corté",
+        "me he cortado"
+      ],
+      "key": [
+        "cort"
+      ],
+      "hints": [
+        {
+          "word": "cut",
+          "es": "cortar"
+        }
+      ],
+      "focus": "reflexivo"
+    },
+    {
+      "id": "se-1-t037",
+      "en": "The waiter dropped the tray.",
+      "answers": [
+        "al camarero se le cayó la bandeja",
+        "al camarero se le ha caído la bandeja",
+        "se le cayó la bandeja al camarero"
+      ],
+      "key": [
+        "ca"
+      ],
+      "hints": [
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        },
+        {
+          "word": "dropped",
+          "es": "caer"
+        },
+        {
+          "word": "tray",
+          "es": "la bandeja"
+        }
+      ],
+      "focus": "se accidental"
+    },
+    {
+      "id": "se-1-t038",
+      "en": "The ice melted.",
+      "answers": [
+        "el hielo se derritió",
+        "el hielo se ha derretido",
+        "se derritió el hielo"
+      ],
+      "key": [
+        "derr"
+      ],
+      "hints": [
+        {
+          "word": "melted",
+          "es": "derretir"
+        }
+      ],
+      "focus": "medio (anticausativo)"
+    },
+    {
+      "id": "se-1-t039",
+      "en": "They had a house built.",
+      "answers": [
+        "se construyeron una casa",
+        "se han construido una casa",
+        "se hicieron una casa",
+        "se han hecho una casa"
+      ],
+      "key": [
+        "constru",
+        "hic",
+        "hech"
+      ],
+      "hints": [
+        {
+          "word": "built",
+          "es": "construir"
+        }
+      ],
+      "focus": "causativo"
+    },
+    {
+      "id": "se-1-t040",
+      "en": "We accidentally broke a window.",
+      "answers": [
+        "se nos rompió una ventana",
+        "se nos ha roto una ventana",
+        "rompimos una ventana sin querer",
+        "hemos roto una ventana sin querer",
+        "sin querer rompimos una ventana",
+        "sin querer hemos roto una ventana"
+      ],
+      "key": [
+        "romp",
+        "rot"
+      ],
+      "hints": [
+        {
+          "word": "accidentally",
+          "es": "sin querer"
+        }
+      ],
+      "focus": "se accidental"
+    }
+  ],
+  "video": {
+    "src": "video/se-1.mp4",
+    "captions": "video/se-1.vtt",
+    "poster": "video/se-1-poster.png"
+  }
+}

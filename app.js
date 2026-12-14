@@ -1,8 +1,8 @@
 "use strict";
-// Each course is a folder (preposiciones/, subjuntivo/) whose index.html sets window.COURSE: its folder name,
+// Each course is a folder (preposiciones/, subjuntivo/, pronominales/) whose index.html sets window.COURSE: its folder name,
 // title, intro HTML and localStorage prefix. Paths to data/, audio/ and video/ are relative to that page.
 const C = window.COURSE;
-const COURSES = [["preposiciones", "Preposiciones"], ["subjuntivo", "Subjuntivo"]];
+const COURSES = [["preposiciones", "Preposiciones"], ["subjuntivo", "Subjuntivo"], ["pronominales", "Pronominales"]];
 const app = document.getElementById("app");
 const cache = {};
 
@@ -66,6 +66,12 @@ function checkTr(value, x) {
   if (answers.some(a => normT(a) === v)) return { status: "ok" };
   const near = answers.find(a => deaccent(normT(a)) === deaccent(v));
   if (near) return { status: "accent", msg: "Revisa las tildes: " + near };
+  // `key` (pronominales): stems of the verb being practised; a word starting with one counts as that verb.
+  if (x.key && x.key.length) {
+    const words = deaccent(v).split(" ");
+    const hasKey = x.key.some(k => words.some(w => w.startsWith(deaccent(k))));
+    return { status: "bad", msg: hasKey ? "✗ El verbo parece correcto; revisa el resto" : "✗ Revisa el verbo" };
+  }
   // `prep` (preposiciones) or `forms` (subjuntivo) lists the key words a correct answer contains.
   const keys = x.prep || (x.forms && withSe(x.forms));
   if (!keys || !keys.length) return { status: "bad" };
@@ -190,7 +196,7 @@ async function renderCategory(id, mode) {
     ? `Traduce al español. Pasa el ratón por las palabras subrayadas para ver una pista
        (o pulsa <kbd>Alt</kbd>+<kbd>H</kbd>). <kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar ·
        <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta · <kbd>Alt</kbd>+<kbd>L</kbd>: escuchar la frase. Si tu traducción es correcta pero no se acepta, pulsa <b>Es correcta</b>.`
-    : `<kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente · <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta · <kbd>Alt</kbd>+<kbd>L</kbd>: escuchar la frase`;
+    : (c.gapHelp ? esc(c.gapHelp) + "<br>" : "") + `<kbd>Tab</kbd> o <kbd>Enter</kbd>: comprobar y pasar a la siguiente · <kbd>Shift</kbd>+<kbd>Enter</kbd>: mostrar la respuesta · <kbd>Alt</kbd>+<kbd>L</kbd>: escuchar la frase`;
 
   app.innerHTML = header + `
     <details class="rules"><summary>Reglas</summary>${rules}</details>

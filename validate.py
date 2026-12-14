@@ -1,25 +1,31 @@
 #!/usr/bin/env python3
-"""Check every topic of both courses against <course>/data/SCHEMA.md.
+"""Check every topic of every course against <course>/data/SCHEMA.md.
 
-    python3 validate.py              # both courses
+    python3 validate.py              # all courses
     python3 validate.py subjuntivo   # one course
 """
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).parent
-COURSES = {"preposiciones": HERE / "preposiciones" / "data", "subjuntivo": HERE / "subjuntivo" / "data"}
+COURSES = {name: HERE / name / "data" for name in ("preposiciones", "subjuntivo", "pronominales")}
 errors = []
 topic_ids = set()
+
+
+def deaccent(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c))
 
 
 def lower_strings(xs):
     return bool(xs) and all(isinstance(a, str) and a and a == a.strip().lower() for a in xs)
 
 
-def check_topic(root, cid, subj):
+def check_topic(root, cid, course):
+    subj = course == "subjuntivo"
     path = root / f"{cid}.json"
     try:
         d = json.loads(path.read_text())
@@ -65,6 +71,11 @@ def check_topic(root, cid, subj):
         for h in x.get("hints", []):
             if h.get("word") not in x.get("en", ""):
                 errors.append(f"{where}: hint word {h.get('word')!r} not in sentence")
+        stems = x.get("key") or []
+        if course == "pronominales" and not stems:
+            errors.append(f"{where}: missing key (verb stems)")
+        if stems and not any(deaccent(w).startswith(deaccent(k)) for w in ans[0].split() for k in stems):
+            errors.append(f"{where}: canonical answer has no word starting with any of {stems}")
         key = "forms" if subj else "prep"
         keys = x.get(key) or []
         if subj and not keys:
@@ -86,7 +97,7 @@ for course in sys.argv[1:] or COURSES:
     root = COURSES[course]
     print(f"== {course}")
     for cid in json.loads((root / "categories.json").read_text()):
-        total += check_topic(root, cid, course == "subjuntivo")
+        total += check_topic(root, cid, course)
 
 print(f"{'total':26} {total:3} items")
 for e in errors:

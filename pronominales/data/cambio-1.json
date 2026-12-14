@@ -1,0 +1,1443 @@
+{
+  "id": "cambio-1",
+  "title": "Verbos de cambio I: los seis verbos",
+  "description": "Ponerse, quedarse, hacerse, volverse, convertirse en y llegar a ser: cuál usar según el tipo de cambio.",
+  "source": "https://espanol.lingolia.com/es/gramatica/verbos/verbos-de-cambio",
+  "gapHelp": "Escribe el verbo de cambio conjugado, con su pronombre (por ejemplo, «se puso» o «se convirtió en»). Si hay un infinitivo entre paréntesis, conjúgalo.",
+  "rules": [
+    {
+      "title": "Cambio de estado (≈ estar): ponerse y quedarse",
+      "intro": "Describen un cambio en el estado de una persona o cosa. El resultado se puede decir con estar: Se ha puesto triste → Está triste. Se ha quedado ciego → Está ciego.",
+      "items": [
+        {
+          "rule": "**ponerse** + adjetivo: cambio rápido y normalmente pasajero (color, aspecto, ánimo, salud)",
+          "examples": [
+            "Antes del examen **se puso** muy nervioso.",
+            "Ayer **me puse** enferma."
+          ]
+        },
+        {
+          "rule": "**quedarse** + adjetivo: el estado en que queda alguien después del cambio; a menudo una pérdida o algo inesperado",
+          "examples": [
+            "Mi padre **se quedó** calvo a los veinticinco años.",
+            "Mi prima **se ha quedado** embarazada."
+          ]
+        },
+        {
+          "rule": "**ponerse** o **quedarse** con emociones: ponerse se fija en el momento del cambio, quedarse en cómo se queda la persona",
+          "examples": [
+            "Al oír la noticia **se puso** muy triste.",
+            "Después de hablar con el médico **se quedó** más tranquila."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cambio de cualidad (≈ ser): hacerse, volverse, convertirse, llegar a ser",
+      "intro": "Describen un cambio más profundo o duradero: de profesión, de ideas, de carácter o de naturaleza. El resultado se dice con ser: Se ha hecho budista → Es budista.",
+      "items": [
+        {
+          "rule": "**hacerse** + sustantivo o adjetivo: cambio gradual y voluntario, por decisión o esfuerzo propio (profesión, religión, ideología, rico, famoso)",
+          "examples": [
+            "Como su madre, Jacinto **se ha hecho** profesor.",
+            "**Se hizo** rica con su nueva patente."
+          ]
+        },
+        {
+          "rule": "**volverse** + adjetivo (o un/una + sustantivo): cambio de carácter o de comportamiento que no depende de la voluntad, causado por las circunstancias",
+          "examples": [
+            "Con la edad, mi abuelo **se ha vuelto** muy desconfiado.",
+            "Con tanto trabajo **me voy a volver** loca."
+          ]
+        },
+        {
+          "rule": "**convertirse en** + sustantivo: transformación radical o completa, a veces casi mágica",
+          "examples": [
+            "El gusano **se convierte en** mariposa.",
+            "A 100 grados el agua **se convierte en** vapor."
+          ]
+        },
+        {
+          "rule": "**llegar a ser** + sustantivo o adjetivo: el final de un proceso largo, casi siempre positivo y con esfuerzo",
+          "examples": [
+            "Con mucho trabajo **llegó a ser** directora del hospital."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Cómo elegir?",
+      "intro": "Hazte dos preguntas: ¿el resultado se dice con estar o con ser? Y después: ¿el cambio es pasajero, voluntario, involuntario, radical o la meta de un largo camino?",
+      "items": [
+        {
+          "rule": "con estar, el momento del cambio → **ponerse**; el estado que resulta, a menudo permanente → **quedarse**",
+          "examples": [
+            "Está nervioso → **Se ha puesto** nervioso.",
+            "Está ciego → **Se ha quedado** ciego."
+          ]
+        },
+        {
+          "rule": "con ser, un cambio voluntario → **hacerse**; un cambio de carácter involuntario → **volverse**",
+          "examples": [
+            "**Se hizo** vegetariano por convicción.",
+            "**Se volvió** muy tacaño con los años."
+          ]
+        },
+        {
+          "rule": "con ser, una transformación → **convertirse en**; una meta alcanzada → **llegar a ser**",
+          "examples": [
+            "La reunión **se convirtió en** una pelea.",
+            "**Llegó a ser** campeona del mundo."
+          ]
+        },
+        {
+          "rule": "profesiones y religiones: **hacerse** (o **llegar a ser**), nunca ponerse ni volverse",
+          "examples": [
+            "Ana estudió Derecho y **se hizo** abogada."
+          ]
+        },
+        {
+          "rule": "ponerse no va con sustantivos: con un sustantivo, **convertirse en**, **hacerse** o **llegar a ser**",
+          "examples": [
+            "El pueblo **se ha convertido en** un destino turístico."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "cambio-1-001",
+      "sentence": "Cuando el profesor le hizo una pregunta delante de toda la clase, Lucía ___ muy roja.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "cambio rápido y pasajero de color",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-002",
+      "sentence": "Mi abuelo ___ ciego a los ochenta años, pero sigue saliendo a pasear solo.",
+      "answers": [
+        "se quedó",
+        "se ha quedado"
+      ],
+      "explanation": "estado resultante, una pérdida permanente",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-003",
+      "sentence": "Después de muchos años viviendo en Japón, Marta ___ budista.",
+      "answers": [
+        "se hizo",
+        "se ha hecho"
+      ],
+      "explanation": "cambio voluntario de religión",
+      "verb": "hacerse + religión"
+    },
+    {
+      "id": "cambio-1-004",
+      "sentence": "Desde que ganó la lotería, mi vecino ___ muy desconfiado: cree que todos quieren su dinero.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter causado por las circunstancias",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-005",
+      "sentence": "A cero grados, el agua ___ hielo.",
+      "answers": [
+        "se convierte en"
+      ],
+      "explanation": "transformación completa de la materia",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-006",
+      "sentence": "Con mucho esfuerzo, la hija de unos inmigrantes pobres ___ presidenta del país.",
+      "answers": [
+        "llegó a ser",
+        "se convirtió en",
+        "ha llegado a ser",
+        "se ha convertido en"
+      ],
+      "explanation": "meta alcanzada tras un largo proceso",
+      "verb": "llegar a ser + sustantivo"
+    },
+    {
+      "id": "cambio-1-007",
+      "sentence": "Cuando oyó que su hijo había tenido un accidente, ___ pálida.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "cambio repentino de color",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-008",
+      "sentence": "Mi hermana ___ embarazada el año pasado y ahora tiene un bebé precioso.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "quedarse embarazada: expresión fija",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-009",
+      "sentence": "Ana estudió Derecho en Salamanca y ___ abogada.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "profesión elegida voluntariamente",
+      "verb": "hacerse + profesión"
+    },
+    {
+      "id": "cambio-1-010",
+      "sentence": "Antes era muy simpático, pero con la fama ___ insoportable.",
+      "answers": [
+        "se volvió",
+        "se ha vuelto"
+      ],
+      "explanation": "cambio de carácter no buscado",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-011",
+      "sentence": "En el cuento, la rana ___ príncipe cuando la princesa la besó.",
+      "answers": [
+        "se convirtió en"
+      ],
+      "explanation": "transformación mágica",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-012",
+      "sentence": "Al oír la buena noticia, todos ___ muy contentos.",
+      "answers": [
+        "se pusieron",
+        "se quedaron"
+      ],
+      "explanation": "reacción emocional en el momento",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-013",
+      "sentence": "Tras la muerte de su marido, Carmen ___ viuda con tres hijos pequeños.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "estado resultante de una pérdida",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-014",
+      "sentence": "No le gustaba su trabajo en el banco, así que dejó la oficina y ___ actor.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "cambio de profesión voluntario",
+      "verb": "hacerse + profesión"
+    },
+    {
+      "id": "cambio-1-015",
+      "sentence": "Con tantos problemas en la empresa, mi jefe ___ una persona muy nerviosa.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter involuntario",
+      "verb": "volverse + un/una + sustantivo"
+    },
+    {
+      "id": "cambio-1-016",
+      "sentence": "En veinte años, el pequeño pueblo de pescadores ___ un destino turístico muy popular.",
+      "answers": [
+        "se ha convertido en",
+        "se convirtió en"
+      ],
+      "explanation": "transformación completa",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-017",
+      "sentence": "Si sigues entrenando así, algún día ___ un gran futbolista.",
+      "answers": [
+        "llegarás a ser",
+        "te convertirás en"
+      ],
+      "explanation": "meta futura tras mucho esfuerzo",
+      "verb": "llegar a ser + sustantivo"
+    },
+    {
+      "id": "cambio-1-018",
+      "sentence": "¿Por qué ___ tan serio de repente? ¿He dicho algo malo?",
+      "answers": [
+        "te has puesto",
+        "te pones",
+        "te pusiste"
+      ],
+      "explanation": "cambio de ánimo repentino",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-019",
+      "sentence": "Después del accidente de moto, mi tío ___ sordo de un oído.",
+      "answers": [
+        "se quedó",
+        "se ha quedado"
+      ],
+      "explanation": "pérdida física permanente",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-020",
+      "sentence": "Mi primo ___ musulmán poco antes de casarse.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "cambio voluntario de religión",
+      "verb": "hacerse + religión"
+    },
+    {
+      "id": "cambio-1-021",
+      "sentence": "Con la edad, mi gato ___ muy perezoso: ahora duerme todo el día.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter con el tiempo",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-022",
+      "sentence": "Lo que empezó como una broma ___ un problema muy serio.",
+      "answers": [
+        "se convirtió en",
+        "se ha convertido en"
+      ],
+      "explanation": "transformación radical de una situación",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-023",
+      "sentence": "Picasso ___ uno de los pintores más importantes del siglo XX.",
+      "answers": [
+        "llegó a ser",
+        "se convirtió en"
+      ],
+      "explanation": "culminación de una carrera",
+      "verb": "llegar a ser + sustantivo"
+    },
+    {
+      "id": "cambio-1-024",
+      "sentence": "Mi madre ___ muy enferma la semana pasada y tuvo que ir al hospital.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "cambio de salud",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-025",
+      "sentence": "Cuando se fue la luz, la casa ___ completamente a oscuras.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "estado en que queda algo tras un cambio",
+      "verb": "quedarse + estado"
+    },
+    {
+      "id": "cambio-1-026",
+      "sentence": "Mi vecino ___ rico vendiendo pisos en la costa.",
+      "answers": [
+        "se hizo",
+        "se ha hecho"
+      ],
+      "explanation": "hacerse rico: con esfuerzo propio",
+      "verb": "hacerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-027",
+      "sentence": "Desde que empezó a salir con esa gente, tu hermano ___ muy agresivo.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter por las circunstancias",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-028",
+      "sentence": "En solo veinte años, la pequeña empresa familiar ___ una multinacional.",
+      "answers": [
+        "se convirtió en",
+        "llegó a ser",
+        "se ha convertido en",
+        "ha llegado a ser"
+      ],
+      "explanation": "transformación completa",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-029",
+      "sentence": "Cada vez que tiene que hablar en público, Pablo ___ muy nervioso.",
+      "answers": [
+        "se pone"
+      ],
+      "explanation": "estado pasajero que se repite",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-030",
+      "sentence": "El niño se cayó del árbol y ___ cojo durante varias semanas.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "estado resultante de un accidente",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-031",
+      "sentence": "Después de estudiar teología durante años, ___ sacerdote.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "decisión personal, cambio gradual",
+      "verb": "hacerse + profesión"
+    },
+    {
+      "id": "cambio-1-032",
+      "sentence": "Ha tenido tantos desengaños que ___ muy pesimista.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter involuntario",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-033",
+      "sentence": "En pocos meses, la canción de aquel grupo desconocido ___ un éxito mundial.",
+      "answers": [
+        "se convirtió en"
+      ],
+      "explanation": "transformación radical y rápida",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-034",
+      "sentence": "Mi sueño es ___ cirujana en un gran hospital.",
+      "answers": [
+        "llegar a ser",
+        "hacerme",
+        "convertirme en"
+      ],
+      "explanation": "meta a largo plazo",
+      "verb": "llegar a ser + sustantivo"
+    },
+    {
+      "id": "cambio-1-035",
+      "sentence": "Esta mañana el cielo ___ gris de repente y empezó a llover.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "cambio rápido de color",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-036",
+      "sentence": "Durante las vacaciones comí tanto que ___ gordísimo.",
+      "answers": [
+        "me puse"
+      ],
+      "explanation": "cambio de aspecto físico",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-037",
+      "sentence": "Cuando le dijeron que tenía que repetir el examen, ___ muy decepcionada.",
+      "answers": [
+        "se quedó",
+        "se puso"
+      ],
+      "explanation": "cómo queda alguien después de una noticia",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-038",
+      "sentence": "Julia era católica, pero a los treinta años ___ protestante.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "cambio voluntario de religión",
+      "verb": "hacerse + religión"
+    },
+    {
+      "id": "cambio-1-039",
+      "sentence": "Desde que tiene novia, Pablo ___ muy romántico.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-040",
+      "sentence": "Tras el terremoto, el centro de la ciudad ___ un montón de ruinas.",
+      "answers": [
+        "se convirtió en",
+        "quedó convertido en"
+      ],
+      "explanation": "transformación radical",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-041",
+      "sentence": "Gracias a su talento y disciplina, ___ la mejor bailarina de la compañía.",
+      "answers": [
+        "llegó a ser",
+        "se convirtió en"
+      ],
+      "explanation": "meta alcanzada con esfuerzo",
+      "verb": "llegar a ser + sustantivo"
+    },
+    {
+      "id": "cambio-1-042",
+      "sentence": "Mis padres ___ muy tristes cuando me fui a vivir al extranjero.",
+      "answers": [
+        "se pusieron",
+        "se quedaron"
+      ],
+      "explanation": "reacción emocional",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-043",
+      "sentence": "El accidente fue tan grave que el conductor ___ paralítico.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "pérdida física permanente",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-044",
+      "sentence": "A los cuarenta años decidió cambiar de vida y ___ vegetariano.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "cambio de ideas voluntario",
+      "verb": "hacerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-045",
+      "sentence": "Con los años, mi tía ___ muy rara: ya casi no sale de casa.",
+      "answers": [
+        "se ha vuelto",
+        "se volvió"
+      ],
+      "explanation": "cambio de carácter con el tiempo",
+      "verb": "volverse + adjetivo"
+    },
+    {
+      "id": "cambio-1-046",
+      "sentence": "Durante la noche bajó la temperatura y la lluvia ___ nieve.",
+      "answers": [
+        "se convirtió en"
+      ],
+      "explanation": "transformación de la materia",
+      "verb": "convertirse en + sustantivo"
+    },
+    {
+      "id": "cambio-1-047",
+      "sentence": "Aunque empezó como camarero, con los años ___ director del hotel.",
+      "answers": [
+        "llegó a ser",
+        "se convirtió en"
+      ],
+      "explanation": "final de un proceso largo",
+      "verb": "llegar a ser + sustantivo"
+    },
+    {
+      "id": "cambio-1-048",
+      "sentence": "Ayer ___ enferma y no pude ir a clase.",
+      "answers": [
+        "me puse"
+      ],
+      "explanation": "cambio de salud",
+      "verb": "ponerse + adjetivo"
+    },
+    {
+      "id": "cambio-1-049",
+      "sentence": "Después de la operación, el paciente ___ muy débil durante unos días.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "estado en que queda alguien",
+      "verb": "quedarse + adjetivo"
+    },
+    {
+      "id": "cambio-1-050",
+      "sentence": "Pedro estudió periodismo y ___ famoso con su programa de radio.",
+      "answers": [
+        "se hizo",
+        "se volvió"
+      ],
+      "explanation": "hacerse famoso: gracias a su trabajo",
+      "verb": "hacerse + adjetivo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "cambio-1-t001",
+      "en": "He went red.",
+      "answers": [
+        "se puso rojo",
+        "se ha puesto rojo"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "red",
+          "es": "rojo"
+        }
+      ],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t002",
+      "en": "My grandfather went deaf.",
+      "answers": [
+        "mi abuelo se quedó sordo",
+        "mi abuelo se ha quedado sordo"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "deaf",
+          "es": "sordo"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t003",
+      "en": "She became a doctor.",
+      "answers": [
+        "se hizo médica",
+        "se hizo doctora",
+        "se ha hecho médica",
+        "se ha hecho doctora",
+        "llegó a ser médica",
+        "llegó a ser doctora",
+        "ha llegado a ser médica",
+        "ha llegado a ser doctora"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "lleg"
+      ],
+      "hints": [],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t004",
+      "en": "He has become very selfish.",
+      "answers": [
+        "se ha vuelto muy egoísta"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [
+        {
+          "word": "selfish",
+          "es": "egoísta"
+        }
+      ],
+      "focus": "volverse"
+    },
+    {
+      "id": "cambio-1-t005",
+      "en": "The frog turned into a prince.",
+      "answers": [
+        "la rana se convirtió en un príncipe",
+        "la rana se convirtió en príncipe",
+        "la rana se ha convertido en un príncipe",
+        "la rana se ha convertido en príncipe"
+      ],
+      "key": [
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "frog",
+          "es": "la rana"
+        }
+      ],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "cambio-1-t006",
+      "en": "She became president of the company.",
+      "answers": [
+        "llegó a ser presidenta de la empresa",
+        "ha llegado a ser presidenta de la empresa",
+        "se convirtió en la presidenta de la empresa",
+        "se convirtió en presidenta de la empresa",
+        "se ha convertido en la presidenta de la empresa",
+        "se ha convertido en presidenta de la empresa"
+      ],
+      "key": [
+        "lleg",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "company",
+          "es": "la empresa"
+        }
+      ],
+      "focus": "llegar a ser"
+    },
+    {
+      "id": "cambio-1-t007",
+      "en": "I got very nervous.",
+      "answers": [
+        "me puse muy nervioso",
+        "me puse muy nerviosa",
+        "me he puesto muy nervioso",
+        "me he puesto muy nerviosa"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t008",
+      "en": "She got pregnant.",
+      "answers": [
+        "se quedó embarazada",
+        "se ha quedado embarazada"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "pregnant",
+          "es": "embarazada"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t009",
+      "en": "My uncle became a Buddhist.",
+      "answers": [
+        "mi tío se hizo budista",
+        "mi tío se ha hecho budista",
+        "mi tío se convirtió al budismo",
+        "mi tío se ha convertido al budismo"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "Buddhist",
+          "es": "budista"
+        }
+      ],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t010",
+      "en": "The city has become very expensive.",
+      "answers": [
+        "la ciudad se ha vuelto muy cara"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [],
+      "focus": "volverse"
+    },
+    {
+      "id": "cambio-1-t011",
+      "en": "The water turned into ice.",
+      "answers": [
+        "el agua se convirtió en hielo",
+        "el agua se ha convertido en hielo"
+      ],
+      "key": [
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "ice",
+          "es": "el hielo"
+        }
+      ],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "cambio-1-t012",
+      "en": "He wants to become a great writer.",
+      "answers": [
+        "quiere llegar a ser un gran escritor",
+        "quiere convertirse en un gran escritor",
+        "se quiere convertir en un gran escritor"
+      ],
+      "key": [
+        "lleg",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [],
+      "focus": "llegar a ser"
+    },
+    {
+      "id": "cambio-1-t013",
+      "en": "The children got sad.",
+      "answers": [
+        "los niños se pusieron tristes",
+        "los niños se han puesto tristes",
+        "los niños se quedaron tristes",
+        "los niños se han quedado tristes"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues",
+        "qued"
+      ],
+      "hints": [],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t014",
+      "en": "He went bald very young.",
+      "answers": [
+        "se quedó calvo muy joven",
+        "se ha quedado calvo muy joven",
+        "muy joven se quedó calvo"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "bald",
+          "es": "calvo"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t015",
+      "en": "They got rich.",
+      "answers": [
+        "se hicieron ricos",
+        "se han hecho ricos",
+        "se hicieron ricas",
+        "se han hecho ricas"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t016",
+      "en": "My neighbour has become very strange.",
+      "answers": [
+        "mi vecino se ha vuelto muy raro",
+        "mi vecino se ha vuelto muy rara",
+        "mi vecina se ha vuelto muy raro",
+        "mi vecina se ha vuelto muy rara"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [
+        {
+          "word": "strange",
+          "es": "raro"
+        }
+      ],
+      "focus": "volverse"
+    },
+    {
+      "id": "cambio-1-t017",
+      "en": "Their house became a hotel.",
+      "answers": [
+        "su casa se convirtió en un hotel",
+        "su casa se ha convertido en un hotel"
+      ],
+      "key": [
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "cambio-1-t018",
+      "en": "She became the best player on the team.",
+      "answers": [
+        "llegó a ser la mejor jugadora del equipo",
+        "ha llegado a ser la mejor jugadora del equipo",
+        "se convirtió en la mejor jugadora del equipo",
+        "se ha convertido en la mejor jugadora del equipo"
+      ],
+      "key": [
+        "lleg",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "player",
+          "es": "la jugadora"
+        }
+      ],
+      "focus": "llegar a ser"
+    },
+    {
+      "id": "cambio-1-t019",
+      "en": "The sky turned grey.",
+      "answers": [
+        "el cielo se puso gris",
+        "el cielo se ha puesto gris"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "grey",
+          "es": "gris"
+        }
+      ],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t020",
+      "en": "My aunt was left a widow.",
+      "answers": [
+        "mi tía se quedó viuda",
+        "mi tía se ha quedado viuda"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "widow",
+          "es": "viuda"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t021",
+      "en": "He became a lawyer.",
+      "answers": [
+        "se hizo abogado",
+        "se ha hecho abogado"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [
+        {
+          "word": "lawyer",
+          "es": "el abogado"
+        }
+      ],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t022",
+      "en": "With age, she became more patient.",
+      "answers": [
+        "con la edad, se volvió más paciente",
+        "con la edad, se ha vuelto más paciente",
+        "con la edad se volvió más paciente",
+        "con la edad se ha vuelto más paciente"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [],
+      "focus": "volverse"
+    },
+    {
+      "id": "cambio-1-t023",
+      "en": "The joke turned into a problem.",
+      "answers": [
+        "la broma se convirtió en un problema",
+        "la broma se ha convertido en un problema"
+      ],
+      "key": [
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "joke",
+          "es": "la broma"
+        }
+      ],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "cambio-1-t024",
+      "en": "Will he become famous?",
+      "answers": [
+        "llegará a ser famoso",
+        "se hará famoso"
+      ],
+      "key": [
+        "lleg",
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [],
+      "focus": "llegar a ser"
+    },
+    {
+      "id": "cambio-1-t025",
+      "en": "I got sick on holiday.",
+      "answers": [
+        "me puse enfermo de vacaciones",
+        "me puse enfermo en vacaciones",
+        "me puse enfermo en las vacaciones",
+        "me puse enferma de vacaciones",
+        "me puse enferma en vacaciones",
+        "me puse enferma en las vacaciones",
+        "me puse malo de vacaciones",
+        "me puse malo en vacaciones",
+        "me puse malo en las vacaciones",
+        "me puse mala de vacaciones",
+        "me puse mala en vacaciones",
+        "me puse mala en las vacaciones",
+        "me he puesto enfermo de vacaciones",
+        "me he puesto enfermo en vacaciones",
+        "me he puesto enfermo en las vacaciones",
+        "me he puesto enferma de vacaciones",
+        "me he puesto enferma en vacaciones",
+        "me he puesto enferma en las vacaciones",
+        "me he puesto malo de vacaciones",
+        "me he puesto malo en vacaciones",
+        "me he puesto malo en las vacaciones",
+        "me he puesto mala de vacaciones",
+        "me he puesto mala en vacaciones",
+        "me he puesto mala en las vacaciones"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "sick",
+          "es": "enfermo"
+        }
+      ],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t026",
+      "en": "The old man went blind.",
+      "answers": [
+        "el anciano se quedó ciego",
+        "el anciano se ha quedado ciego",
+        "el viejo se quedó ciego",
+        "el viejo se ha quedado ciego",
+        "el hombre mayor se quedó ciego",
+        "el hombre mayor se ha quedado ciego"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "old man",
+          "es": "el anciano"
+        },
+        {
+          "word": "blind",
+          "es": "ciego"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t027",
+      "en": "My brother became a vegetarian.",
+      "answers": [
+        "mi hermano se hizo vegetariano",
+        "mi hermano se ha hecho vegetariano",
+        "mi hermano se volvió vegetariano",
+        "mi hermano se ha vuelto vegetariano"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t028",
+      "en": "My boss has become very demanding.",
+      "answers": [
+        "mi jefe se ha vuelto muy exigente",
+        "mi jefa se ha vuelto muy exigente"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [
+        {
+          "word": "demanding",
+          "es": "exigente"
+        }
+      ],
+      "focus": "volverse"
+    },
+    {
+      "id": "cambio-1-t029",
+      "en": "Her dream came true.",
+      "answers": [
+        "su sueño se hizo realidad",
+        "su sueño se ha hecho realidad",
+        "su sueño se convirtió en realidad",
+        "su sueño se ha convertido en realidad"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "dream",
+          "es": "el sueño"
+        }
+      ],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "cambio-1-t030",
+      "en": "He became director of the museum.",
+      "answers": [
+        "llegó a ser el director del museo",
+        "llegó a ser director del museo",
+        "ha llegado a ser el director del museo",
+        "ha llegado a ser director del museo",
+        "se convirtió en el director del museo",
+        "se convirtió en director del museo",
+        "se ha convertido en el director del museo",
+        "se ha convertido en director del museo"
+      ],
+      "key": [
+        "lleg",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [],
+      "focus": "llegar a ser"
+    },
+    {
+      "id": "cambio-1-t031",
+      "en": "She got very happy.",
+      "answers": [
+        "se puso muy contenta",
+        "se puso muy feliz",
+        "se ha puesto muy contenta",
+        "se ha puesto muy feliz"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t032",
+      "en": "The child was left alone at home.",
+      "answers": [
+        "el niño se quedó solo en casa",
+        "la niña se quedó sola en casa",
+        "el niño se ha quedado solo en casa",
+        "la niña se ha quedado sola en casa"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "alone",
+          "es": "solo"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t033",
+      "en": "She became a nun.",
+      "answers": [
+        "se hizo monja",
+        "se ha hecho monja"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [
+        {
+          "word": "nun",
+          "es": "la monja"
+        }
+      ],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t034",
+      "en": "He went crazy.",
+      "answers": [
+        "se volvió loco",
+        "se ha vuelto loco"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [
+        {
+          "word": "crazy",
+          "es": "loco"
+        }
+      ],
+      "focus": "volverse"
+    },
+    {
+      "id": "cambio-1-t035",
+      "en": "The meeting turned into a fight.",
+      "answers": [
+        "la reunión se convirtió en una pelea",
+        "la reunión se convirtió en una discusión",
+        "la reunión se convirtió en una bronca",
+        "la reunión se ha convertido en una pelea",
+        "la reunión se ha convertido en una discusión",
+        "la reunión se ha convertido en una bronca"
+      ],
+      "key": [
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "fight",
+          "es": "la pelea"
+        }
+      ],
+      "focus": "convertirse en"
+    },
+    {
+      "id": "cambio-1-t036",
+      "en": "She wants to become a pilot.",
+      "answers": [
+        "quiere hacerse piloto",
+        "quiere llegar a ser piloto",
+        "se quiere hacer piloto"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "lleg"
+      ],
+      "hints": [
+        {
+          "word": "pilot",
+          "es": "piloto"
+        }
+      ],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t037",
+      "en": "The traffic light turned green.",
+      "answers": [
+        "el semáforo se puso verde",
+        "el semáforo se ha puesto verde"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "traffic light",
+          "es": "el semáforo"
+        }
+      ],
+      "focus": "ponerse"
+    },
+    {
+      "id": "cambio-1-t038",
+      "en": "My grandmother was left very weak.",
+      "answers": [
+        "mi abuela se quedó muy débil",
+        "mi abuela se ha quedado muy débil"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "weak",
+          "es": "débil"
+        }
+      ],
+      "focus": "quedarse"
+    },
+    {
+      "id": "cambio-1-t039",
+      "en": "She became a journalist.",
+      "answers": [
+        "se hizo periodista",
+        "se ha hecho periodista"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [
+        {
+          "word": "journalist",
+          "es": "periodista"
+        }
+      ],
+      "focus": "hacerse"
+    },
+    {
+      "id": "cambio-1-t040",
+      "en": "The internet has become essential.",
+      "answers": [
+        "internet se ha vuelto imprescindible",
+        "internet se ha vuelto esencial",
+        "internet se ha convertido en algo imprescindible",
+        "internet se ha convertido en algo esencial"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt",
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "essential",
+          "es": "imprescindible"
+        }
+      ],
+      "focus": "volverse"
+    }
+  ],
+  "video": {
+    "src": "video/cambio-1.mp4",
+    "captions": "video/cambio-1.vtt",
+    "poster": "video/cambio-1-poster.png"
+  }
+}

@@ -1,0 +1,1501 @@
+{
+  "id": "cambio-2",
+  "title": "Verbos de cambio II: expresiones y otros verbos",
+  "description": "Ponerse y quedarse con preposición, expresiones fijas, hacerse de noche, convertirse a y verbos que expresan un cambio por sí solos.",
+  "source": "https://espanol.lingolia.com/es/gramatica/verbos/verbos-de-cambio/lista-de-verbos-de-cambio",
+  "gapHelp": "Escribe el verbo de cambio conjugado, con su pronombre (por ejemplo, «se puso» o «se convirtió en»). Si hay un infinitivo entre paréntesis, conjúgalo.",
+  "rules": [
+    {
+      "title": "ponerse con preposición o infinitivo",
+      "items": [
+        {
+          "rule": "**ponerse de** / **ponerse en** + sustantivo: de moda, de pie, de rodillas, de buen o mal humor, de parto, en forma",
+          "examples": [
+            "Las chaquetas vaqueras **se han puesto** de moda otra vez.",
+            "Este verano quiero **ponerme** en forma."
+          ]
+        },
+        {
+          "rule": "**ponerse a** + infinitivo: empezar una acción, a menudo de repente",
+          "examples": [
+            "Mientras paseábamos **se puso** a llover."
+          ]
+        },
+        {
+          "rule": "**ponerse a** dieta: empezar una dieta",
+          "examples": [
+            "Después de Navidad mucha gente **se pone** a dieta."
+          ]
+        },
+        {
+          "rule": "**poner de los nervios** (sin se): algo o alguien te irrita mucho",
+          "examples": [
+            "El ruido de las obras me **pone** de los nervios."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expresiones con ponerse",
+      "items": [
+        {
+          "rule": "**ponerse como un tomate**: ponerse rojo de vergüenza",
+          "examples": [
+            "En el examen oral **me puse** como un tomate."
+          ]
+        },
+        {
+          "rule": "**ponerse como una fiera**: enfadarse muchísimo",
+          "examples": [
+            "Cancelaron mi vuelo y **me puse** como una fiera."
+          ]
+        },
+        {
+          "rule": "**ponerse morado**: comer muchísimo",
+          "examples": [
+            "En la boda **nos pusimos** morados."
+          ]
+        },
+        {
+          "rule": "**ponerse malo**: enfermar; de la comida, estropearse",
+          "examples": [
+            "La manzana **se ha puesto** mala con el calor."
+          ]
+        },
+        {
+          "rule": "**ponerse guapo**: arreglarse para una ocasión",
+          "examples": [
+            "Todos **se pusieron** guapos para la boda."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "quedarse con preposición",
+      "intro": "Con quedarse el foco está en el resultado: cómo queda la persona después de lo que ha pasado.",
+      "items": [
+        {
+          "rule": "**quedarse sin** + sustantivo: perder o acabar algo (sin dinero, sin trabajo, sin batería, sin palabras, sin habla)",
+          "examples": [
+            "**Me he quedado** sin batería en mitad de la llamada."
+          ]
+        },
+        {
+          "rule": "**quedarse sin blanca**: quedarse sin dinero",
+          "examples": [
+            "Me compré un coche y **me quedé** sin blanca."
+          ]
+        },
+        {
+          "rule": "**quedarse en blanco**: no poder recordar nada",
+          "examples": [
+            "Había estudiado mucho, pero en el examen **me quedé** en blanco."
+          ]
+        },
+        {
+          "rule": "**quedarse en paro**: perder el trabajo",
+          "examples": [
+            "Después de diez años en la fábrica, María **se ha quedado** en paro."
+          ]
+        },
+        {
+          "rule": "**quedarse en los huesos**: adelgazar muchísimo",
+          "examples": [
+            "Con tanto estrés **te has quedado** en los huesos."
+          ]
+        },
+        {
+          "rule": "**quedarse de piedra** / **quedarse a cuadros**: quedarse muy sorprendido",
+          "examples": [
+            "**Me quedé** de piedra cuando vi el precio."
+          ]
+        },
+        {
+          "rule": "**quedarse a gusto**: sentirse satisfecho o aliviado",
+          "examples": [
+            "Le dije lo que pensaba y **me quedé** a gusto."
+          ]
+        },
+        {
+          "rule": "**quedarse** + boquiabierto, atónito, perplejo, helado: quedarse muy sorprendido",
+          "examples": [
+            "**Nos quedamos** boquiabiertos delante de la Alhambra."
+          ]
+        },
+        {
+          "rule": "**quedarse dormido**: dormirse, a menudo sin querer",
+          "examples": [
+            "**Me quedé** dormido en el autobús."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "hacerse, volverse y convertirse: casos especiales",
+      "items": [
+        {
+          "rule": "**hacerse de día** / **hacerse de noche** / **hacerse tarde**: cambios naturales del tiempo (impersonal, siempre en tercera persona singular)",
+          "examples": [
+            "En invierno **se hace** de noche muy pronto.",
+            "Vámonos, que **se hace** tarde."
+          ]
+        },
+        {
+          "rule": "**hacerse realidad**: cumplirse un sueño o un deseo (también convertirse en realidad)",
+          "examples": [
+            "Nuestro sueño **se ha hecho** realidad."
+          ]
+        },
+        {
+          "rule": "**hacerse mayor** / **hacerse viejo**: envejecer",
+          "examples": [
+            "Mis padres **se han hecho** mayores."
+          ]
+        },
+        {
+          "rule": "**hacerse amigo de**: empezar una amistad",
+          "examples": [
+            "En el viaje **se hizo** amiga de una chica australiana."
+          ]
+        },
+        {
+          "rule": "**hacerse de oro**: ganar muchísimo dinero",
+          "examples": [
+            "El inventor **se hizo** de oro con su patente."
+          ]
+        },
+        {
+          "rule": "**convertirse a** + religión o ideología: cambiar de religión",
+          "examples": [
+            "Tras su viaje a Laos, Marina **se convirtió** al budismo."
+          ]
+        },
+        {
+          "rule": "**volverse loco**: perder la razón, también en sentido figurado",
+          "examples": [
+            "Con este ruido **me voy a volver** loco."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos que expresan el cambio por sí solos",
+      "intro": "Muchos verbos pronominales ya contienen el cambio de estado, sin ponerse ni quedarse. El resultado se dice con estar: Se enfadó → Está enfadado. Algunos verbos de cambio no llevan se: adelgazar, engordar, envejecer, enrojecer.",
+      "items": [
+        {
+          "rule": "**enfadarse**, **alegrarse**, **aburrirse**, **cansarse**, **preocuparse**, **enamorarse**: cambios de ánimo",
+          "examples": [
+            "Mi madre **se enfadó** porque llegué tarde."
+          ]
+        },
+        {
+          "rule": "**dormirse**, **despertarse**, **sentarse**, **levantarse**, **tumbarse**: cambios de estado físico o de posición",
+          "examples": [
+            "**Me dormí** viendo la película."
+          ]
+        },
+        {
+          "rule": "**mojarse**, **secarse**, **romperse**, **enfriarse**, **calentarse**, **apagarse**: cambios en las cosas",
+          "examples": [
+            "La sopa **se ha enfriado**."
+          ]
+        },
+        {
+          "rule": "**enriquecerse**, **empobrecerse**: hacerse rico o pobre",
+          "examples": [
+            "Con la crisis muchas familias **se empobrecieron**."
+          ]
+        },
+        {
+          "rule": "**adelgazar**, **engordar**, **envejecer**, **enrojecer** (sin se): cambios físicos",
+          "examples": [
+            "Ha **adelgazado** diez kilos.",
+            "Al oír su nombre, **enrojeció**."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "cambio-2-001",
+      "sentence": "Las faldas largas ___ de moda otra vez este año.",
+      "answers": [
+        "se han puesto"
+      ],
+      "explanation": "empezar a estar de moda",
+      "verb": "ponerse de moda"
+    },
+    {
+      "id": "cambio-2-002",
+      "sentence": "Cuando entró la reina en la sala, todos ___ de pie.",
+      "answers": [
+        "se pusieron"
+      ],
+      "explanation": "levantarse",
+      "verb": "ponerse de pie"
+    },
+    {
+      "id": "cambio-2-003",
+      "sentence": "Estaba hablando con su jefe y de repente ___ a llorar.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "empezar de repente",
+      "verb": "ponerse a + infinitivo"
+    },
+    {
+      "id": "cambio-2-004",
+      "sentence": "Llevábamos una hora en la playa cuando ___ a llover.",
+      "answers": [
+        "se puso",
+        "empezó"
+      ],
+      "explanation": "empezar de repente",
+      "verb": "ponerse a + infinitivo"
+    },
+    {
+      "id": "cambio-2-005",
+      "sentence": "Después de Navidad, muchas personas ___ a dieta.",
+      "answers": [
+        "se ponen"
+      ],
+      "explanation": "empezar una dieta",
+      "verb": "ponerse a dieta"
+    },
+    {
+      "id": "cambio-2-006",
+      "sentence": "Este verano quiero ___ en forma para correr una maratón.",
+      "answers": [
+        "ponerme"
+      ],
+      "explanation": "mejorar la forma física",
+      "verb": "ponerse en forma"
+    },
+    {
+      "id": "cambio-2-007",
+      "sentence": "Mi hermana ___ de parto en mitad de la cena de Nochebuena.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "empezar el parto",
+      "verb": "ponerse de parto"
+    },
+    {
+      "id": "cambio-2-008",
+      "sentence": "El ruido de las obras me ___ de los nervios.",
+      "answers": [
+        "pone",
+        "está poniendo"
+      ],
+      "explanation": "sin se: el ruido me irrita",
+      "verb": "poner de los nervios"
+    },
+    {
+      "id": "cambio-2-009",
+      "sentence": "Cuando el profesor leyó mi redacción en voz alta, ___ como un tomate.",
+      "answers": [
+        "me puse"
+      ],
+      "explanation": "ponerse rojo de vergüenza",
+      "verb": "ponerse como un tomate"
+    },
+    {
+      "id": "cambio-2-010",
+      "sentence": "Cancelaron nuestro vuelo y mi padre ___ como una fiera.",
+      "answers": [
+        "se puso"
+      ],
+      "explanation": "enfadarse muchísimo",
+      "verb": "ponerse como una fiera"
+    },
+    {
+      "id": "cambio-2-011",
+      "sentence": "En la boda de mi prima ___ morados: había comida para un regimiento.",
+      "answers": [
+        "nos pusimos"
+      ],
+      "explanation": "comer muchísimo",
+      "verb": "ponerse morado"
+    },
+    {
+      "id": "cambio-2-012",
+      "sentence": "No dejes la leche fuera de la nevera, que ___ mala.",
+      "answers": [
+        "se pone",
+        "se pondrá",
+        "se va a poner"
+      ],
+      "explanation": "estropearse la comida",
+      "verb": "ponerse malo"
+    },
+    {
+      "id": "cambio-2-013",
+      "sentence": "Todos ___ muy guapos para la fiesta de fin de año.",
+      "answers": [
+        "se pusieron"
+      ],
+      "explanation": "arreglarse para una ocasión",
+      "verb": "ponerse guapo"
+    },
+    {
+      "id": "cambio-2-014",
+      "sentence": "Me compré un coche nuevo y ___ sin blanca.",
+      "answers": [
+        "me quedé",
+        "me he quedado"
+      ],
+      "explanation": "quedarse sin dinero",
+      "verb": "quedarse sin blanca"
+    },
+    {
+      "id": "cambio-2-015",
+      "sentence": "Había estudiado muchísimo, pero en el examen ___ en blanco.",
+      "answers": [
+        "me quedé"
+      ],
+      "explanation": "no poder recordar nada",
+      "verb": "quedarse en blanco"
+    },
+    {
+      "id": "cambio-2-016",
+      "sentence": "Cerraron la fábrica y mi padre ___ en paro.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "perder el trabajo",
+      "verb": "quedarse en paro"
+    },
+    {
+      "id": "cambio-2-017",
+      "sentence": "Con tanto estrés, ___ en los huesos: tienes que comer más.",
+      "answers": [
+        "te has quedado"
+      ],
+      "explanation": "adelgazar muchísimo",
+      "verb": "quedarse en los huesos"
+    },
+    {
+      "id": "cambio-2-018",
+      "sentence": "Cuando vi el precio de las entradas, ___ de piedra.",
+      "answers": [
+        "me quedé"
+      ],
+      "explanation": "quedarse muy sorprendido",
+      "verb": "quedarse de piedra"
+    },
+    {
+      "id": "cambio-2-019",
+      "sentence": "___ a cuadros cuando me dijeron que había suspendido.",
+      "answers": [
+        "me quedé"
+      ],
+      "explanation": "quedarse muy sorprendido",
+      "verb": "quedarse a cuadros"
+    },
+    {
+      "id": "cambio-2-020",
+      "sentence": "Le dije por fin todo lo que pensaba y ___ a gusto.",
+      "answers": [
+        "me quedé"
+      ],
+      "explanation": "sentirse aliviado",
+      "verb": "quedarse a gusto"
+    },
+    {
+      "id": "cambio-2-021",
+      "sentence": "Antes de terminar la clase, ¿alguien ___ con alguna duda?",
+      "answers": [
+        "se ha quedado",
+        "se queda"
+      ],
+      "explanation": "seguir teniendo una duda",
+      "verb": "quedarse con una duda"
+    },
+    {
+      "id": "cambio-2-022",
+      "sentence": "Mi móvil ___ sin batería en mitad de la llamada.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "acabarse algo",
+      "verb": "quedarse sin + sustantivo"
+    },
+    {
+      "id": "cambio-2-023",
+      "sentence": "Al encontrarse después de veinte años, las dos amigas ___ sin habla.",
+      "answers": [
+        "se quedaron"
+      ],
+      "explanation": "no poder hablar de la sorpresa",
+      "verb": "quedarse sin habla"
+    },
+    {
+      "id": "cambio-2-024",
+      "sentence": "Los turistas ___ boquiabiertos delante de la Alhambra.",
+      "answers": [
+        "se quedaron"
+      ],
+      "explanation": "quedarse muy sorprendido",
+      "verb": "quedarse boquiabierto"
+    },
+    {
+      "id": "cambio-2-025",
+      "sentence": "Pablo estaba tan cansado que ___ dormido en el autobús.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "dormirse sin querer",
+      "verb": "quedarse dormido"
+    },
+    {
+      "id": "cambio-2-026",
+      "sentence": "Cuando le contamos la verdad, ___ perplejo y no supo qué decir.",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "quedarse confuso y sorprendido",
+      "verb": "quedarse perplejo"
+    },
+    {
+      "id": "cambio-2-027",
+      "sentence": "Mis padres se fueron de viaje y ___ solo en casa todo el fin de semana.",
+      "answers": [
+        "me quedé"
+      ],
+      "explanation": "estado en que queda alguien",
+      "verb": "quedarse solo"
+    },
+    {
+      "id": "cambio-2-028",
+      "sentence": "En invierno ___ de noche a las seis de la tarde.",
+      "answers": [
+        "se hace"
+      ],
+      "explanation": "cambio natural, impersonal",
+      "verb": "hacerse de noche"
+    },
+    {
+      "id": "cambio-2-029",
+      "sentence": "Vámonos ya, que ___ tarde.",
+      "answers": [
+        "se hace",
+        "se está haciendo"
+      ],
+      "explanation": "cambio natural, impersonal",
+      "verb": "hacerse tarde"
+    },
+    {
+      "id": "cambio-2-030",
+      "sentence": "En verano ___ de día muy temprano.",
+      "answers": [
+        "se hace"
+      ],
+      "explanation": "cambio natural, impersonal",
+      "verb": "hacerse de día"
+    },
+    {
+      "id": "cambio-2-031",
+      "sentence": "Por fin nuestro sueño de tener una casa en el campo ___ realidad.",
+      "answers": [
+        "se ha hecho",
+        "se hizo",
+        "se ha convertido en",
+        "se convirtió en"
+      ],
+      "explanation": "cumplirse un sueño",
+      "verb": "hacerse realidad"
+    },
+    {
+      "id": "cambio-2-032",
+      "sentence": "Mis padres ___ mayores y ya no pueden vivir solos.",
+      "answers": [
+        "se han hecho",
+        "se están haciendo"
+      ],
+      "explanation": "envejecer",
+      "verb": "hacerse mayor"
+    },
+    {
+      "id": "cambio-2-033",
+      "sentence": "En el viaje, Laura ___ amiga de una chica australiana.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "empezar una amistad",
+      "verb": "hacerse amigo de"
+    },
+    {
+      "id": "cambio-2-034",
+      "sentence": "El inventor de aquel aparato ___ de oro con su patente.",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "ganar muchísimo dinero",
+      "verb": "hacerse de oro"
+    },
+    {
+      "id": "cambio-2-035",
+      "sentence": "Tras su viaje a la India, mi tía ___ al hinduismo.",
+      "answers": [
+        "se convirtió"
+      ],
+      "explanation": "cambiar de religión",
+      "verb": "convertirse a + religión"
+    },
+    {
+      "id": "cambio-2-036",
+      "sentence": "Con este ruido constante, ___ loco.",
+      "answers": [
+        "me voy a volver",
+        "voy a volverme",
+        "me vuelvo"
+      ],
+      "explanation": "perder la razón",
+      "verb": "volverse loco"
+    },
+    {
+      "id": "cambio-2-037",
+      "sentence": "Mi madre ___ mucho cuando llegué tarde.",
+      "hint": "enfadarse",
+      "answers": [
+        "se enfadó"
+      ],
+      "explanation": "cambio de ánimo",
+      "verb": "enfadarse"
+    },
+    {
+      "id": "cambio-2-038",
+      "sentence": "¡Qué bien! ___ mucho de verte.",
+      "hint": "alegrarse",
+      "answers": [
+        "me alegro"
+      ],
+      "explanation": "cambio de ánimo",
+      "verb": "alegrarse"
+    },
+    {
+      "id": "cambio-2-039",
+      "sentence": "Marta y Luis ___ durante un viaje a Italia.",
+      "hint": "enamorarse",
+      "answers": [
+        "se enamoraron"
+      ],
+      "explanation": "cambio de sentimientos",
+      "verb": "enamorarse"
+    },
+    {
+      "id": "cambio-2-040",
+      "sentence": "Anoche ___ viendo una película.",
+      "hint": "dormirse",
+      "answers": [
+        "me dormí",
+        "me quedé dormido",
+        "me quedé dormida"
+      ],
+      "explanation": "pasar de despierto a dormido",
+      "verb": "dormirse"
+    },
+    {
+      "id": "cambio-2-041",
+      "sentence": "La sopa ___: caliéntala un poco.",
+      "hint": "enfriarse",
+      "answers": [
+        "se ha enfriado"
+      ],
+      "explanation": "pasar de caliente a frío",
+      "verb": "enfriarse"
+    },
+    {
+      "id": "cambio-2-042",
+      "sentence": "Salí sin paraguas y ___ de pies a cabeza.",
+      "hint": "mojarse",
+      "answers": [
+        "me mojé"
+      ],
+      "explanation": "pasar de seco a mojado",
+      "verb": "mojarse"
+    },
+    {
+      "id": "cambio-2-043",
+      "sentence": "Los niños ___ mucho en el museo.",
+      "hint": "aburrirse",
+      "answers": [
+        "se aburrieron"
+      ],
+      "explanation": "cambio de ánimo",
+      "verb": "aburrirse"
+    },
+    {
+      "id": "cambio-2-044",
+      "sentence": "El vaso ___ al caer al suelo.",
+      "hint": "romperse",
+      "answers": [
+        "se rompió"
+      ],
+      "explanation": "cambio en una cosa",
+      "verb": "romperse"
+    },
+    {
+      "id": "cambio-2-045",
+      "sentence": "Abuela, ___ aquí, en el sillón.",
+      "hint": "sentarse",
+      "answers": [
+        "siéntate",
+        "siéntese"
+      ],
+      "explanation": "cambio de posición; imperativo",
+      "verb": "sentarse"
+    },
+    {
+      "id": "cambio-2-046",
+      "sentence": "___ de esperar y me fui a casa.",
+      "hint": "cansarse",
+      "answers": [
+        "me cansé"
+      ],
+      "explanation": "cambio de estado físico o de ánimo",
+      "verb": "cansarse"
+    },
+    {
+      "id": "cambio-2-047",
+      "sentence": "Con la crisis, muchas familias ___.",
+      "hint": "empobrecerse",
+      "answers": [
+        "se empobrecieron",
+        "se han empobrecido"
+      ],
+      "explanation": "hacerse pobre",
+      "verb": "empobrecerse"
+    },
+    {
+      "id": "cambio-2-048",
+      "sentence": "Desde que hace deporte, ha ___ diez kilos.",
+      "hint": "adelgazar",
+      "answers": [
+        "adelgazado"
+      ],
+      "explanation": "verbo de cambio sin se",
+      "verb": "adelgazar"
+    },
+    {
+      "id": "cambio-2-049",
+      "sentence": "Mi abuelo ___ mucho en los últimos meses.",
+      "hint": "envejecer",
+      "answers": [
+        "ha envejecido"
+      ],
+      "explanation": "verbo de cambio sin se",
+      "verb": "envejecer"
+    },
+    {
+      "id": "cambio-2-050",
+      "sentence": "Al oír su nombre, la niña ___.",
+      "hint": "enrojecer",
+      "answers": [
+        "enrojeció"
+      ],
+      "explanation": "verbo de cambio sin se",
+      "verb": "enrojecer"
+    }
+  ],
+  "translations": [
+    {
+      "id": "cambio-2-t001",
+      "en": "Long skirts have become fashionable again.",
+      "answers": [
+        "las faldas largas se han puesto de moda otra vez",
+        "las faldas largas se han puesto de moda de nuevo"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "skirts",
+          "es": "las faldas"
+        },
+        {
+          "word": "fashionable",
+          "es": "de moda"
+        }
+      ],
+      "focus": "ponerse de moda"
+    },
+    {
+      "id": "cambio-2-t002",
+      "en": "Everyone stood up.",
+      "answers": [
+        "todos se pusieron de pie",
+        "todos se puso de pie",
+        "todo el mundo se pusieron de pie",
+        "todo el mundo se puso de pie",
+        "todos se levantaron",
+        "todos se levantó",
+        "todo el mundo se levantaron",
+        "todo el mundo se levantó"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues",
+        "levant"
+      ],
+      "hints": [],
+      "focus": "ponerse de pie"
+    },
+    {
+      "id": "cambio-2-t003",
+      "en": "It suddenly started to rain.",
+      "answers": [
+        "de repente se puso a llover",
+        "de pronto se puso a llover",
+        "se puso a llover de repente",
+        "de repente empezó a llover",
+        "de pronto empezó a llover",
+        "empezó a llover de repente"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues",
+        "empez"
+      ],
+      "hints": [
+        {
+          "word": "suddenly",
+          "es": "de repente"
+        }
+      ],
+      "focus": "ponerse a + infinitivo"
+    },
+    {
+      "id": "cambio-2-t004",
+      "en": "I want to get in shape.",
+      "answers": [
+        "quiero ponerme en forma",
+        "me quiero poner en forma"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "shape",
+          "es": "la forma"
+        }
+      ],
+      "focus": "ponerse en forma"
+    },
+    {
+      "id": "cambio-2-t005",
+      "en": "She went on a diet.",
+      "answers": [
+        "se puso a dieta",
+        "se ha puesto a dieta"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [],
+      "focus": "ponerse a dieta"
+    },
+    {
+      "id": "cambio-2-t006",
+      "en": "I turned as red as a tomato.",
+      "answers": [
+        "me puse rojo como un tomate",
+        "me puse roja como un tomate",
+        "me puse como un tomate"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "tomato",
+          "es": "el tomate"
+        }
+      ],
+      "focus": "ponerse como un tomate"
+    },
+    {
+      "id": "cambio-2-t007",
+      "en": "He became furious.",
+      "answers": [
+        "se puso como una fiera",
+        "se puso hecho una fiera",
+        "se puso furioso"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "furious",
+          "es": "una fiera"
+        }
+      ],
+      "focus": "ponerse como una fiera"
+    },
+    {
+      "id": "cambio-2-t008",
+      "en": "The fish has gone bad.",
+      "answers": [
+        "el pescado se ha puesto malo",
+        "el pescado se ha estropeado"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues",
+        "estrope"
+      ],
+      "hints": [
+        {
+          "word": "fish",
+          "es": "el pescado"
+        }
+      ],
+      "focus": "ponerse malo"
+    },
+    {
+      "id": "cambio-2-t009",
+      "en": "That noise gets on my nerves.",
+      "answers": [
+        "ese ruido me pone de los nervios",
+        "ese ruido me pone nervioso",
+        "ese ruido me pone nerviosa"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "nerves",
+          "es": "los nervios"
+        }
+      ],
+      "focus": "poner de los nervios"
+    },
+    {
+      "id": "cambio-2-t010",
+      "en": "I've run out of money.",
+      "answers": [
+        "me he quedado sin dinero",
+        "me he quedado sin blanca"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [],
+      "focus": "quedarse sin"
+    },
+    {
+      "id": "cambio-2-t011",
+      "en": "My mind went blank.",
+      "answers": [
+        "me quedé en blanco",
+        "me he quedado en blanco"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [],
+      "focus": "quedarse en blanco"
+    },
+    {
+      "id": "cambio-2-t012",
+      "en": "He lost his job.",
+      "answers": [
+        "se quedó en paro",
+        "se quedó sin trabajo",
+        "se ha quedado en paro",
+        "se ha quedado sin trabajo",
+        "perdió su trabajo",
+        "perdió el trabajo",
+        "ha perdido su trabajo",
+        "ha perdido el trabajo"
+      ],
+      "key": [
+        "qued",
+        "perd"
+      ],
+      "hints": [],
+      "focus": "quedarse en paro"
+    },
+    {
+      "id": "cambio-2-t013",
+      "en": "We were speechless.",
+      "answers": [
+        "nos quedamos sin palabras",
+        "nos quedamos sin habla",
+        "nos hemos quedado sin palabras",
+        "nos hemos quedado sin habla"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [],
+      "focus": "quedarse sin habla"
+    },
+    {
+      "id": "cambio-2-t014",
+      "en": "I was stunned.",
+      "answers": [
+        "me quedé de piedra",
+        "me quedé helado",
+        "me quedé helada",
+        "me quedé atónito",
+        "me quedé atónita",
+        "me quedé boquiabierto",
+        "me quedé boquiabierta",
+        "me quedé a cuadros",
+        "me he quedado de piedra",
+        "me he quedado helado",
+        "me he quedado helada",
+        "me he quedado atónito",
+        "me he quedado atónita",
+        "me he quedado boquiabierto",
+        "me he quedado boquiabierta",
+        "me he quedado a cuadros"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "stunned",
+          "es": "de piedra"
+        }
+      ],
+      "focus": "quedarse de piedra"
+    },
+    {
+      "id": "cambio-2-t015",
+      "en": "My phone ran out of battery.",
+      "answers": [
+        "mi móvil se quedó sin batería",
+        "mi móvil se ha quedado sin batería",
+        "mi teléfono se quedó sin batería",
+        "mi teléfono se ha quedado sin batería"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [
+        {
+          "word": "battery",
+          "es": "la batería"
+        }
+      ],
+      "focus": "quedarse sin"
+    },
+    {
+      "id": "cambio-2-t016",
+      "en": "She fell asleep on the sofa.",
+      "answers": [
+        "se durmió en el sofá",
+        "se ha dormido en el sofá",
+        "se quedó dormida en el sofá",
+        "se ha quedado dormida en el sofá"
+      ],
+      "key": [
+        "qued",
+        "dorm",
+        "durm"
+      ],
+      "hints": [
+        {
+          "word": "sofa",
+          "es": "el sofá"
+        }
+      ],
+      "focus": "quedarse dormido / dormirse"
+    },
+    {
+      "id": "cambio-2-t017",
+      "en": "You've got very thin.",
+      "answers": [
+        "te has quedado en los huesos",
+        "te has quedado muy delgado",
+        "te has quedado muy delgada",
+        "has adelgazado mucho",
+        "se ha quedado en los huesos",
+        "se ha quedado muy delgado",
+        "se ha quedado muy delgada",
+        "ha adelgazado mucho"
+      ],
+      "key": [
+        "qued",
+        "adelgaz"
+      ],
+      "hints": [
+        {
+          "word": "thin",
+          "es": "delgado"
+        }
+      ],
+      "focus": "quedarse en los huesos"
+    },
+    {
+      "id": "cambio-2-t018",
+      "en": "It gets dark very early in winter.",
+      "answers": [
+        "en invierno se hace de noche muy pronto",
+        "en invierno se hace de noche muy temprano",
+        "se hace de noche muy pronto en invierno",
+        "se hace de noche muy temprano en invierno",
+        "en invierno oscurece muy pronto",
+        "en invierno oscurece muy temprano"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "oscurec"
+      ],
+      "hints": [
+        {
+          "word": "dark",
+          "es": "de noche"
+        }
+      ],
+      "focus": "hacerse de noche"
+    },
+    {
+      "id": "cambio-2-t019",
+      "en": "It's getting late.",
+      "answers": [
+        "se hace tarde",
+        "se está haciendo tarde"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [],
+      "focus": "hacerse tarde"
+    },
+    {
+      "id": "cambio-2-t020",
+      "en": "Our dream came true.",
+      "answers": [
+        "nuestro sueño se hizo realidad",
+        "nuestro sueño se ha hecho realidad",
+        "nuestro sueño se convirtió en realidad",
+        "nuestro sueño se ha convertido en realidad",
+        "nuestro sueño se cumplió",
+        "nuestro sueño se ha cumplido"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "convert",
+        "convier",
+        "convirt",
+        "cumpl"
+      ],
+      "hints": [
+        {
+          "word": "dream",
+          "es": "el sueño"
+        }
+      ],
+      "focus": "hacerse realidad"
+    },
+    {
+      "id": "cambio-2-t021",
+      "en": "My parents are getting old.",
+      "answers": [
+        "mis padres se están haciendo mayores",
+        "mis padres se están haciendo viejos",
+        "mis padres se hacen mayores",
+        "mis padres se hacen viejos",
+        "mis padres están envejeciendo"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har",
+        "envejec"
+      ],
+      "hints": [],
+      "focus": "hacerse mayor"
+    },
+    {
+      "id": "cambio-2-t022",
+      "en": "She became friends with her neighbour.",
+      "answers": [
+        "se hizo amiga de su vecina",
+        "se hizo amiga de su vecino",
+        "se ha hecho amiga de su vecina",
+        "se ha hecho amiga de su vecino"
+      ],
+      "key": [
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [],
+      "focus": "hacerse amigo de"
+    },
+    {
+      "id": "cambio-2-t023",
+      "en": "He converted to Buddhism.",
+      "answers": [
+        "se convirtió al budismo",
+        "se ha convertido al budismo"
+      ],
+      "key": [
+        "convert",
+        "convier",
+        "convirt"
+      ],
+      "hints": [
+        {
+          "word": "Buddhism",
+          "es": "el budismo"
+        }
+      ],
+      "focus": "convertirse a"
+    },
+    {
+      "id": "cambio-2-t024",
+      "en": "I'm going to go crazy.",
+      "answers": [
+        "me voy a volver loco",
+        "me voy a volver loca",
+        "voy a volverme loco",
+        "voy a volverme loca"
+      ],
+      "key": [
+        "vuelv",
+        "volv",
+        "vuelt"
+      ],
+      "hints": [
+        {
+          "word": "crazy",
+          "es": "loco"
+        }
+      ],
+      "focus": "volverse loco"
+    },
+    {
+      "id": "cambio-2-t025",
+      "en": "She got angry with me.",
+      "answers": [
+        "se enfadó conmigo",
+        "se ha enfadado conmigo",
+        "se enojó conmigo",
+        "se ha enojado conmigo",
+        "se puso furiosa conmigo"
+      ],
+      "key": [
+        "enfad",
+        "enoj",
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [],
+      "focus": "enfadarse"
+    },
+    {
+      "id": "cambio-2-t026",
+      "en": "They fell in love in Paris.",
+      "answers": [
+        "se enamoraron en parís"
+      ],
+      "key": [
+        "enamor"
+      ],
+      "hints": [],
+      "focus": "enamorarse"
+    },
+    {
+      "id": "cambio-2-t027",
+      "en": "The coffee has gone cold.",
+      "answers": [
+        "el café se ha enfriado",
+        "el café se ha quedado frío"
+      ],
+      "key": [
+        "enfri",
+        "qued"
+      ],
+      "hints": [],
+      "focus": "enfriarse"
+    },
+    {
+      "id": "cambio-2-t028",
+      "en": "We got wet.",
+      "answers": [
+        "nos mojamos",
+        "nos hemos mojado"
+      ],
+      "key": [
+        "moj"
+      ],
+      "hints": [],
+      "focus": "mojarse"
+    },
+    {
+      "id": "cambio-2-t029",
+      "en": "The children got bored.",
+      "answers": [
+        "los niños se aburrieron",
+        "los niños se han aburrido"
+      ],
+      "key": [
+        "aburr"
+      ],
+      "hints": [],
+      "focus": "aburrirse"
+    },
+    {
+      "id": "cambio-2-t030",
+      "en": "I got tired of waiting.",
+      "answers": [
+        "me cansé de esperar",
+        "me he cansado de esperar"
+      ],
+      "key": [
+        "cans"
+      ],
+      "hints": [],
+      "focus": "cansarse"
+    },
+    {
+      "id": "cambio-2-t031",
+      "en": "The glass broke.",
+      "answers": [
+        "el vaso se rompió",
+        "el vaso se ha roto"
+      ],
+      "key": [
+        "romp",
+        "rot"
+      ],
+      "hints": [
+        {
+          "word": "glass",
+          "es": "el vaso"
+        }
+      ],
+      "focus": "romperse"
+    },
+    {
+      "id": "cambio-2-t032",
+      "en": "He has lost a lot of weight.",
+      "answers": [
+        "ha adelgazado mucho",
+        "ha perdido mucho de peso",
+        "ha perdido mucho peso",
+        "ha bajado mucho de peso",
+        "ha bajado mucho peso"
+      ],
+      "key": [
+        "adelgaz",
+        "perd",
+        "baj"
+      ],
+      "hints": [
+        {
+          "word": "weight",
+          "es": "el peso"
+        }
+      ],
+      "focus": "adelgazar"
+    },
+    {
+      "id": "cambio-2-t033",
+      "en": "I've put on weight.",
+      "answers": [
+        "he engordado",
+        "he ganado peso",
+        "he subido de peso",
+        "me he puesto gordo",
+        "me he puesto gorda"
+      ],
+      "key": [
+        "engord",
+        "gan",
+        "sub",
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [],
+      "focus": "engordar"
+    },
+    {
+      "id": "cambio-2-t034",
+      "en": "The light went out.",
+      "answers": [
+        "la luz se apagó",
+        "la luz se ha apagado",
+        "se fue la luz",
+        "se ha ido la luz"
+      ],
+      "key": [
+        "apag",
+        "fue",
+        "ido"
+      ],
+      "hints": [],
+      "focus": "apagarse"
+    },
+    {
+      "id": "cambio-2-t035",
+      "en": "My grandmother has aged a lot.",
+      "answers": [
+        "mi abuela ha envejecido mucho",
+        "mi abuela se ha hecho muy mayor"
+      ],
+      "key": [
+        "envejec",
+        "hac",
+        "hic",
+        "hiz",
+        "hech",
+        "har"
+      ],
+      "hints": [
+        {
+          "word": "aged",
+          "es": "envejecer"
+        }
+      ],
+      "focus": "envejecer"
+    },
+    {
+      "id": "cambio-2-t036",
+      "en": "I'm glad to see you.",
+      "answers": [
+        "me alegro de verte",
+        "me alegro de verle",
+        "me alegro de verla",
+        "me alegro de veros",
+        "me alegro de verlos",
+        "me alegro de verlas",
+        "me alegra verte"
+      ],
+      "key": [
+        "alegr"
+      ],
+      "hints": [],
+      "focus": "alegrarse"
+    },
+    {
+      "id": "cambio-2-t037",
+      "en": "She went into labour.",
+      "answers": [
+        "se puso de parto",
+        "se ha puesto de parto"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "labour",
+          "es": "el parto"
+        }
+      ],
+      "focus": "ponerse de parto"
+    },
+    {
+      "id": "cambio-2-t038",
+      "en": "We stuffed ourselves at the wedding.",
+      "answers": [
+        "nos pusimos morados en la boda",
+        "nos hemos puesto morados en la boda"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues"
+      ],
+      "hints": [
+        {
+          "word": "stuffed ourselves",
+          "es": "(expresión con un color)"
+        },
+        {
+          "word": "wedding",
+          "es": "la boda"
+        }
+      ],
+      "focus": "ponerse morado"
+    },
+    {
+      "id": "cambio-2-t039",
+      "en": "Everyone dressed up for the party.",
+      "answers": [
+        "todos se pusieron guapos para la fiesta",
+        "todo el mundo se puso guapo para la fiesta",
+        "todos se arreglaron para la fiesta",
+        "todo el mundo se arregló para la fiesta"
+      ],
+      "key": [
+        "pon",
+        "pus",
+        "pues",
+        "arregl"
+      ],
+      "hints": [
+        {
+          "word": "dressed up",
+          "es": "ponerse guapo"
+        }
+      ],
+      "focus": "ponerse guapo"
+    },
+    {
+      "id": "cambio-2-t040",
+      "en": "He was left alone.",
+      "answers": [
+        "se quedó solo",
+        "se ha quedado solo"
+      ],
+      "key": [
+        "qued"
+      ],
+      "hints": [],
+      "focus": "quedarse solo"
+    }
+  ],
+  "video": {
+    "src": "video/cambio-2.mp4",
+    "captions": "video/cambio-2.vtt",
+    "poster": "video/cambio-2-poster.png"
+  }
+}

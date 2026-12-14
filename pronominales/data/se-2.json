@@ -1,0 +1,1311 @@
+{
+  "id": "se-2",
+  "title": "Valores de se II: impersonal y pasiva refleja",
+  "description": "Se vive bien, se venden pisos, se busca a los culpables: cuándo el verbo va en singular y cuándo concuerda.",
+  "source": "https://www.rae.es/espanol-al-dia/se-venden-casas-se-buscan-actores-frente-se-busca-los-culpables",
+  "gapHelp": "Escribe se + el verbo entre paréntesis conjugado. Fíjate en lo que va detrás: ¿una cosa, varias cosas, a + personas o nada? De eso depende el singular o el plural.",
+  "rules": [
+    {
+      "title": "Se impersonal: la gente en general",
+      "intro": "Se con el verbo en tercera persona del singular y sin sujeto: la acción la hace la gente en general, o uno. El verbo va siempre en singular.",
+      "items": [
+        {
+          "rule": "se con un verbo intransitivo: se vive, se come, se trabaja, se está, se tarda",
+          "examples": [
+            "En España **se cena** muy tarde.",
+            "Aquí **se está** muy bien."
+          ]
+        },
+        {
+          "rule": "se con a y una persona: el verbo sigue en singular aunque las personas sean varias",
+          "examples": [
+            "**Se busca** a los culpables.",
+            "Ayer **se detuvo** a tres sospechosos."
+          ]
+        },
+        {
+          "rule": "se con que o con un infinitivo: se dice que, se cree que, se sabe que, se prohíbe fumar",
+          "examples": [
+            "**Se dice** que va a llover.",
+            "**Se prohíbe** fumar."
+          ]
+        },
+        {
+          "rule": "con un verbo que ya lleva se no se puede repetir: se usa uno, la gente o tú",
+          "examples": [
+            "En verano **uno se acuesta** más tarde. (no: se se acuesta)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pasiva refleja: la cosa es el sujeto",
+      "intro": "Se con un verbo transitivo y una cosa. La cosa es el sujeto gramatical y el verbo concuerda con ella: singular con una cosa, plural con varias. No se dice quién hace la acción.",
+      "items": [
+        {
+          "rule": "singular o plural según la cosa",
+          "examples": [
+            "**Se vende** piso. / **Se venden** pisos."
+          ]
+        },
+        {
+          "rule": "anuncios y carteles: se alquila, se busca, se necesita, se arreglan",
+          "examples": [
+            "**Se necesitan** camareros con experiencia."
+          ]
+        },
+        {
+          "rule": "con poder o deber y un infinitivo, concuerda el verbo conjugado",
+          "examples": [
+            "Desde aquí **se pueden** ver las montañas.",
+            "**Se deben** pagar las facturas antes del día cinco."
+          ]
+        },
+        {
+          "rule": "el sujeto puede ir antes o después del verbo",
+          "examples": [
+            "Las invitaciones **se enviaron** ayer. / **Se enviaron** las invitaciones ayer."
+          ]
+        },
+        {
+          "rule": "si importa quién lo hace, se usa la pasiva con ser y por",
+          "examples": [
+            "La casa fue vendida por la inmobiliaria."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Impersonal o pasiva refleja?",
+      "intro": "Mira lo que va después del verbo.",
+      "items": [
+        {
+          "rule": "una o varias cosas → pasiva refleja, con concordancia",
+          "examples": [
+            "**Se venden** casas."
+          ]
+        },
+        {
+          "rule": "personas concretas con a → impersonal, siempre singular",
+          "examples": [
+            "**Se contrató** a dos profesores nuevos."
+          ]
+        },
+        {
+          "rule": "personas no concretas, sin a → pasiva refleja, con concordancia",
+          "examples": [
+            "**Se buscan** actores para una película."
+          ]
+        },
+        {
+          "rule": "nada, que o un infinitivo → impersonal, singular",
+          "examples": [
+            "**Se trabaja** mucho. / **Se cree** que…"
+          ]
+        },
+        {
+          "rule": "en la calle se oye se vende casas o se alquila habitaciones, pero la norma pide la concordancia",
+          "examples": [
+            "**Se alquilan** habitaciones."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "se-2-001",
+      "sentence": "En Valencia ___ mucho arroz.",
+      "hint": "comer",
+      "answers": [
+        "se come"
+      ],
+      "explanation": "concuerda con arroz, singular",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-002",
+      "sentence": "¿Cómo ___ «thank you» en español?",
+      "hint": "decir",
+      "answers": [
+        "se dice"
+      ],
+      "explanation": "sin sujeto: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-003",
+      "sentence": "Desde mi casa ___ media hora en llegar al centro.",
+      "hint": "tardar",
+      "answers": [
+        "se tarda"
+      ],
+      "explanation": "sin sujeto: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-004",
+      "sentence": "Ayer ___ a tres sospechosos del robo.",
+      "hint": "detener",
+      "answers": [
+        "se detuvo"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-005",
+      "sentence": "En verano uno ___ más tarde.",
+      "hint": "acostarse",
+      "answers": [
+        "se acuesta"
+      ],
+      "explanation": "verbo pronominal: uno se acuesta",
+      "verb": "uno + verbo pronominal"
+    },
+    {
+      "id": "se-2-006",
+      "sentence": "En esta ciudad ___ a mucha gente en bicicleta.",
+      "hint": "ver",
+      "answers": [
+        "se ve"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-007",
+      "sentence": "___ que el ministro va a dimitir.",
+      "hint": "decir",
+      "answers": [
+        "se dice"
+      ],
+      "explanation": "se dice que: singular",
+      "verb": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-008",
+      "sentence": "Las invitaciones ___ la semana pasada.",
+      "hint": "enviar",
+      "answers": [
+        "se enviaron"
+      ],
+      "explanation": "concuerda con las invitaciones",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-009",
+      "sentence": "___ que el incendio fue provocado.",
+      "hint": "sospechar",
+      "answers": [
+        "se sospecha"
+      ],
+      "explanation": "se sospecha que: singular",
+      "verb": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-010",
+      "sentence": "Para el próximo curso ___ a dos profesores nuevos.",
+      "hint": "contratar",
+      "answers": [
+        "se ha contratado",
+        "se contratará",
+        "se contrató"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-011",
+      "sentence": "___ piso de tres habitaciones con terraza.",
+      "hint": "vender",
+      "answers": [
+        "se vende"
+      ],
+      "explanation": "concuerda con piso",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-012",
+      "sentence": "Perdone, ¿por dónde ___ a la estación?",
+      "hint": "ir",
+      "answers": [
+        "se va"
+      ],
+      "explanation": "verbo intransitivo: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-013",
+      "sentence": "Desde mi habitación ___ los coches de la autopista.",
+      "hint": "oír",
+      "answers": [
+        "se oyen"
+      ],
+      "explanation": "concuerda con los coches",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-014",
+      "sentence": "En esta oficina ___ muchísimo.",
+      "hint": "trabajar",
+      "answers": [
+        "se trabaja"
+      ],
+      "explanation": "sin objeto: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-015",
+      "sentence": "Ya ___ los resultados del examen.",
+      "hint": "publicar",
+      "answers": [
+        "se han publicado"
+      ],
+      "explanation": "concuerda con los resultados",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-016",
+      "sentence": "En verano, en esta terraza ___ de maravilla.",
+      "hint": "estar",
+      "answers": [
+        "se está"
+      ],
+      "explanation": "verbo intransitivo: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-017",
+      "sentence": "___ la entrada a menores de dieciocho años.",
+      "hint": "prohibir",
+      "answers": [
+        "se prohíbe"
+      ],
+      "explanation": "concuerda con la entrada",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-018",
+      "sentence": "La semana pasada ___ a todos los candidatos.",
+      "hint": "entrevistar",
+      "answers": [
+        "se entrevistó"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-019",
+      "sentence": "En este bar ___ los mejores churros de Madrid.",
+      "hint": "servir",
+      "answers": [
+        "se sirven"
+      ],
+      "explanation": "concuerda con los churros",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-020",
+      "sentence": "Este año ___ más de mil viviendas nuevas.",
+      "hint": "construir",
+      "answers": [
+        "se han construido",
+        "se construirán",
+        "se construyen"
+      ],
+      "explanation": "concuerda con viviendas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-021",
+      "sentence": "La policía no sabe quién fue: ___ a los responsables del accidente.",
+      "hint": "buscar",
+      "answers": [
+        "se busca"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-022",
+      "sentence": "Al final del curso ___ a los mejores alumnos.",
+      "hint": "premiar",
+      "answers": [
+        "se premia",
+        "se premió",
+        "se premiará"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-023",
+      "sentence": "«Hola» ___ con hache.",
+      "hint": "escribir",
+      "answers": [
+        "se escribe"
+      ],
+      "explanation": "concuerda con hola, singular",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-024",
+      "sentence": "En esta ciudad ___ muchas bicicletas.",
+      "hint": "ver",
+      "answers": [
+        "se ven"
+      ],
+      "explanation": "concuerda con bicicletas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-025",
+      "sentence": "En este restaurante ___ muy bien y no es caro.",
+      "hint": "comer",
+      "answers": [
+        "se come"
+      ],
+      "explanation": "sin objeto: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-026",
+      "sentence": "___ habitaciones para estudiantes.",
+      "hint": "alquilar",
+      "answers": [
+        "se alquilan"
+      ],
+      "explanation": "concuerda con habitaciones",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-027",
+      "sentence": "Estas palabras ___ con tilde.",
+      "hint": "escribir",
+      "answers": [
+        "se escriben"
+      ],
+      "explanation": "concuerda con estas palabras",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-028",
+      "sentence": "En esta biblioteca no ___ hablar en voz alta.",
+      "hint": "poder",
+      "answers": [
+        "se puede"
+      ],
+      "explanation": "+ infinitivo sin objeto: singular",
+      "verb": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-029",
+      "sentence": "___ actores para una película de época.",
+      "hint": "buscar",
+      "answers": [
+        "se buscan"
+      ],
+      "explanation": "personas sin a: concuerda con actores",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-030",
+      "sentence": "En este pueblo ___ dos idiomas.",
+      "hint": "hablar",
+      "answers": [
+        "se hablan"
+      ],
+      "explanation": "concuerda con dos idiomas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-031",
+      "sentence": "Las facturas ___ pagar antes del día cinco.",
+      "hint": "deber",
+      "answers": [
+        "se deben"
+      ],
+      "explanation": "deber concuerda con las facturas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-032",
+      "sentence": "Hoy en día ___ mejor que hace cincuenta años.",
+      "hint": "vivir",
+      "answers": [
+        "se vive"
+      ],
+      "explanation": "verbo intransitivo: singular",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-033",
+      "sentence": "Desde la torre ___ ver todas las montañas.",
+      "hint": "poder",
+      "answers": [
+        "se pueden"
+      ],
+      "explanation": "poder concuerda con las montañas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-034",
+      "sentence": "___ camareros con experiencia.",
+      "hint": "necesitar",
+      "answers": [
+        "se necesitan"
+      ],
+      "explanation": "concuerda con camareros",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-035",
+      "sentence": "En la reunión de ayer ___ varias decisiones importantes.",
+      "hint": "tomar",
+      "answers": [
+        "se tomaron"
+      ],
+      "explanation": "concuerda con decisiones",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-036",
+      "sentence": "En España ___ muy tarde, a veces a las diez.",
+      "hint": "cenar",
+      "answers": [
+        "se cena"
+      ],
+      "explanation": "sin sujeto: la gente en general",
+      "verb": "se impersonal"
+    },
+    {
+      "id": "se-2-037",
+      "sentence": "En esta empresa ___ muy bien a los empleados.",
+      "hint": "tratar",
+      "answers": [
+        "se trata"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-038",
+      "sentence": "El año pasado ___ más coches eléctricos que nunca.",
+      "hint": "vender",
+      "answers": [
+        "se vendieron"
+      ],
+      "explanation": "concuerda con coches",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-039",
+      "sentence": "___ a todos los vecinos a la fiesta del barrio.",
+      "hint": "invitar",
+      "answers": [
+        "se invitó",
+        "se ha invitado",
+        "se invita"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-040",
+      "sentence": "En los hospitales ___ fumar.",
+      "hint": "prohibir",
+      "answers": [
+        "se prohíbe"
+      ],
+      "explanation": "+ infinitivo: singular",
+      "verb": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-041",
+      "sentence": "En esta tienda ___ tarjetas de crédito.",
+      "hint": "aceptar",
+      "answers": [
+        "se aceptan"
+      ],
+      "explanation": "concuerda con tarjetas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-042",
+      "sentence": "___ voluntarios para la carrera solidaria.",
+      "hint": "necesitar",
+      "answers": [
+        "se necesitan"
+      ],
+      "explanation": "personas sin a: concuerda con voluntarios",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-043",
+      "sentence": "Todavía no ___ cuándo abrirá el nuevo aeropuerto.",
+      "hint": "saber",
+      "answers": [
+        "se sabe"
+      ],
+      "explanation": "sin sujeto: singular",
+      "verb": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-044",
+      "sentence": "En la costa ___ muchas sardinas a la plancha.",
+      "hint": "comer",
+      "answers": [
+        "se comen"
+      ],
+      "explanation": "concuerda con sardinas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-045",
+      "sentence": "En urgencias ___ a los pacientes por orden de gravedad.",
+      "hint": "atender",
+      "answers": [
+        "se atiende"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-046",
+      "sentence": "Con el tiempo, uno ___ a todo.",
+      "hint": "acostumbrarse",
+      "answers": [
+        "se acostumbra"
+      ],
+      "explanation": "verbo pronominal: uno se acostumbra",
+      "verb": "uno + verbo pronominal"
+    },
+    {
+      "id": "se-2-047",
+      "sentence": "Ya ___ a los padres de los alumnos.",
+      "hint": "avisar",
+      "answers": [
+        "se ha avisado",
+        "se avisó"
+      ],
+      "explanation": "a + personas: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-048",
+      "sentence": "___ a alguien que hable chino.",
+      "hint": "necesitar",
+      "answers": [
+        "se necesita"
+      ],
+      "explanation": "a + persona: singular",
+      "verb": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-049",
+      "sentence": "En la tienda de la esquina ___ bicicletas.",
+      "hint": "arreglar",
+      "answers": [
+        "se arreglan"
+      ],
+      "explanation": "concuerda con bicicletas",
+      "verb": "pasiva refleja"
+    },
+    {
+      "id": "se-2-050",
+      "sentence": "Antes ___ que la Tierra era plana.",
+      "hint": "creer",
+      "answers": [
+        "se creía"
+      ],
+      "explanation": "se cree que: singular",
+      "verb": "se impersonal + que / infinitivo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "se-2-t001",
+      "en": "People work a lot in this office.",
+      "answers": [
+        "en esta oficina se trabaja mucho",
+        "se trabaja mucho en esta oficina"
+      ],
+      "key": [
+        "trabaj"
+      ],
+      "hints": [],
+      "focus": "se impersonal"
+    },
+    {
+      "id": "se-2-t002",
+      "en": "It takes an hour to get there.",
+      "answers": [
+        "se tarda una hora en llegar",
+        "se tarda una hora en llegar allí",
+        "se tarda una hora en llegar ahí"
+      ],
+      "key": [
+        "tard"
+      ],
+      "hints": [
+        {
+          "word": "takes",
+          "es": "tardar"
+        }
+      ],
+      "focus": "se impersonal"
+    },
+    {
+      "id": "se-2-t003",
+      "en": "It was believed that the Earth was flat.",
+      "answers": [
+        "antes se creía que la tierra era plana",
+        "se creía que la tierra era plana"
+      ],
+      "key": [
+        "cre"
+      ],
+      "hints": [],
+      "focus": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-t004",
+      "en": "Credit cards are accepted.",
+      "answers": [
+        "se aceptan tarjetas de crédito"
+      ],
+      "key": [
+        "acept"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t005",
+      "en": "Entry is forbidden to minors.",
+      "answers": [
+        "se prohíbe la entrada a menores",
+        "se prohíbe la entrada a los menores",
+        "se prohíbe la entrada a menores de edad"
+      ],
+      "key": [
+        "prohib"
+      ],
+      "hints": [
+        {
+          "word": "Entry",
+          "es": "la entrada"
+        },
+        {
+          "word": "minors",
+          "es": "los menores"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t006",
+      "en": "The parents have been informed.",
+      "answers": [
+        "ya se ha avisado a los padres",
+        "ya se ha informado a los padres",
+        "se ha avisado a los padres",
+        "se ha informado a los padres"
+      ],
+      "key": [
+        "avis",
+        "inform"
+      ],
+      "hints": [],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t007",
+      "en": "Smoking is forbidden.",
+      "answers": [
+        "se prohíbe fumar",
+        "está prohibido fumar",
+        "prohibido fumar"
+      ],
+      "key": [
+        "prohib"
+      ],
+      "hints": [
+        {
+          "word": "forbidden",
+          "es": "prohibir"
+        }
+      ],
+      "focus": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-t008",
+      "en": "Volunteers needed.",
+      "answers": [
+        "se necesitan voluntarios",
+        "se buscan voluntarios"
+      ],
+      "key": [
+        "necesit",
+        "busc"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t009",
+      "en": "Someone who speaks Chinese is needed.",
+      "answers": [
+        "se necesita a alguien que hable chino",
+        "se busca a alguien que hable chino",
+        "se necesita alguien que hable chino"
+      ],
+      "key": [
+        "necesit",
+        "busc"
+      ],
+      "hints": [],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t010",
+      "en": "More electric cars were sold than ever.",
+      "answers": [
+        "se vendieron más coches eléctricos que nunca"
+      ],
+      "key": [
+        "vend"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t011",
+      "en": "The invitations were sent last week.",
+      "answers": [
+        "las invitaciones se enviaron la semana pasada",
+        "se enviaron las invitaciones la semana pasada",
+        "la semana pasada se enviaron las invitaciones"
+      ],
+      "key": [
+        "envi"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t012",
+      "en": "The bills must be paid before Friday.",
+      "answers": [
+        "las facturas se deben pagar antes del viernes",
+        "se deben pagar las facturas antes del viernes",
+        "hay que pagar las facturas antes del viernes"
+      ],
+      "key": [
+        "deb",
+        "hay"
+      ],
+      "hints": [
+        {
+          "word": "bills",
+          "es": "las facturas"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t013",
+      "en": "All the neighbours were invited.",
+      "answers": [
+        "se invitó a todos los vecinos",
+        "se ha invitado a todos los vecinos",
+        "invitaron a todos los vecinos",
+        "han invitado a todos los vecinos"
+      ],
+      "key": [
+        "invit"
+      ],
+      "hints": [],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t014",
+      "en": "How do you say window in Spanish?",
+      "answers": [
+        "cómo se dice window en español"
+      ],
+      "key": [
+        "dic"
+      ],
+      "hints": [],
+      "focus": "se impersonal"
+    },
+    {
+      "id": "se-2-t015",
+      "en": "They say it's going to rain.",
+      "answers": [
+        "se dice que va a llover",
+        "dicen que va a llover",
+        "se dice que lloverá",
+        "dicen que lloverá"
+      ],
+      "key": [
+        "dic"
+      ],
+      "hints": [],
+      "focus": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-t016",
+      "en": "Several decisions were made.",
+      "answers": [
+        "se tomaron varias decisiones",
+        "se han tomado varias decisiones"
+      ],
+      "key": [
+        "tom"
+      ],
+      "hints": [
+        {
+          "word": "made",
+          "es": "tomar"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t017",
+      "en": "Waiters wanted.",
+      "answers": [
+        "se buscan camareros",
+        "se necesitan camareros"
+      ],
+      "key": [
+        "busc",
+        "necesit"
+      ],
+      "hints": [
+        {
+          "word": "Waiters",
+          "es": "los camareros"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t018",
+      "en": "You see a lot of people on bikes.",
+      "answers": [
+        "se ve a mucha gente en bici",
+        "se ve a mucha gente en bicicleta",
+        "se ve mucha gente en bici",
+        "se ve mucha gente en bicicleta"
+      ],
+      "key": [
+        "ve"
+      ],
+      "hints": [],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t019",
+      "en": "They are looking for the thieves.",
+      "answers": [
+        "se busca a los ladrones",
+        "buscan a los ladrones",
+        "están buscando a los ladrones"
+      ],
+      "key": [
+        "busc"
+      ],
+      "hints": [
+        {
+          "word": "thieves",
+          "es": "los ladrones"
+        }
+      ],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t020",
+      "en": "People eat late in Spain.",
+      "answers": [
+        "en españa se come tarde",
+        "en españa se cena tarde",
+        "se come tarde en españa",
+        "se cena tarde en españa",
+        "en españa la gente come tarde",
+        "en españa la gente cena tarde"
+      ],
+      "key": [
+        "com",
+        "cen"
+      ],
+      "hints": [],
+      "focus": "se impersonal"
+    },
+    {
+      "id": "se-2-t021",
+      "en": "This word is written with an accent.",
+      "answers": [
+        "esta palabra se escribe con tilde",
+        "esta palabra se escribe con acento"
+      ],
+      "key": [
+        "escrib"
+      ],
+      "hints": [
+        {
+          "word": "accent",
+          "es": "la tilde"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t022",
+      "en": "You get used to everything.",
+      "answers": [
+        "uno se acostumbra a todo",
+        "te acostumbras a todo"
+      ],
+      "key": [
+        "acostumbr"
+      ],
+      "hints": [
+        {
+          "word": "get used",
+          "es": "acostumbrarse"
+        }
+      ],
+      "focus": "uno + verbo pronominal"
+    },
+    {
+      "id": "se-2-t023",
+      "en": "Many houses were built.",
+      "answers": [
+        "se construyeron muchas casas",
+        "se han construido muchas casas"
+      ],
+      "key": [
+        "constru"
+      ],
+      "hints": [
+        {
+          "word": "built",
+          "es": "construir"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t024",
+      "en": "Patients are seen in order of arrival.",
+      "answers": [
+        "se atiende a los pacientes por orden de llegada"
+      ],
+      "key": [
+        "atiend"
+      ],
+      "hints": [
+        {
+          "word": "seen",
+          "es": "atender"
+        },
+        {
+          "word": "order of arrival",
+          "es": "el orden de llegada"
+        }
+      ],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t025",
+      "en": "Two teachers were hired.",
+      "answers": [
+        "se contrató a dos profesores",
+        "se contrató a dos profesoras",
+        "se ha contratado a dos profesores",
+        "se ha contratado a dos profesoras",
+        "contrataron a dos profesores",
+        "contrataron a dos profesoras",
+        "han contratado a dos profesores",
+        "han contratado a dos profesoras"
+      ],
+      "key": [
+        "contrat"
+      ],
+      "hints": [
+        {
+          "word": "hired",
+          "es": "contratar"
+        }
+      ],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t026",
+      "en": "A lot of rice is eaten in Valencia.",
+      "answers": [
+        "en valencia se come mucho arroz",
+        "se come mucho arroz en valencia"
+      ],
+      "key": [
+        "com"
+      ],
+      "hints": [
+        {
+          "word": "rice",
+          "es": "el arroz"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t027",
+      "en": "It isn't known yet.",
+      "answers": [
+        "todavía no se sabe",
+        "aún no se sabe",
+        "no se sabe todavía",
+        "no se sabe aún"
+      ],
+      "key": [
+        "sab"
+      ],
+      "hints": [],
+      "focus": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-t028",
+      "en": "Bicycles repaired.",
+      "answers": [
+        "se arreglan bicicletas",
+        "se reparan bicicletas"
+      ],
+      "key": [
+        "arregl",
+        "repar"
+      ],
+      "hints": [
+        {
+          "word": "repaired",
+          "es": "arreglar"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t029",
+      "en": "Spanish is spoken here.",
+      "answers": [
+        "aquí se habla español",
+        "se habla español aquí",
+        "se habla español"
+      ],
+      "key": [
+        "habl"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t030",
+      "en": "How do you get to the station?",
+      "answers": [
+        "cómo se va a la estación",
+        "cómo se llega a la estación",
+        "por dónde se va a la estación"
+      ],
+      "key": [
+        "va",
+        "lleg"
+      ],
+      "hints": [],
+      "focus": "se impersonal"
+    },
+    {
+      "id": "se-2-t031",
+      "en": "You can hear the traffic at night.",
+      "answers": [
+        "por la noche se oye el tráfico",
+        "se oye el tráfico por la noche"
+      ],
+      "key": [
+        "oy"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t032",
+      "en": "The mountains can be seen from here.",
+      "answers": [
+        "desde aquí se pueden ver las montañas",
+        "desde aquí se ven las montañas",
+        "se pueden ver las montañas desde aquí",
+        "se ven las montañas desde aquí"
+      ],
+      "key": [
+        "pued",
+        "ven"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t033",
+      "en": "You can't park here.",
+      "answers": [
+        "aquí no se puede aparcar",
+        "aquí no se puede estacionar",
+        "no se puede aparcar aquí",
+        "no se puede estacionar aquí"
+      ],
+      "key": [
+        "pued"
+      ],
+      "hints": [
+        {
+          "word": "park",
+          "es": "aparcar"
+        }
+      ],
+      "focus": "se impersonal + que / infinitivo"
+    },
+    {
+      "id": "se-2-t034",
+      "en": "Three suspects were arrested.",
+      "answers": [
+        "se detuvo a tres sospechosos",
+        "se ha detenido a tres sospechosos",
+        "detuvieron a tres sospechosos",
+        "han detenido a tres sospechosos"
+      ],
+      "key": [
+        "detuv",
+        "deten"
+      ],
+      "hints": [
+        {
+          "word": "suspects",
+          "es": "los sospechosos"
+        },
+        {
+          "word": "arrested",
+          "es": "detener"
+        }
+      ],
+      "focus": "se impersonal + a persona"
+    },
+    {
+      "id": "se-2-t035",
+      "en": "Flat for sale.",
+      "answers": [
+        "se vende piso",
+        "se vende un piso",
+        "piso en venta"
+      ],
+      "key": [
+        "vend",
+        "vent"
+      ],
+      "hints": [
+        {
+          "word": "Flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t036",
+      "en": "Three languages are spoken in this country.",
+      "answers": [
+        "en este país se hablan tres idiomas",
+        "en este país se hablan tres lenguas",
+        "se hablan tres idiomas en este país",
+        "se hablan tres lenguas en este país"
+      ],
+      "key": [
+        "habl"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t037",
+      "en": "In summer you go to bed later.",
+      "answers": [
+        "en verano uno se acuesta más tarde",
+        "uno se acuesta más tarde en verano",
+        "en verano la gente se acuesta más tarde",
+        "en verano te acuestas más tarde"
+      ],
+      "key": [
+        "acuest"
+      ],
+      "hints": [
+        {
+          "word": "go to bed",
+          "es": "acostarse"
+        }
+      ],
+      "focus": "uno + verbo pronominal"
+    },
+    {
+      "id": "se-2-t038",
+      "en": "You live well here.",
+      "answers": [
+        "aquí se vive bien",
+        "se vive bien aquí"
+      ],
+      "key": [
+        "viv"
+      ],
+      "hints": [],
+      "focus": "se impersonal"
+    },
+    {
+      "id": "se-2-t039",
+      "en": "The results have been published.",
+      "answers": [
+        "se han publicado los resultados",
+        "los resultados se han publicado"
+      ],
+      "key": [
+        "public"
+      ],
+      "hints": [],
+      "focus": "pasiva refleja"
+    },
+    {
+      "id": "se-2-t040",
+      "en": "Rooms for rent.",
+      "answers": [
+        "se alquilan habitaciones",
+        "habitaciones en alquiler"
+      ],
+      "key": [
+        "alquil"
+      ],
+      "hints": [
+        {
+          "word": "Rooms",
+          "es": "las habitaciones"
+        },
+        {
+          "word": "rent",
+          "es": "alquilar"
+        }
+      ],
+      "focus": "pasiva refleja"
+    }
+  ],
+  "video": {
+    "src": "video/se-2.mp4",
+    "captions": "video/se-2.vtt",
+    "poster": "video/se-2-poster.png"
+  }
+}
