@@ -1,0 +1,2006 @@
+{
+  "id": "concordancia-tiempos",
+  "title": "Concordancia de los tiempos",
+  "description": "Qué tiempo de subjuntivo pide cada tiempo del verbo principal: simultaneidad, anterioridad y excepciones.",
+  "source": "https://vocaverb.com/en/grammar-es/the-concordance-of-tenses-advanced-in-spanish-complete-course/",
+  "rules": [
+    {
+      "title": "La regla básica",
+      "intro": "El tiempo del verbo principal decide el tiempo del subjuntivo en la subordinada.",
+      "items": [
+        {
+          "rule": "principal en **presente, futuro, pretérito perfecto o imperativo** → **presente** o **perfecto** de subjuntivo",
+          "examples": [
+            "Quiero que **vengas**.",
+            "Te pediré que lo **hagas**.",
+            "Dile que me **llame**."
+          ]
+        },
+        {
+          "rule": "principal en **imperfecto, indefinido, pluscuamperfecto o condicional** → **imperfecto** o **pluscuamperfecto** de subjuntivo",
+          "examples": [
+            "Quería que **vinieras**.",
+            "Me gustaría que me **llamaras**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Forma simple o compuesta?",
+      "intro": "Dentro de cada grupo, decide el momento de la acción subordinada respecto a la principal.",
+      "items": [
+        {
+          "rule": "acción **simultánea o posterior** → forma simple: **presente** o **imperfecto** de subjuntivo",
+          "examples": [
+            "Me alegro de que **estés** aquí.",
+            "Me alegré de que **estuvieras** allí."
+          ]
+        },
+        {
+          "rule": "acción **anterior** → forma compuesta: **perfecto** (haya + participio) o **pluscuamperfecto** (hubiera + participio)",
+          "examples": [
+            "Me alegro de que **hayas venido**.",
+            "Cuando llegué, me alegré de que ya **hubieras venido**."
+          ]
+        },
+        {
+          "rule": "**ya, para el lunes, antes**: señales de acción anterior",
+          "examples": [
+            "Necesitaré que para el lunes ya lo **hayáis terminado**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Un verbo, todos los tiempos",
+      "items": [
+        {
+          "rule": "grupo 1: **pide, pedirá, ha pedido, pide** → presente de subjuntivo",
+          "examples": [
+            "Me pide que lo **ayude**.",
+            "Me pedirá que lo **ayude**.",
+            "Me ha pedido que lo **ayude**."
+          ]
+        },
+        {
+          "rule": "grupo 2: **pidió, pedía, había pedido, pediría** → imperfecto de subjuntivo",
+          "examples": [
+            "Me pidió que lo **ayudara**.",
+            "Me pedía que lo **ayudara**.",
+            "Me pediría que lo **ayudara**."
+          ]
+        },
+        {
+          "rule": "condicional compuesto → imperfecto o pluscuamperfecto de subjuntivo",
+          "examples": [
+            "Me habría gustado que me **ayudaras**.",
+            "Me habría gustado que me **hubieras ayudado**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Excepciones: dos momentos distintos",
+      "intro": "El esquema da las combinaciones más habituales, pero si la subordinada se refiere a otro momento, manda el sentido.",
+      "items": [
+        {
+          "rule": "principal en **presente** + acción **pasada y terminada** → imperfecto de subjuntivo",
+          "examples": [
+            "Me alegro de que Luz te **invitara** la semana pasada.",
+            "Siento que no **pudieras** venir ayer."
+          ]
+        },
+        {
+          "rule": "con el **pretérito perfecto** como principal también se oye el imperfecto",
+          "examples": [
+            "Me ha pedido que lo **ayude**. / Me ha pedido que lo **ayudara**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Del indicativo al subjuntivo",
+      "intro": "Al negar creer o pensar, cada tiempo del indicativo tiene su tiempo de subjuntivo.",
+      "items": [
+        {
+          "rule": "presente o futuro → **presente** de subjuntivo",
+          "examples": [
+            "Creo que **vendrá**. → No creo que **venga**."
+          ]
+        },
+        {
+          "rule": "pretérito perfecto o futuro compuesto → **perfecto** de subjuntivo",
+          "examples": [
+            "Creo que ya **habrá terminado**. → No creo que ya **haya terminado**."
+          ]
+        },
+        {
+          "rule": "imperfecto, indefinido o condicional → **imperfecto** de subjuntivo",
+          "examples": [
+            "Pensaba que **vendrías**. → No pensaba que **vinieras**."
+          ]
+        },
+        {
+          "rule": "pluscuamperfecto o condicional compuesto → **pluscuamperfecto** de subjuntivo",
+          "examples": [
+            "Creía que **se había ido**. → No creía que **se hubiera ido**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Cuándo NO se usa el subjuntivo?",
+      "intro": "Si la subordinada informa de algo que el hablante presenta como real o seguro, va en **indicativo**, también en pasado.",
+      "items": [
+        {
+          "rule": "**creer, pensar, parecer** en afirmativo → indicativo; en negativo → subjuntivo",
+          "examples": [
+            "Creía que **estaba** enferma.",
+            "No creía que **estuviera** enferma."
+          ]
+        },
+        {
+          "rule": "**saber, ver, darse cuenta de, estar seguro de** → indicativo",
+          "examples": [
+            "Me di cuenta de que nadie me **escuchaba**."
+          ]
+        },
+        {
+          "rule": "**es verdad, es cierto, es evidente, está claro que** → indicativo; negados → subjuntivo",
+          "examples": [
+            "Es verdad que **ha cambiado**.",
+            "No es verdad que **haya cambiado**."
+          ]
+        },
+        {
+          "rule": "**decir, contar, explicar, prometer** (información) → indicativo; **decir** (orden) → subjuntivo",
+          "examples": [
+            "Me dijo que **estaba** cansado.",
+            "Me dijo que lo **esperara**."
+          ]
+        },
+        {
+          "rule": "relativa con antecedente **conocido** → indicativo",
+          "examples": [
+            "Contratamos a una chica que **hablaba** cuatro idiomas."
+          ]
+        },
+        {
+          "rule": "**cuando** + hábito o hecho pasado → indicativo; + futuro → subjuntivo",
+          "examples": [
+            "Cuando **llegué**, ya se habían ido.",
+            "Cuando **llegues**, llámame."
+          ]
+        },
+        {
+          "rule": "**aunque** + hecho conocido, **porque**, **si** → indicativo",
+          "examples": [
+            "Aunque **llovía**, salimos.",
+            "Si **tengo** tiempo, te ayudo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Concordancia en indicativo",
+      "intro": "En indicativo los tiempos también concuerdan: es el estilo indirecto.",
+      "items": [
+        {
+          "rule": "principal en **presente** → cualquier tiempo, según el sentido",
+          "examples": [
+            "Dice que **viene**, que **vino** ayer o que **vendrá** mañana."
+          ]
+        },
+        {
+          "rule": "principal en **pasado** + acción simultánea → **imperfecto**",
+          "examples": [
+            "Dijo que **estaba** cansado."
+          ]
+        },
+        {
+          "rule": "principal en **pasado** + acción anterior → **pluscuamperfecto**",
+          "examples": [
+            "Dijo que ya **había comido**."
+          ]
+        },
+        {
+          "rule": "principal en **pasado** + acción posterior → **condicional**",
+          "examples": [
+            "Me prometió que me **llamaría**."
+          ]
+        },
+        {
+          "rule": "mismo sujeto → infinitivo; acción anterior → **haber** + participio",
+          "examples": [
+            "Espero **haber terminado** a las seis."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "concordancia-tiempos-001",
+      "sentence": "Mis padres quieren que ___ a casa antes de las doce.",
+      "hint": "volver, yo",
+      "answers": [
+        "vuelva"
+      ],
+      "trigger": "quieren (presente)",
+      "explanation": "presente + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-002",
+      "sentence": "Mis padres querían que ___ a casa antes de las doce.",
+      "hint": "volver, yo",
+      "answers": [
+        "volviera"
+      ],
+      "trigger": "querían (imperfecto)",
+      "explanation": "imperfecto + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-003",
+      "sentence": "Te prestaré mis apuntes para que ___ para el examen.",
+      "hint": "estudiar, tú",
+      "answers": [
+        "estudies"
+      ],
+      "trigger": "prestaré (futuro)",
+      "explanation": "futuro + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-004",
+      "sentence": "Te presté mis apuntes para que ___ para el examen.",
+      "hint": "estudiar, tú",
+      "answers": [
+        "estudiaras"
+      ],
+      "trigger": "presté (indefinido)",
+      "explanation": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-005",
+      "sentence": "Te prestaría mis apuntes para que ___ tranquilo, pero los he perdido.",
+      "hint": "estudiar, tú",
+      "answers": [
+        "estudiaras"
+      ],
+      "trigger": "prestaría (condicional)",
+      "explanation": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-006",
+      "sentence": "Creía que Ana ___ enferma, pero solo estaba cansada.",
+      "hint": "estar",
+      "answers": [
+        "estaba"
+      ],
+      "trigger": "creía que (afirmativo)",
+      "explanation": "creer que en afirmativo + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-007",
+      "sentence": "No creía que Ana ___ tan enferma; parecía estar bien.",
+      "hint": "estar",
+      "answers": [
+        "estuviera"
+      ],
+      "trigger": "no creía que",
+      "explanation": "no creer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-008",
+      "sentence": "Pensábamos que el tren ___ a las diez, pero llegó a las once.",
+      "hint": "llegar",
+      "answers": [
+        "llegaría",
+        "llegaba"
+      ],
+      "trigger": "pensábamos que (afirmativo)",
+      "explanation": "pasado + acción posterior: condicional de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-009",
+      "sentence": "Dile a Marta que me ___ en cuanto pueda.",
+      "hint": "llamar",
+      "answers": [
+        "llame"
+      ],
+      "trigger": "dile (imperativo)",
+      "explanation": "imperativo + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-010",
+      "sentence": "El médico me ha recomendado que ___ menos sal.",
+      "hint": "tomar, yo",
+      "answers": [
+        "tome",
+        "tomara"
+      ],
+      "trigger": "ha recomendado (perfecto)",
+      "explanation": "pretérito perfecto + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-011",
+      "sentence": "Me alegro mucho de que ___ el examen. ¡Enhorabuena!",
+      "hint": "aprobar, tú",
+      "answers": [
+        "hayas aprobado",
+        "aprobaras"
+      ],
+      "trigger": "me alegro + acción anterior",
+      "explanation": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-012",
+      "sentence": "Cuando llegué, me alegré de que ya ___ la cena.",
+      "hint": "preparar, vosotros",
+      "answers": [
+        "hubierais preparado"
+      ],
+      "trigger": "me alegré + ya",
+      "explanation": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-013",
+      "sentence": "Es una pena que no ___ venir a la boda el sábado pasado.",
+      "hint": "poder, tú",
+      "answers": [
+        "pudieras",
+        "hayas podido"
+      ],
+      "trigger": "presente + pasado terminado",
+      "explanation": "excepción: presente + hecho pasado → imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-014",
+      "sentence": "Me prometió que me ___ al día siguiente.",
+      "hint": "llamar",
+      "answers": [
+        "llamaría"
+      ],
+      "trigger": "prometer (información)",
+      "explanation": "pasado + acción posterior: condicional de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-015",
+      "sentence": "Me ha dicho que ya ___ los billetes para el viaje.",
+      "hint": "comprar, él",
+      "answers": [
+        "ha comprado",
+        "había comprado"
+      ],
+      "trigger": "decir (información)",
+      "explanation": "decir que + información: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-016",
+      "sentence": "Me dijo que ya ___ los billetes la semana anterior.",
+      "hint": "comprar, él",
+      "answers": [
+        "había comprado"
+      ],
+      "trigger": "decir (información) + acción anterior",
+      "explanation": "pasado + acción anterior: pluscuamperfecto de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-017",
+      "sentence": "Siento que ayer ___ que esperar tanto en el aeropuerto.",
+      "hint": "tener, tú",
+      "answers": [
+        "tuvieras",
+        "hayas tenido"
+      ],
+      "trigger": "presente + ayer",
+      "explanation": "excepción: presente + hecho pasado → imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-018",
+      "sentence": "Siento que ___ que esperar un poco más; el médico llega en diez minutos.",
+      "hint": "tener, ustedes",
+      "answers": [
+        "tengan"
+      ],
+      "trigger": "siento + acción simultánea",
+      "explanation": "presente + acción simultánea: presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-019",
+      "sentence": "No creo que Pablo ___ ya de la oficina; son solo las cuatro.",
+      "hint": "salir",
+      "answers": [
+        "haya salido"
+      ],
+      "trigger": "no creo + ya",
+      "explanation": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-020",
+      "sentence": "No creía que Pablo ___ ya de la oficina, pero su mesa estaba vacía.",
+      "hint": "salir",
+      "answers": [
+        "hubiera salido"
+      ],
+      "trigger": "no creía + ya",
+      "explanation": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-021",
+      "sentence": "Me gustaría que ___ a cenar el viernes.",
+      "hint": "venir, vosotros",
+      "answers": [
+        "vinierais"
+      ],
+      "trigger": "me gustaría (condicional)",
+      "explanation": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-022",
+      "sentence": "Estoy seguro de que mañana ___ sol.",
+      "hint": "hacer",
+      "answers": [
+        "hará",
+        "hace"
+      ],
+      "trigger": "estar seguro de que",
+      "explanation": "estar seguro de que + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-023",
+      "sentence": "No estaba seguro de que al día siguiente ___ sol.",
+      "hint": "hacer",
+      "answers": [
+        "hiciera"
+      ],
+      "trigger": "no estaba seguro de que",
+      "explanation": "certeza negada en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-024",
+      "sentence": "Es verdad que el año pasado los precios ___ mucho.",
+      "hint": "subir",
+      "answers": [
+        "subieron",
+        "han subido"
+      ],
+      "trigger": "es verdad que",
+      "explanation": "es verdad que + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-025",
+      "sentence": "Me habría gustado que me ___ antes de vender el coche.",
+      "hint": "avisar, tú",
+      "answers": [
+        "hubieras avisado",
+        "avisaras"
+      ],
+      "trigger": "me habría gustado (condicional compuesto)",
+      "explanation": "condicional compuesto + pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-026",
+      "sentence": "Nos dijeron que el museo ___ cerrado los lunes.",
+      "hint": "estar",
+      "answers": [
+        "estaba",
+        "está"
+      ],
+      "trigger": "decir (información)",
+      "explanation": "decir que + información: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-027",
+      "sentence": "Se ruega que no ___ fotos durante el concierto.",
+      "hint": "hacer, ustedes",
+      "answers": [
+        "hagan"
+      ],
+      "trigger": "se ruega (presente)",
+      "explanation": "presente + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-028",
+      "sentence": "Le molestó que todos ___ ya cuando él llegó.",
+      "hint": "cenar",
+      "answers": [
+        "hubieran cenado"
+      ],
+      "trigger": "le molestó + ya",
+      "explanation": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-029",
+      "sentence": "Espero ___ el informe antes de las seis.",
+      "hint": "terminar",
+      "answers": [
+        "haber terminado"
+      ],
+      "trigger": "espero (mismo sujeto)",
+      "explanation": "mismo sujeto + acción anterior: haber + participio"
+    },
+    {
+      "id": "concordancia-tiempos-030",
+      "sentence": "No es verdad que los precios ___ tanto el año pasado.",
+      "hint": "subir",
+      "answers": [
+        "subieran",
+        "hayan subido"
+      ],
+      "trigger": "no es verdad que",
+      "explanation": "certeza negada + subjuntivo; hecho pasado → imperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-031",
+      "sentence": "Me di cuenta de que alguien ___ mis papeles mientras yo no estaba.",
+      "hint": "tocar",
+      "answers": [
+        "había tocado"
+      ],
+      "trigger": "darse cuenta de que",
+      "explanation": "darse cuenta de que + indicativo; acción anterior: pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-032",
+      "sentence": "Cuando llegué a casa, los niños ya ___ la cena.",
+      "hint": "preparar",
+      "answers": [
+        "habían preparado"
+      ],
+      "trigger": "cuando + hecho pasado",
+      "explanation": "cuando + pasado real: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-033",
+      "sentence": "Buscábamos un piso que ___ terraza.",
+      "hint": "tener",
+      "answers": [
+        "tuviera"
+      ],
+      "trigger": "buscábamos (imperfecto)",
+      "explanation": "relativa en pasado: imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-034",
+      "sentence": "Necesitaré que para el lunes ya ___ todos los documentos.",
+      "hint": "firmar, tú",
+      "answers": [
+        "hayas firmado"
+      ],
+      "trigger": "necesitaré + para el lunes ya",
+      "explanation": "futuro + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-035",
+      "sentence": "Necesitaba que para el lunes ya ___ todos los documentos.",
+      "hint": "firmar, tú",
+      "answers": [
+        "hubieras firmado"
+      ],
+      "trigger": "necesitaba + para el lunes ya",
+      "explanation": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-036",
+      "sentence": "Se fue de la fiesta sin que nadie se ___ cuenta.",
+      "hint": "dar",
+      "answers": [
+        "diera"
+      ],
+      "trigger": "se fue (indefinido)",
+      "explanation": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-037",
+      "sentence": "Me molesta que esta mañana ___ tarde otra vez.",
+      "hint": "llegar, tú",
+      "answers": [
+        "hayas llegado"
+      ],
+      "trigger": "me molesta + esta mañana",
+      "explanation": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-038",
+      "sentence": "Cuando ___ a casa, siempre me quito los zapatos.",
+      "hint": "llegar, yo",
+      "answers": [
+        "llego"
+      ],
+      "trigger": "cuando + hábito",
+      "explanation": "cuando + hábito: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-039",
+      "sentence": "De pequeño, siempre que ___ a casa de mi abuela, me preparaba chocolate.",
+      "hint": "ir, yo",
+      "answers": [
+        "iba"
+      ],
+      "trigger": "siempre que + hábito pasado",
+      "explanation": "hábito en el pasado: imperfecto de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-040",
+      "sentence": "Me dijo que me llamaría cuando ___ de trabajar.",
+      "hint": "terminar, él",
+      "answers": [
+        "terminara"
+      ],
+      "trigger": "cuando + futuro en el pasado",
+      "explanation": "cuando + acción futura vista desde el pasado: imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-041",
+      "sentence": "Llámame antes de que ___ el partido.",
+      "hint": "empezar",
+      "answers": [
+        "empiece"
+      ],
+      "trigger": "llámame (imperativo)",
+      "explanation": "imperativo + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-042",
+      "sentence": "Te llamé antes de que ___ el partido.",
+      "hint": "empezar",
+      "answers": [
+        "empezara"
+      ],
+      "trigger": "te llamé (indefinido)",
+      "explanation": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-043",
+      "sentence": "Le doy dinero para que no tenga problemas. → Le di dinero para que no ___ problemas.",
+      "hint": "tener",
+      "answers": [
+        "tuviera"
+      ],
+      "trigger": "di (indefinido)",
+      "explanation": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-044",
+      "sentence": "Deseo que me escribas más. → Deseaba que me ___ más.",
+      "hint": "escribir, tú",
+      "answers": [
+        "escribieras"
+      ],
+      "trigger": "deseaba (imperfecto)",
+      "explanation": "imperfecto + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-045",
+      "sentence": "Me halaga que me hayas mandado flores. → Me halagó que me ___ flores.",
+      "hint": "mandar, tú",
+      "answers": [
+        "hubieras mandado",
+        "mandaras"
+      ],
+      "trigger": "halagó + acción anterior",
+      "explanation": "perfecto de subjuntivo en pasado → pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-046",
+      "sentence": "Aunque ___ mucho, salimos a pasear.",
+      "hint": "llover",
+      "answers": [
+        "llovía"
+      ],
+      "trigger": "aunque + hecho conocido",
+      "explanation": "aunque + hecho real: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-047",
+      "sentence": "Tengo un amigo que ___ en Japón desde hace diez años.",
+      "hint": "vivir",
+      "answers": [
+        "vive"
+      ],
+      "trigger": "relativa: antecedente conocido",
+      "explanation": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-048",
+      "sentence": "Al final contratamos a una chica que ___ cuatro idiomas.",
+      "hint": "hablar",
+      "answers": [
+        "hablaba"
+      ],
+      "trigger": "relativa: antecedente conocido (pasado)",
+      "explanation": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-049",
+      "sentence": "Me gustaría que me invitaras a cenar. → Me gusta que me ___ a cenar.",
+      "hint": "invitar, tú",
+      "answers": [
+        "invites"
+      ],
+      "trigger": "me gusta (presente)",
+      "explanation": "presente + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-050",
+      "sentence": "Era necesario que esperáramos fuera. → Es necesario que ___ fuera.",
+      "hint": "esperar, nosotros",
+      "answers": [
+        "esperemos"
+      ],
+      "trigger": "es necesario (presente)",
+      "explanation": "presente + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-051",
+      "sentence": "Creo que a las ocho ya habrá terminado. → No creo que a las ocho ya ___.",
+      "hint": "terminar, él",
+      "answers": [
+        "haya terminado"
+      ],
+      "trigger": "futuro compuesto → no creo que",
+      "explanation": "futuro compuesto ↔ perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-052",
+      "sentence": "Pensaba que vendrías. → No pensaba que ___.",
+      "hint": "venir, tú",
+      "answers": [
+        "vinieras"
+      ],
+      "trigger": "condicional → no pensaba que",
+      "explanation": "condicional ↔ imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-053",
+      "sentence": "Mi madre creía que nos habíamos quedado en casa. → Mi madre no creía que nos ___ en casa.",
+      "hint": "quedar, nosotros",
+      "answers": [
+        "hubiéramos quedado"
+      ],
+      "trigger": "pluscuamperfecto → no creía que",
+      "explanation": "pluscuamperfecto de indicativo ↔ pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-054",
+      "sentence": "No dudo que ___ razón, pero no estoy de acuerdo contigo.",
+      "hint": "tener, tú",
+      "answers": [
+        "tienes",
+        "tengas"
+      ],
+      "trigger": "no dudo que",
+      "explanation": "no dudar = certeza: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-055",
+      "sentence": "Era obvio que no ___ nada para el examen.",
+      "hint": "estudiar, él",
+      "answers": [
+        "había estudiado",
+        "estudiaba"
+      ],
+      "trigger": "era obvio que",
+      "explanation": "era obvio que + indicativo; acción anterior: pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-056",
+      "sentence": "Se enfadó porque nadie le ___ por su cumpleaños.",
+      "hint": "felicitar",
+      "answers": [
+        "felicitó",
+        "había felicitado"
+      ],
+      "trigger": "porque",
+      "explanation": "porque + causa real: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-057",
+      "sentence": "Me dijo que ___ muy cansado y se fue a dormir.",
+      "hint": "estar, él",
+      "answers": [
+        "estaba"
+      ],
+      "trigger": "decir (información)",
+      "explanation": "decir que + información: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-058",
+      "sentence": "Me dijo que lo ___ en la puerta, que volvía enseguida.",
+      "hint": "esperar, yo",
+      "answers": [
+        "esperara"
+      ],
+      "trigger": "decir (orden) en pasado",
+      "explanation": "decir que + orden en pasado: imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-059",
+      "sentence": "Sabía que ___ razón, pero no quise admitirlo.",
+      "hint": "tener, tú",
+      "answers": [
+        "tenías"
+      ],
+      "trigger": "sabía que",
+      "explanation": "saber que + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-060",
+      "sentence": "Creía que ya ___ el tren, pero aún estaba en el andén.",
+      "hint": "salir",
+      "answers": [
+        "había salido"
+      ],
+      "trigger": "creía que (afirmativo)",
+      "explanation": "creer que + indicativo: pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-061",
+      "sentence": "Es evidente que no ___ nada para el examen de ayer.",
+      "hint": "estudiar, tú",
+      "answers": [
+        "estudiaste",
+        "has estudiado"
+      ],
+      "trigger": "es evidente que",
+      "explanation": "es evidente que + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-062",
+      "sentence": "Si ___ tiempo, te ayudaré con la mudanza.",
+      "hint": "tener, yo",
+      "answers": [
+        "tengo"
+      ],
+      "trigger": "si + condición real",
+      "explanation": "si + presente de indicativo, nunca presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-063",
+      "sentence": "Le expliqué que no ___ ir a la reunión porque estaba enfermo.",
+      "hint": "poder, yo",
+      "answers": [
+        "podía"
+      ],
+      "trigger": "explicar (información)",
+      "explanation": "explicar que + información en pasado: imperfecto de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-064",
+      "sentence": "Supongo que ya ___ la noticia.",
+      "hint": "oír, tú",
+      "answers": [
+        "has oído",
+        "habrás oído"
+      ],
+      "trigger": "suponer que (afirmativo)",
+      "explanation": "suponer que + indicativo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "concordancia-tiempos-t001",
+      "en": "I want you to call me tomorrow.",
+      "answers": [
+        "quiero que me llames mañana",
+        "quiero que me llame mañana",
+        "quiero que me llaméis mañana",
+        "quiero que me llamen mañana"
+      ],
+      "forms": [
+        "llames",
+        "llame",
+        "llaméis",
+        "llamen"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "presente + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t002",
+      "en": "I wanted you to call me.",
+      "answers": [
+        "quería que me llamaras",
+        "quería que me llamara",
+        "quería que me llamarais",
+        "quería que me llamaran",
+        "quise que me llamaras",
+        "quise que me llamara",
+        "quise que me llamarais",
+        "quise que me llamaran"
+      ],
+      "forms": [
+        "llamaras",
+        "llamara",
+        "llamarais",
+        "llamaran"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "imperfecto + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t003",
+      "en": "I would like you to stay.",
+      "answers": [
+        "me gustaría que te quedaras",
+        "me gustaría que se quedara",
+        "me gustaría que os quedarais",
+        "me gustaría que se quedaran",
+        "querría que te quedaras",
+        "querría que se quedara",
+        "querría que os quedarais",
+        "querría que se quedaran",
+        "quisiera que te quedaras",
+        "quisiera que se quedara",
+        "quisiera que os quedarais",
+        "quisiera que se quedaran"
+      ],
+      "forms": [
+        "quedaras",
+        "quedara",
+        "quedarais",
+        "quedaran"
+      ],
+      "hints": [
+        {
+          "word": "stay",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t004",
+      "en": "I'm glad you came.",
+      "answers": [
+        "me alegro de que hayas venido",
+        "me alegro de que haya venido",
+        "me alegro de que hayáis venido",
+        "me alegro de que hayan venido",
+        "me alegra que hayas venido",
+        "me alegra que haya venido",
+        "me alegra que hayáis venido",
+        "me alegra que hayan venido",
+        "me alegro de que vinieras",
+        "me alegro de que viniera",
+        "me alegro de que vinierais",
+        "me alegro de que vinieran",
+        "me alegra que vinieras",
+        "me alegra que viniera",
+        "me alegra que vinierais",
+        "me alegra que vinieran"
+      ],
+      "forms": [
+        "hayas venido",
+        "haya venido",
+        "hayáis venido",
+        "hayan venido",
+        "vinieras",
+        "viniera",
+        "vinierais",
+        "vinieran"
+      ],
+      "hints": [
+        {
+          "word": "came",
+          "es": "venir"
+        }
+      ],
+      "focus": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t005",
+      "en": "I was glad you had come.",
+      "answers": [
+        "me alegré de que hubieras venido",
+        "me alegré de que hubiera venido",
+        "me alegré de que hubierais venido",
+        "me alegré de que hubieran venido",
+        "me alegraba de que hubieras venido",
+        "me alegraba de que hubiera venido",
+        "me alegraba de que hubierais venido",
+        "me alegraba de que hubieran venido",
+        "me alegró que hubieras venido",
+        "me alegró que hubiera venido",
+        "me alegró que hubierais venido",
+        "me alegró que hubieran venido"
+      ],
+      "forms": [
+        "hubieras venido",
+        "hubiera venido",
+        "hubierais venido",
+        "hubieran venido"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t006",
+      "en": "I thought she was ill.",
+      "answers": [
+        "creía que estaba enferma",
+        "pensaba que estaba enferma",
+        "creí que estaba enferma",
+        "pensé que estaba enferma"
+      ],
+      "forms": [
+        "estaba"
+      ],
+      "hints": [
+        {
+          "word": "ill",
+          "es": "enfermo"
+        }
+      ],
+      "focus": "creer que en afirmativo + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t007",
+      "en": "I didn't think she was ill.",
+      "answers": [
+        "no creía que estuviera enferma",
+        "no pensaba que estuviera enferma",
+        "no creí que estuviera enferma",
+        "no pensé que estuviera enferma"
+      ],
+      "forms": [
+        "estuviera"
+      ],
+      "hints": [
+        {
+          "word": "ill",
+          "es": "enfermo"
+        }
+      ],
+      "focus": "no creer en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t008",
+      "en": "I don't think they have arrived yet.",
+      "answers": [
+        "no creo que hayan llegado todavía",
+        "no creo que hayan llegado aún",
+        "no creo que hayan llegado ya",
+        "no creo que todavía hayan llegado",
+        "no pienso que hayan llegado todavía",
+        "no creo que ya hayan llegado"
+      ],
+      "forms": [
+        "hayan llegado"
+      ],
+      "hints": [
+        {
+          "word": "arrived",
+          "es": "llegar"
+        }
+      ],
+      "focus": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t009",
+      "en": "I didn't think they had arrived yet.",
+      "answers": [
+        "no creía que hubieran llegado todavía",
+        "no creía que hubieran llegado aún",
+        "no creía que hubieran llegado ya",
+        "no pensaba que hubieran llegado todavía",
+        "no pensaba que hubieran llegado ya",
+        "no creía que ya hubieran llegado",
+        "no pensaba que ya hubieran llegado",
+        "no creí que hubieran llegado todavía"
+      ],
+      "forms": [
+        "hubieran llegado"
+      ],
+      "hints": [
+        {
+          "word": "arrived",
+          "es": "llegar"
+        }
+      ],
+      "focus": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t010",
+      "en": "Tell him to wait for me.",
+      "answers": [
+        "dile que me espere",
+        "dígale que me espere",
+        "decidle que me espere",
+        "díganle que me espere"
+      ],
+      "forms": [
+        "espere"
+      ],
+      "hints": [
+        {
+          "word": "wait for",
+          "es": "esperar"
+        }
+      ],
+      "focus": "imperativo + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t011",
+      "en": "She told me to wait for her.",
+      "answers": [
+        "me dijo que la esperara",
+        "me dijo que le esperara",
+        "me decía que la esperara"
+      ],
+      "forms": [
+        "esperara"
+      ],
+      "hints": [
+        {
+          "word": "wait for",
+          "es": "esperar"
+        }
+      ],
+      "focus": "decir (orden) en pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t012",
+      "en": "He told me he was tired.",
+      "answers": [
+        "me dijo que estaba cansado",
+        "me dijo que él estaba cansado",
+        "me ha dicho que estaba cansado",
+        "me dijo que estaba agotado"
+      ],
+      "forms": [
+        "estaba"
+      ],
+      "hints": [
+        {
+          "word": "tired",
+          "es": "cansado"
+        }
+      ],
+      "focus": "decir (información): indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t013",
+      "en": "He promised he would call me.",
+      "answers": [
+        "me prometió que me llamaría",
+        "me prometió que me iba a llamar",
+        "prometió que me llamaría",
+        "prometió llamarme",
+        "me prometió llamarme"
+      ],
+      "forms": [
+        "llamaría",
+        "iba a llamar",
+        "llamarme"
+      ],
+      "hints": [
+        {
+          "word": "call",
+          "es": "llamar"
+        }
+      ],
+      "focus": "pasado + acción posterior: condicional de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t014",
+      "en": "She told me she had already eaten.",
+      "answers": [
+        "me dijo que ya había comido",
+        "me dijo que había comido ya",
+        "me contó que ya había comido",
+        "me dijo que ya había almorzado"
+      ],
+      "forms": [
+        "había comido",
+        "había almorzado"
+      ],
+      "hints": [
+        {
+          "word": "eaten",
+          "es": "comer"
+        }
+      ],
+      "focus": "pasado + acción anterior: pluscuamperfecto de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t015",
+      "en": "I will ask them to help us.",
+      "answers": [
+        "les pediré que nos ayuden",
+        "les voy a pedir que nos ayuden",
+        "voy a pedirles que nos ayuden"
+      ],
+      "forms": [
+        "ayuden"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "futuro + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t016",
+      "en": "I asked them to help us.",
+      "answers": [
+        "les pedí que nos ayudaran",
+        "les pedía que nos ayudaran",
+        "les he pedido que nos ayuden",
+        "les he pedido que nos ayudaran"
+      ],
+      "forms": [
+        "ayudaran",
+        "ayuden"
+      ],
+      "hints": [
+        {
+          "word": "help",
+          "es": "ayudar"
+        }
+      ],
+      "focus": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t017",
+      "en": "It's a pity you couldn't come yesterday.",
+      "answers": [
+        "es una pena que no pudieras venir ayer",
+        "es una pena que no pudiera venir ayer",
+        "es una pena que no pudierais venir ayer",
+        "es una pena que no pudieran venir ayer",
+        "es una lástima que no pudieras venir ayer",
+        "es una lástima que no pudiera venir ayer",
+        "es una lástima que no pudierais venir ayer",
+        "es una lástima que no pudieran venir ayer",
+        "qué pena que no pudieras venir ayer",
+        "qué pena que no pudiera venir ayer",
+        "qué pena que no pudierais venir ayer",
+        "qué pena que no pudieran venir ayer",
+        "qué lástima que no pudieras venir ayer",
+        "qué lástima que no pudiera venir ayer",
+        "qué lástima que no pudierais venir ayer",
+        "qué lástima que no pudieran venir ayer",
+        "es una pena que ayer no pudieras venir",
+        "es una pena que ayer no pudiera venir",
+        "es una pena que ayer no pudierais venir",
+        "es una pena que ayer no pudieran venir",
+        "es una pena que no hayas podido venir ayer",
+        "es una pena que no haya podido venir ayer",
+        "es una pena que no hayáis podido venir ayer",
+        "es una pena que no hayan podido venir ayer",
+        "es una lástima que no hayas podido venir ayer",
+        "es una lástima que no haya podido venir ayer",
+        "es una lástima que no hayáis podido venir ayer",
+        "es una lástima que no hayan podido venir ayer"
+      ],
+      "forms": [
+        "pudieras",
+        "pudiera",
+        "pudierais",
+        "pudieran",
+        "hayas podido",
+        "haya podido",
+        "hayáis podido",
+        "hayan podido"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "excepción: presente + hecho pasado → imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t018",
+      "en": "It was a pity you couldn't come.",
+      "answers": [
+        "era una pena que no pudieras venir",
+        "era una pena que no pudiera venir",
+        "era una pena que no pudierais venir",
+        "era una pena que no pudieran venir",
+        "fue una pena que no pudieras venir",
+        "fue una pena que no pudiera venir",
+        "fue una pena que no pudierais venir",
+        "fue una pena que no pudieran venir",
+        "era una lástima que no pudieras venir",
+        "era una lástima que no pudiera venir",
+        "era una lástima que no pudierais venir",
+        "era una lástima que no pudieran venir",
+        "fue una lástima que no pudieras venir",
+        "fue una lástima que no pudiera venir",
+        "fue una lástima que no pudierais venir",
+        "fue una lástima que no pudieran venir"
+      ],
+      "forms": [
+        "pudieras",
+        "pudiera",
+        "pudierais",
+        "pudieran"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "pasado + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t019",
+      "en": "We were looking for a hotel that had a pool.",
+      "answers": [
+        "buscábamos un hotel que tuviera piscina",
+        "estábamos buscando un hotel que tuviera piscina",
+        "buscábamos un hotel que tuviera alberca",
+        "buscamos un hotel que tuviera piscina"
+      ],
+      "forms": [
+        "tuviera"
+      ],
+      "hints": [
+        {
+          "word": "looking for",
+          "es": "buscar"
+        },
+        {
+          "word": "had",
+          "es": "tener"
+        },
+        {
+          "word": "pool",
+          "es": "la piscina"
+        }
+      ],
+      "focus": "relativa en pasado: imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t020",
+      "en": "It's true that he has changed a lot.",
+      "answers": [
+        "es verdad que ha cambiado mucho",
+        "es cierto que ha cambiado mucho",
+        "es verdad que él ha cambiado mucho"
+      ],
+      "forms": [
+        "ha cambiado"
+      ],
+      "hints": [
+        {
+          "word": "changed",
+          "es": "cambiar"
+        }
+      ],
+      "focus": "es verdad que + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t021",
+      "en": "It isn't true that he has changed.",
+      "answers": [
+        "no es verdad que haya cambiado",
+        "no es cierto que haya cambiado",
+        "no es verdad que él haya cambiado"
+      ],
+      "forms": [
+        "haya cambiado"
+      ],
+      "hints": [
+        {
+          "word": "changed",
+          "es": "cambiar"
+        }
+      ],
+      "focus": "no es verdad que + perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t022",
+      "en": "I would have liked you to tell me the truth.",
+      "answers": [
+        "me habría gustado que me dijeras la verdad",
+        "me habría gustado que me dijera la verdad",
+        "me habría gustado que me dijerais la verdad",
+        "me habría gustado que me dijeran la verdad",
+        "me hubiera gustado que me dijeras la verdad",
+        "me hubiera gustado que me dijera la verdad",
+        "me hubiera gustado que me dijerais la verdad",
+        "me hubiera gustado que me dijeran la verdad",
+        "me habría gustado que me hubieras dicho la verdad",
+        "me habría gustado que me hubiera dicho la verdad",
+        "me habría gustado que me hubierais dicho la verdad",
+        "me habría gustado que me hubieran dicho la verdad",
+        "me hubiera gustado que me hubieras dicho la verdad",
+        "me hubiera gustado que me hubiera dicho la verdad",
+        "me hubiera gustado que me hubierais dicho la verdad",
+        "me hubiera gustado que me hubieran dicho la verdad"
+      ],
+      "forms": [
+        "dijeras",
+        "dijera",
+        "dijerais",
+        "dijeran",
+        "hubieras dicho",
+        "hubiera dicho",
+        "hubierais dicho",
+        "hubieran dicho"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir"
+        },
+        {
+          "word": "truth",
+          "es": "la verdad"
+        }
+      ],
+      "focus": "condicional compuesto + imperfecto o pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-t023",
+      "en": "I left without anyone seeing me.",
+      "answers": [
+        "me fui sin que nadie me viera",
+        "salí sin que nadie me viera",
+        "me marché sin que nadie me viera",
+        "me fui sin que me viera nadie",
+        "salí sin que me viera nadie"
+      ],
+      "forms": [
+        "viera"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "irse"
+        },
+        {
+          "word": "seeing",
+          "es": "ver"
+        }
+      ],
+      "focus": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t024",
+      "en": "Call me before the film starts.",
+      "answers": [
+        "llámame antes de que empiece la película",
+        "llámame antes de que comience la película",
+        "llámeme antes de que empiece la película",
+        "llamadme antes de que empiece la película",
+        "llámenme antes de que empiece la película",
+        "llámame antes de que empiece la peli"
+      ],
+      "forms": [
+        "empiece",
+        "comience"
+      ],
+      "hints": [
+        {
+          "word": "starts",
+          "es": "empezar"
+        },
+        {
+          "word": "film",
+          "es": "la película"
+        }
+      ],
+      "focus": "imperativo + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t025",
+      "en": "I called you before the film started.",
+      "answers": [
+        "te llamé antes de que empezara la película",
+        "le llamé antes de que empezara la película",
+        "os llamé antes de que empezara la película",
+        "les llamé antes de que empezara la película",
+        "te llamé antes de que comenzara la película",
+        "le llamé antes de que comenzara la película",
+        "os llamé antes de que comenzara la película",
+        "les llamé antes de que comenzara la película",
+        "la llamé antes de que empezara la película",
+        "los llamé antes de que empezara la película"
+      ],
+      "forms": [
+        "empezara",
+        "comenzara"
+      ],
+      "hints": [
+        {
+          "word": "started",
+          "es": "empezar"
+        },
+        {
+          "word": "film",
+          "es": "la película"
+        }
+      ],
+      "focus": "indefinido + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t026",
+      "en": "They have asked us not to make noise.",
+      "answers": [
+        "nos han pedido que no hagamos ruido",
+        "nos han pedido que no hiciéramos ruido",
+        "nos han dicho que no hagamos ruido"
+      ],
+      "forms": [
+        "hagamos",
+        "hiciéramos"
+      ],
+      "hints": [
+        {
+          "word": "make",
+          "es": "hacer"
+        },
+        {
+          "word": "noise",
+          "es": "el ruido"
+        }
+      ],
+      "focus": "pretérito perfecto + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t027",
+      "en": "When I arrived, they had already left.",
+      "answers": [
+        "cuando llegué ya se habían ido",
+        "cuando llegué ya se habían marchado",
+        "cuando llegué ya habían salido",
+        "cuando llegué se habían ido ya"
+      ],
+      "forms": [
+        "llegué"
+      ],
+      "hints": [
+        {
+          "word": "arrived",
+          "es": "llegar"
+        },
+        {
+          "word": "left",
+          "es": "irse"
+        }
+      ],
+      "focus": "cuando + hecho pasado: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t028",
+      "en": "When you arrive, call me.",
+      "answers": [
+        "cuando llegues llámame",
+        "cuando llegue llámeme",
+        "cuando lleguéis llamadme",
+        "cuando lleguen llámenme",
+        "llámame cuando llegues",
+        "llámeme cuando llegue",
+        "llamadme cuando lleguéis",
+        "llámenme cuando lleguen"
+      ],
+      "forms": [
+        "llegues",
+        "llegue",
+        "lleguéis",
+        "lleguen"
+      ],
+      "hints": [
+        {
+          "word": "arrive",
+          "es": "llegar"
+        }
+      ],
+      "focus": "cuando + futuro: presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t029",
+      "en": "I doubt she has read the book.",
+      "answers": [
+        "dudo que haya leído el libro",
+        "dudo que ella haya leído el libro",
+        "dudo que se haya leído el libro"
+      ],
+      "forms": [
+        "haya leído"
+      ],
+      "hints": [
+        {
+          "word": "read",
+          "es": "leer"
+        }
+      ],
+      "focus": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t030",
+      "en": "I doubted she had read the book.",
+      "answers": [
+        "dudaba que hubiera leído el libro",
+        "dudé que hubiera leído el libro",
+        "dudaba que ella hubiera leído el libro",
+        "dudaba que se hubiera leído el libro"
+      ],
+      "forms": [
+        "hubiera leído"
+      ],
+      "hints": [
+        {
+          "word": "read",
+          "es": "leer"
+        }
+      ],
+      "focus": "pasado + acción anterior: pluscuamperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t031",
+      "en": "I thought you had already left.",
+      "answers": [
+        "pensaba que ya te habías ido",
+        "pensaba que ya se había ido",
+        "pensaba que ya os habíais ido",
+        "pensaba que ya se habían ido",
+        "creía que ya te habías ido",
+        "creía que ya se había ido",
+        "creía que ya os habíais ido",
+        "creía que ya se habían ido",
+        "pensé que ya te habías ido",
+        "pensé que ya se había ido",
+        "pensé que ya os habíais ido",
+        "pensé que ya se habían ido",
+        "creí que ya te habías ido",
+        "creí que ya se había ido",
+        "creí que ya os habíais ido",
+        "creí que ya se habían ido",
+        "pensaba que ya habías salido",
+        "pensaba que ya había salido",
+        "pensaba que ya habíais salido",
+        "pensaba que ya habían salido",
+        "creía que ya habías salido",
+        "creía que ya había salido",
+        "creía que ya habíais salido",
+        "creía que ya habían salido"
+      ],
+      "forms": [
+        "habías ido",
+        "había ido",
+        "habíais ido",
+        "habían ido",
+        "habías salido",
+        "había salido",
+        "habíais salido",
+        "habían salido"
+      ],
+      "hints": [
+        {
+          "word": "left",
+          "es": "irse"
+        }
+      ],
+      "focus": "creer que (afirmativo) + indicativo: pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-t032",
+      "en": "It was important that you rested.",
+      "answers": [
+        "era importante que descansaras",
+        "era importante que descansara",
+        "era importante que descansarais",
+        "era importante que descansaran",
+        "fue importante que descansaras",
+        "fue importante que descansara",
+        "fue importante que descansarais",
+        "fue importante que descansaran"
+      ],
+      "forms": [
+        "descansaras",
+        "descansara",
+        "descansarais",
+        "descansaran"
+      ],
+      "hints": [
+        {
+          "word": "rested",
+          "es": "descansar"
+        }
+      ],
+      "focus": "imperfecto + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t033",
+      "en": "I knew you had lied to me.",
+      "answers": [
+        "sabía que me habías mentido",
+        "sabía que me había mentido",
+        "sabía que me habíais mentido",
+        "sabía que me habían mentido"
+      ],
+      "forms": [
+        "habías mentido",
+        "había mentido",
+        "habíais mentido",
+        "habían mentido"
+      ],
+      "hints": [
+        {
+          "word": "lied",
+          "es": "mentir"
+        }
+      ],
+      "focus": "saber que + indicativo: pluscuamperfecto"
+    },
+    {
+      "id": "concordancia-tiempos-t034",
+      "en": "I have a friend who speaks Japanese.",
+      "answers": [
+        "tengo un amigo que habla japonés",
+        "tengo una amiga que habla japonés"
+      ],
+      "forms": [
+        "habla"
+      ],
+      "hints": [
+        {
+          "word": "speaks",
+          "es": "hablar"
+        },
+        {
+          "word": "Japanese",
+          "es": "el japonés"
+        }
+      ],
+      "focus": "antecedente conocido: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t035",
+      "en": "Although it was raining, we went out.",
+      "answers": [
+        "aunque llovía, salimos",
+        "aunque estaba lloviendo, salimos",
+        "aunque llovía, fuimos a dar una vuelta",
+        "salimos aunque llovía",
+        "salimos aunque estaba lloviendo"
+      ],
+      "forms": [
+        "llovía",
+        "estaba lloviendo"
+      ],
+      "hints": [
+        {
+          "word": "raining",
+          "es": "llover"
+        },
+        {
+          "word": "went out",
+          "es": "salir"
+        }
+      ],
+      "focus": "aunque + hecho real: indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t036",
+      "en": "I hope you have slept well.",
+      "answers": [
+        "espero que hayas dormido bien",
+        "espero que haya dormido bien",
+        "espero que hayáis dormido bien",
+        "espero que hayan dormido bien",
+        "espero que hayas descansado bien",
+        "espero que haya descansado bien",
+        "espero que hayáis descansado bien",
+        "espero que hayan descansado bien"
+      ],
+      "forms": [
+        "hayas dormido",
+        "haya dormido",
+        "hayáis dormido",
+        "hayan dormido",
+        "hayas descansado",
+        "haya descansado",
+        "hayáis descansado",
+        "hayan descansado"
+      ],
+      "hints": [
+        {
+          "word": "slept",
+          "es": "dormir"
+        }
+      ],
+      "focus": "presente + acción anterior: perfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t037",
+      "en": "She said the shop was closed.",
+      "answers": [
+        "dijo que la tienda estaba cerrada",
+        "me dijo que la tienda estaba cerrada",
+        "dijo que la tienda estaba cerrado",
+        "ha dicho que la tienda estaba cerrada",
+        "dijo que la tienda está cerrada"
+      ],
+      "forms": [
+        "estaba",
+        "está"
+      ],
+      "hints": [
+        {
+          "word": "shop",
+          "es": "la tienda"
+        },
+        {
+          "word": "closed",
+          "es": "cerrado"
+        }
+      ],
+      "focus": "decir (información): indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t038",
+      "en": "I thought you would come.",
+      "answers": [
+        "pensaba que vendrías",
+        "pensaba que vendría",
+        "pensaba que vendríais",
+        "pensaba que vendrían",
+        "creía que vendrías",
+        "creía que vendría",
+        "creía que vendríais",
+        "creía que vendrían",
+        "pensé que vendrías",
+        "pensé que vendría",
+        "pensé que vendríais",
+        "pensé que vendrían",
+        "creí que vendrías",
+        "creí que vendría",
+        "creí que vendríais",
+        "creí que vendrían",
+        "pensaba que ibas a venir",
+        "pensaba que iba a venir",
+        "pensaba que ibais a venir",
+        "pensaba que iban a venir",
+        "creía que ibas a venir",
+        "creía que iba a venir",
+        "creía que ibais a venir",
+        "creía que iban a venir"
+      ],
+      "forms": [
+        "vendrías",
+        "vendría",
+        "vendríais",
+        "vendrían",
+        "ibas a venir",
+        "iba a venir",
+        "ibais a venir",
+        "iban a venir"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "pensar que (afirmativo) + condicional de indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t039",
+      "en": "I wouldn't want you to worry.",
+      "answers": [
+        "no querría que te preocuparas",
+        "no querría que se preocupara",
+        "no querría que os preocuparais",
+        "no querría que se preocuparan",
+        "no quisiera que te preocuparas",
+        "no quisiera que se preocupara",
+        "no quisiera que os preocuparais",
+        "no quisiera que se preocuparan",
+        "no me gustaría que te preocuparas",
+        "no me gustaría que se preocupara",
+        "no me gustaría que os preocuparais",
+        "no me gustaría que se preocuparan"
+      ],
+      "forms": [
+        "preocuparas",
+        "preocupara",
+        "preocuparais",
+        "preocuparan"
+      ],
+      "hints": [
+        {
+          "word": "worry",
+          "es": "preocuparse"
+        }
+      ],
+      "focus": "condicional + imperfecto de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t040",
+      "en": "My boss will want me to work on Saturday.",
+      "answers": [
+        "mi jefe querrá que trabaje el sábado",
+        "mi jefe va a querer que trabaje el sábado",
+        "mi jefa querrá que trabaje el sábado",
+        "mi jefa va a querer que trabaje el sábado",
+        "mi jefe querrá que yo trabaje el sábado"
+      ],
+      "forms": [
+        "trabaje"
+      ],
+      "hints": [
+        {
+          "word": "boss",
+          "es": "el jefe"
+        },
+        {
+          "word": "work",
+          "es": "trabajar"
+        }
+      ],
+      "focus": "futuro + presente de subjuntivo"
+    },
+    {
+      "id": "concordancia-tiempos-t041",
+      "en": "I realised that nobody was listening to me.",
+      "answers": [
+        "me di cuenta de que nadie me escuchaba",
+        "me di cuenta de que nadie me estaba escuchando",
+        "me di cuenta de que nadie me hacía caso"
+      ],
+      "forms": [
+        "escuchaba",
+        "estaba escuchando",
+        "hacía caso"
+      ],
+      "hints": [
+        {
+          "word": "listening",
+          "es": "escuchar"
+        }
+      ],
+      "focus": "darse cuenta de que + indicativo"
+    },
+    {
+      "id": "concordancia-tiempos-t042",
+      "en": "I'm sure he will come.",
+      "answers": [
+        "estoy seguro de que vendrá",
+        "estoy segura de que vendrá",
+        "estoy seguro de que va a venir",
+        "estoy segura de que va a venir"
+      ],
+      "forms": [
+        "vendrá",
+        "va a venir"
+      ],
+      "hints": [
+        {
+          "word": "come",
+          "es": "venir"
+        }
+      ],
+      "focus": "estar seguro de que + indicativo"
+    }
+  ],
+  "video": {
+    "src": "video/concordancia-tiempos.mp4",
+    "captions": "video/concordancia-tiempos.vtt",
+    "poster": "video/concordancia-tiempos-poster.png"
+  }
+}
