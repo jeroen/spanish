@@ -314,9 +314,11 @@ async function renderCategory(id, mode) {
     }
     input.addEventListener("input", () => {
       sizeInput(input);
-      // Mark correct the moment it matches; errors only show on leaving the field.
+      // Mark correct or missing accents the moment it matches; other errors only show on leaving the field.
+      // An accent hint is only shown here, not saved: it counts as a mistake once the field is left or Enter pressed.
       const r = check(input.value, x);
       if (r.status === "ok") setStatus(li, r);
+      else if (r.status === "accent") setStatus(li, r, false);
       else if (li.classList.contains("bad") || li.classList.contains("accent")) setStatus(li, { status: "" }, false);
     });
     input.addEventListener("blur", () => evaluate(li));
