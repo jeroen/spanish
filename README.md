@@ -1,10 +1,11 @@
 # Spanish B1–B2
 
-Practice apps for Spanish, live at https://jeroen.github.io/spanish/. There are three courses, each in its own folder, sharing the same design and code (`app.js`, `app.css`):
+Practice apps for Spanish, live at https://jeroen.github.io/spanish/. There are four courses, each in its own folder, sharing the same design and code (`app.js`, `app.css`):
 
 - **Preposiciones** (`preposiciones/`, https://jeroen.github.io/spanish/preposiciones/), based on https://espanol.lingolia.com/es/gramatica/preposiciones.
 - **Subjuntivo** (`subjuntivo/`, https://jeroen.github.io/spanish/subjuntivo/), based on https://espanol.lingolia.com/es/gramatica/tiempos-subjuntivo. In *Completar* you conjugate the verb given in brackets. In *Traducir* you choose the connector (dudo que, para que, sin que…) yourself and decide between indicative, subjunctive and infinitive. When a translation is wrong, the app tells you whether the verb looks right.
 - **Verbos pronominales** (`pronominales/`, https://jeroen.github.io/spanish/pronominales/): verbos de cambio (ponerse, quedarse, hacerse, volverse, convertirse en, llegar a ser), verbs with and without se, and the values of se (reflexive, reciprocal, causative, middle, accidental, impersonal, pasiva refleja, emphatic). In *Completar* you type the verb with its pronouns (*se puso*, *se le cayó*).
+- **Repaso B2** (`repaso/`, https://jeroen.github.io/spanish/repaso/): a recap of the grammar up to B2 with new vocabulary from the [Plan Curricular's B1–B2 nociones específicas](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_b1-b2.htm): gender and number, object pronouns (lo/la/le, se lo, placement and doubling), ser and estar, and discourse connectors, each mixed with the subjunctive, prepositions and verbos de cambio, plus a final topic that combines everything. When a translation is wrong, the app tells you whether the key part (the pronoun, ser/estar, the connector…) looks right.
 
 ## Run
 
@@ -12,7 +13,7 @@ Practice apps for Spanish, live at https://jeroen.github.io/spanish/. There are 
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000/preposiciones/, http://localhost:8000/subjuntivo/ or http://localhost:8000/pronominales/. A server is needed because browsers block `fetch` on `file://`.
+Then open http://localhost:8000/preposiciones/, http://localhost:8000/subjuntivo/, http://localhost:8000/pronominales/ or http://localhost:8000/repaso/. A server is needed because browsers block `fetch` on `file://`.
 
 ## Use
 

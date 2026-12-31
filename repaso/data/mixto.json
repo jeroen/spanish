@@ -1,0 +1,1573 @@
+{
+  "id": "mixto",
+  "title": "Repaso final: todo mezclado",
+  "description": "El repaso final: cada frase combina dos puntos del B2, como género y pronombres, ser o estar con subjuntivo, preposiciones en relativas y nuevos verbos de cambio.",
+  "keyLabel": "la parte clave",
+  "gapHelp": "Escribe solo lo que falta: un pronombre, una preposición, una terminación o un verbo conjugado (con su pronombre si lo lleva, por ejemplo «se quedó»). Si hay un infinitivo entre paréntesis, conjúgalo.",
+  "rules": [
+    {
+      "title": "Primero, el sustantivo",
+      "intro": "Antes de elegir un pronombre, un adjetivo o un verbo, mira el género y el número del sustantivo al que se refiere.",
+      "items": [
+        {
+          "rule": "**el mapa, el problema, el programa, el idioma**: masculinos aunque terminan en -a",
+          "examples": [
+            "¿El mapa? Ya **lo** he impreso en el hotel."
+          ]
+        },
+        {
+          "rule": "**la moto, la foto, la sartén**: femeninos; **el aceite, el billete**: masculinos",
+          "examples": [
+            "¿La sartén? **La** he dejado en remojo."
+          ]
+        },
+        {
+          "rule": "**el agua**: lleva el, pero es femenina",
+          "examples": [
+            "Ojalá el agua no estuviera tan **fría**."
+          ]
+        },
+        {
+          "rule": "**la gente, el equipaje**: singulares aunque hablan de muchos; **las crisis**: plural, se ve en el artículo",
+          "examples": [
+            "Es normal que la gente se **queje**.",
+            "Cuando **llegue** el equipaje, avísame."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pronombres en frases largas",
+      "items": [
+        {
+          "rule": "**lo, la, los, las** para el objeto directo; **le, les** para el indirecto. Le por lo solo con un hombre: con varios, siempre **los**",
+          "examples": [
+            "A los primos de Ana **los** conocimos en Oporto.",
+            "A los camareros **les** molesta que silben."
+          ]
+        },
+        {
+          "rule": "**le** o **les** delante de lo, la, los, las se convierte en **se**",
+          "examples": [
+            "¿El billete? Ahora mismo **se lo** enseño al revisor."
+          ]
+        },
+        {
+          "rule": "Con subjuntivo o con infinitivo cambia el verbo, pero el pronombre sigue el género y el número del sustantivo",
+          "examples": [
+            "¿La moto? Mi hermano no quiere que **la** cojamos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ser o estar, también en subjuntivo",
+      "items": [
+        {
+          "rule": "**estar**: estados y lugares, en cualquier tiempo y modo",
+          "examples": [
+            "Si el museo **estuviera** abierto, iríamos hoy.",
+            "Cuando **estén** listos los macarrones, avísame."
+          ]
+        },
+        {
+          "rule": "**ser**: identidad, características y el lugar o la hora de un evento",
+          "examples": [
+            "La cena de despedida **es** en un restaurante del puerto.",
+            "No creo que el problema **sea** la tarjeta."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Más verbos de cambio",
+      "items": [
+        {
+          "rule": "**quedarse con**: elegir algo o guardarlo",
+          "examples": [
+            "Al final **nos quedamos con** la habitación con terraza."
+          ]
+        },
+        {
+          "rule": "**acabar** o **terminar** con gerundio, y **terminar por** con infinitivo: el resultado final, a menudo inesperado",
+          "examples": [
+            "Solo queríamos picar algo y **acabamos pidiendo** cuatro raciones.",
+            "Mi padre odiaba el sushi, pero **ha terminado por** pedirlo cada semana."
+          ]
+        },
+        {
+          "rule": "**acabar siendo** y **pasar a ser**: llegar a un estado o una función nueva",
+          "examples": [
+            "Aquel viaje **acabó siendo** el mejor de nuestra vida.",
+            "El trayecto **pasará a ser** de veinte minutos."
+          ]
+        },
+        {
+          "rule": "**llegar a** con infinitivo: conseguir hacer algo, o no, al final",
+          "examples": [
+            "Había tanta cola que no **llegamos a** probar el helado."
+          ]
+        },
+        {
+          "rule": "Con quedarse, volverse y hacerse, el adjetivo concuerda con la persona",
+          "examples": [
+            "Mi tía **se hizo vegetariana**.",
+            "Mi prima **se ha vuelto** mucho más **organizada**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preposiciones en relativas, por y para",
+      "items": [
+        {
+          "rule": "El verbo conserva su preposición, que va **delante** del relativo",
+          "examples": [
+            "Lisboa es la ciudad **con la que** soñaba.",
+            "La agencia **en la que** confiábamos nos falló."
+          ]
+        },
+        {
+          "rule": "**de** con **el que** forma **del que**",
+          "examples": [
+            "El vuelo **del que** te hablé sale de Barajas."
+          ]
+        },
+        {
+          "rule": "**por**: precio por unidad, causa. **para**: finalidad, destino y contraste",
+          "examples": [
+            "Pagamos noventa euros **por** noche.",
+            "**Para** ser un martes, el restaurante estaba lleno."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trampas frecuentes",
+      "items": [
+        {
+          "rule": "**siempre que** con indicativo es cada vez que; con subjuntivo, con tal de que",
+          "examples": [
+            "**Siempre que viajamos** a Asturias, traemos queso."
+          ]
+        },
+        {
+          "rule": "**como** causal, al principio de la frase, va con indicativo",
+          "examples": [
+            "**Como estábamos** agotados, cenamos en la habitación."
+          ]
+        },
+        {
+          "rule": "Después de un verbo en pasado, el subjuntivo va en imperfecto",
+          "examples": [
+            "Me sorprendió que la playa **estuviera** tan vacía."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "mixto-001",
+      "sentence": "¿El mapa del metro? No te preocupes, ya ___ he impreso en la recepción del hotel.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "mapa es masculino; objeto directo: lo",
+      "verb": "el mapa (masc.) · objeto directo"
+    },
+    {
+      "id": "mixto-002",
+      "sentence": "Mi hermana ___ embarazada justo antes de su viaje a Japón, así que tuvo que cancelarlo.",
+      "hint": "quedarse",
+      "answers": [
+        "se quedó"
+      ],
+      "explanation": "quedarse con adjetivo: el estado que resulta; femenino",
+      "verb": "quedarse embarazada · indefinido"
+    },
+    {
+      "id": "mixto-003",
+      "sentence": "Pagamos noventa euros ___ noche, pero el desayuno no estaba incluido.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "por: precio por cada unidad",
+      "verb": "por (precio por unidad)"
+    },
+    {
+      "id": "mixto-004",
+      "sentence": "¿Dónde has puesto la sartén grande? — ___ he dejado en remojo en el fregadero.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "sartén es femenino; objeto directo: la",
+      "verb": "la sartén (fem.) · objeto directo"
+    },
+    {
+      "id": "mixto-005",
+      "sentence": "Cuando ___ listos los macarrones, avísame y pongo la mesa.",
+      "hint": "ser/estar",
+      "answers": [
+        "estén"
+      ],
+      "explanation": "estar listo; cuando con futuro: subjuntivo; macarrones: plural",
+      "verb": "cuando con subjuntivo · estar listo"
+    },
+    {
+      "id": "mixto-006",
+      "sentence": "Solo queríamos picar algo, pero ___ pidiendo cuatro raciones y un postre.",
+      "hint": "acabar, nosotros",
+      "answers": [
+        "acabamos",
+        "terminamos"
+      ],
+      "explanation": "acabar con gerundio: resultado final inesperado",
+      "verb": "acabar con gerundio · indefinido"
+    },
+    {
+      "id": "mixto-007",
+      "sentence": "Pedí agua del grifo, pero el camarero me ___ trajo embotellada.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "agua es femenino (el agua fría): la",
+      "verb": "el agua (fem.) · me la"
+    },
+    {
+      "id": "mixto-008",
+      "sentence": "Por fin conozco Lisboa, la ciudad ___ la que tanto soñaba de pequeña.",
+      "answers": [
+        "con"
+      ],
+      "explanation": "soñar con: la preposición va delante del relativo",
+      "verb": "soñar con · relativo"
+    },
+    {
+      "id": "mixto-009",
+      "sentence": "Es normal que la gente ___ de los precios de los hoteles en agosto.",
+      "hint": "quejarse",
+      "answers": [
+        "se queje"
+      ],
+      "explanation": "es normal que: subjuntivo; la gente es singular",
+      "verb": "es normal que · la gente (singular)"
+    },
+    {
+      "id": "mixto-010",
+      "sentence": "Le di diez euros al taxista y le dije que ___ con el cambio.",
+      "hint": "quedarse",
+      "answers": [
+        "se quedara"
+      ],
+      "explanation": "decir que (orden) en pasado: imperfecto de subjuntivo",
+      "verb": "quedarse con · decir que (orden)"
+    },
+    {
+      "id": "mixto-011",
+      "sentence": "¿El billete de vuelta? Lo tengo en el móvil; ahora mismo ___ enseño al revisor.",
+      "answers": [
+        "se lo"
+      ],
+      "explanation": "le delante de lo se convierte en se; billete: masculino",
+      "verb": "el billete (masc.) · se lo"
+    },
+    {
+      "id": "mixto-012",
+      "sentence": "Si el museo ___ abierto los lunes, iríamos hoy mismo.",
+      "hint": "ser/estar",
+      "answers": [
+        "estuviera"
+      ],
+      "explanation": "estar abierto; si irreal: imperfecto de subjuntivo",
+      "verb": "estar abierto · si con imperfecto de subjuntivo"
+    },
+    {
+      "id": "mixto-013",
+      "sentence": "Ayer se me ___ las gafas de sol en la playa.",
+      "hint": "olvidar",
+      "answers": [
+        "olvidaron"
+      ],
+      "explanation": "se accidental: el verbo concuerda con las gafas",
+      "verb": "se accidental · las gafas (plural)"
+    },
+    {
+      "id": "mixto-014",
+      "sentence": "Dejamos una buena propina ___ que el camarero se acordara de nosotros la próxima vez.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para que: finalidad, con subjuntivo",
+      "verb": "para que · imperfecto de subjuntivo"
+    },
+    {
+      "id": "mixto-015",
+      "sentence": "¿El programa de la excursión? Te ___ mando por correo esta tarde.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "programa es masculino: te lo",
+      "verb": "el programa (masc.) · te lo"
+    },
+    {
+      "id": "mixto-016",
+      "sentence": "Iremos en coche hasta Cádiz, a no ser que ___ mucho atasco en la autopista.",
+      "hint": "haber",
+      "answers": [
+        "haya"
+      ],
+      "explanation": "a no ser que: siempre subjuntivo; haber impersonal",
+      "verb": "a no ser que · haber (impersonal)"
+    },
+    {
+      "id": "mixto-017",
+      "sentence": "Desde que viaja sola por trabajo, mi prima se ha vuelto mucho más ___.",
+      "hint": "organizado",
+      "answers": [
+        "organizada"
+      ],
+      "explanation": "volverse: el adjetivo concuerda con mi prima",
+      "verb": "volverse · concordancia"
+    },
+    {
+      "id": "mixto-018",
+      "sentence": "De todas las habitaciones que vimos, al final ___ con la que tenía terraza.",
+      "hint": "quedarse, nosotros",
+      "answers": [
+        "nos quedamos"
+      ],
+      "explanation": "quedarse con: elegir algo",
+      "verb": "quedarse con (elegir) · relativo"
+    },
+    {
+      "id": "mixto-019",
+      "sentence": "El equipaje de mano ya ___ en el maletero del coche, así que podemos irnos.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "lugar: estar; el equipaje es singular",
+      "verb": "estar (lugar) · el equipaje (singular)"
+    },
+    {
+      "id": "mixto-020",
+      "sentence": "¿Las croquetas que sobraron? El camarero nos ___ puso en un táper para llevar.",
+      "answers": [
+        "las"
+      ],
+      "explanation": "croquetas: femenino plural; objeto directo: las",
+      "verb": "las croquetas (fem. pl.) · nos las"
+    },
+    {
+      "id": "mixto-021",
+      "sentence": "___ ser un martes por la noche, el restaurante estaba lleno.",
+      "answers": [
+        "para"
+      ],
+      "explanation": "para: contraste con lo esperado",
+      "verb": "para (contraste) · ser"
+    },
+    {
+      "id": "mixto-022",
+      "sentence": "Nos pidieron que ___ en el andén diez minutos antes de la salida.",
+      "hint": "ser/estar",
+      "answers": [
+        "estuviéramos"
+      ],
+      "explanation": "lugar: estar; pidieron en pasado: imperfecto de subjuntivo",
+      "verb": "pedir que (pasado) · estar (lugar)"
+    },
+    {
+      "id": "mixto-023",
+      "sentence": "El mercado gastronómico ___ el que se convirtió la vieja estación siempre está lleno.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "convertirse en: la preposición va delante del relativo",
+      "verb": "convertirse en · relativo"
+    },
+    {
+      "id": "mixto-024",
+      "sentence": "Busco un restaurante cerca del hotel que ___ abierto después de medianoche.",
+      "hint": "ser/estar",
+      "answers": [
+        "esté"
+      ],
+      "explanation": "antecedente desconocido: subjuntivo; estar abierto",
+      "verb": "relativo con subjuntivo · estar abierto"
+    },
+    {
+      "id": "mixto-025",
+      "sentence": "Mi padre odiaba el sushi, pero ha terminado ___ pedirlo cada vez que salimos a cenar.",
+      "answers": [
+        "por"
+      ],
+      "explanation": "terminar por con infinitivo: resultado final",
+      "verb": "terminar por · infinitivo"
+    },
+    {
+      "id": "mixto-026",
+      "sentence": "A los primos de Ana ___ conocimos en un albergue de Oporto, y ahora viajamos juntos cada verano.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "conocer a alguien: objeto directo; plural masculino: los, no les",
+      "verb": "conocer (OD) · a los primos (plural)"
+    },
+    {
+      "id": "mixto-027",
+      "sentence": "Nunca pensé que esa pequeña pastelería ___ a ser tan conocida.",
+      "hint": "llegar",
+      "answers": [
+        "llegara",
+        "llegaría"
+      ],
+      "explanation": "llegar a ser: meta alcanzada; pensé en pasado",
+      "verb": "llegar a ser · no pensar que"
+    },
+    {
+      "id": "mixto-028",
+      "sentence": "Avísame cuando ___ el andén de nuestro tren, que voy a por un café.",
+      "hint": "anunciar",
+      "answers": [
+        "anuncien"
+      ],
+      "explanation": "cuando con futuro: subjuntivo; sujeto impersonal: ellos",
+      "verb": "cuando con subjuntivo · impersonal (3.ª plural)"
+    },
+    {
+      "id": "mixto-029",
+      "sentence": "Ojalá el agua del mar no estuviera tan ___; me bañaría ahora mismo.",
+      "hint": "frío",
+      "answers": [
+        "fría"
+      ],
+      "explanation": "agua es femenino aunque lleva el",
+      "verb": "el agua (fem.) · estar"
+    },
+    {
+      "id": "mixto-030",
+      "sentence": "En cuanto abran el túnel nuevo, el trayecto hasta el pueblo ___ a ser de veinte minutos.",
+      "hint": "pasar",
+      "answers": [
+        "pasará",
+        "va a pasar"
+      ],
+      "explanation": "pasar a ser: nuevo estado; en cuanto con subjuntivo, principal en futuro",
+      "verb": "pasar a ser · en cuanto"
+    },
+    {
+      "id": "mixto-031",
+      "sentence": "El vuelo ___ que te hablé sale de la terminal 4, no de la 2.",
+      "answers": [
+        "del"
+      ],
+      "explanation": "hablar de; de y el que forman del que",
+      "verb": "hablar de · del que"
+    },
+    {
+      "id": "mixto-032",
+      "sentence": "Es increíble que un pueblo tan pequeño ___ en un destino tan de moda.",
+      "hint": "convertirse",
+      "answers": [
+        "se haya convertido"
+      ],
+      "explanation": "valoración: subjuntivo; cambio ya ocurrido: pretérito perfecto",
+      "verb": "es increíble que · convertirse en"
+    },
+    {
+      "id": "mixto-033",
+      "sentence": "Te lo digo para que no te ___ una sorpresa: el restaurante solo acepta efectivo.",
+      "hint": "llevar",
+      "answers": [
+        "lleves"
+      ],
+      "explanation": "para que: subjuntivo; llevarse una sorpresa",
+      "verb": "para que · llevarse una sorpresa"
+    },
+    {
+      "id": "mixto-034",
+      "sentence": "Si yo ___ tú, no reservaría ese hotel: está lejísimos de todo.",
+      "hint": "ser/estar",
+      "answers": [
+        "fuera"
+      ],
+      "explanation": "si yo fuera tú: identidad, ser",
+      "verb": "ser (identidad) · si con imperfecto de subjuntivo"
+    },
+    {
+      "id": "mixto-035",
+      "sentence": "La agencia ___ la que confiábamos nos canceló la reserva dos días antes.",
+      "answers": [
+        "en"
+      ],
+      "explanation": "confiar en: la preposición va delante del relativo",
+      "verb": "confiar en · relativo"
+    },
+    {
+      "id": "mixto-036",
+      "sentence": "No creo que el problema ___ la tarjeta; seguramente es que el datáfono no tiene cobertura.",
+      "hint": "ser/estar",
+      "answers": [
+        "sea"
+      ],
+      "explanation": "identificación: ser; no creer que: subjuntivo",
+      "verb": "no creer que · ser (identificación)"
+    },
+    {
+      "id": "mixto-037",
+      "sentence": "Había tanta cola en la heladería que al final no ___ a probar el helado de turrón.",
+      "hint": "llegar, nosotros",
+      "answers": [
+        "llegamos"
+      ],
+      "explanation": "llegar a con infinitivo: conseguir algo al final",
+      "verb": "llegar a con infinitivo · indefinido"
+    },
+    {
+      "id": "mixto-038",
+      "sentence": "Le pedí al camarero que no le ___ cebolla a mi ensalada, porque soy alérgica.",
+      "hint": "echar",
+      "answers": [
+        "echara"
+      ],
+      "explanation": "pedí en pasado: imperfecto de subjuntivo",
+      "verb": "pedir que (pasado) · le duplicado"
+    },
+    {
+      "id": "mixto-039",
+      "sentence": "Me sorprendió que la playa ___ tan vacía en pleno agosto.",
+      "hint": "ser/estar",
+      "answers": [
+        "estuviera"
+      ],
+      "explanation": "vacío es un estado: estar; sorprendió: imperfecto de subjuntivo",
+      "verb": "sorprender que · estar vacío"
+    },
+    {
+      "id": "mixto-040",
+      "sentence": "A los camareros ___ molesta mucho que los clientes silben para llamarlos.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "molestar: objeto indirecto; plural: les",
+      "verb": "molestar (OI) · a los camareros (plural)"
+    },
+    {
+      "id": "mixto-041",
+      "sentence": "Queremos llegar al camping antes de que ___ de noche.",
+      "hint": "hacerse",
+      "answers": [
+        "se haga"
+      ],
+      "explanation": "antes de que: siempre subjuntivo; hacerse de noche",
+      "verb": "antes de que · hacerse de noche"
+    },
+    {
+      "id": "mixto-042",
+      "sentence": "Como ___ agotados después del vuelo, pedimos la cena a la habitación.",
+      "hint": "ser/estar",
+      "answers": [
+        "estábamos"
+      ],
+      "explanation": "como causal: indicativo; estar agotado",
+      "verb": "como (causa) · estar agotado"
+    },
+    {
+      "id": "mixto-043",
+      "sentence": "Lo que parecía un viaje desastroso ___ siendo uno de los mejores de nuestra vida.",
+      "hint": "acabar",
+      "answers": [
+        "acabó",
+        "ha acabado"
+      ],
+      "explanation": "acabar siendo: resultado final inesperado",
+      "verb": "acabar siendo · indefinido"
+    },
+    {
+      "id": "mixto-044",
+      "sentence": "Pide lo que quieras, con tal de que no ___ más caro que el menú del día.",
+      "hint": "ser/estar",
+      "answers": [
+        "sea"
+      ],
+      "explanation": "con tal de que: subjuntivo; característica: ser",
+      "verb": "con tal de que · ser (característica)"
+    },
+    {
+      "id": "mixto-045",
+      "sentence": "¿La moto? Mi hermano no quiere que ___ cojamos sin casco.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "moto es femenino (la motocicleta): la",
+      "verb": "la moto (fem.) · no querer que"
+    },
+    {
+      "id": "mixto-046",
+      "sentence": "Mi tía ___ vegetariana después de un viaje a la India.",
+      "hint": "hacerse",
+      "answers": [
+        "se hizo"
+      ],
+      "explanation": "hacerse: cambio voluntario de ideas o costumbres",
+      "verb": "hacerse · concordancia"
+    },
+    {
+      "id": "mixto-047",
+      "sentence": "Siempre que ___ a Asturias, mi madre nos pide que le traigamos queso.",
+      "hint": "viajar, nosotros",
+      "answers": [
+        "viajamos"
+      ],
+      "explanation": "siempre que = cada vez que: indicativo",
+      "verb": "siempre que (cada vez) · indicativo"
+    },
+    {
+      "id": "mixto-048",
+      "sentence": "La cena de despedida ___ en un restaurante del puerto, así que no llegues tarde.",
+      "hint": "ser/estar",
+      "answers": [
+        "es",
+        "será"
+      ],
+      "explanation": "lugar de un evento: ser",
+      "verb": "ser (lugar de un evento)"
+    },
+    {
+      "id": "mixto-049",
+      "sentence": "¿El aceite de oliva? Es mejor que ___ guardes lejos del fuego.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "aceite es masculino: lo",
+      "verb": "el aceite (masc.) · es mejor que"
+    },
+    {
+      "id": "mixto-050",
+      "sentence": "Si ___ más atentos a los avisos, no habríamos perdido el tren.",
+      "hint": "ser/estar",
+      "answers": [
+        "hubiéramos estado"
+      ],
+      "explanation": "pasado irreal: pluscuamperfecto de subjuntivo; estar atento",
+      "verb": "estar atento · si con pluscuamperfecto"
+    }
+  ],
+  "translations": [
+    {
+      "id": "mixto-t001",
+      "en": "My uncle asked for the bill ten minutes ago, but the waiter hasn't brought it yet.",
+      "answers": [
+        "mi tío pidió la cuenta hace diez minutos, pero el camarero todavía no la ha traído",
+        "mi tío pidió la cuenta hace diez minutos, pero el camarero aún no la ha traído",
+        "mi tío pidió la cuenta hace diez minutos, pero el camarero no la ha traído todavía",
+        "mi tío ha pedido la cuenta hace diez minutos, pero el camarero todavía no la ha traído",
+        "mi tío ha pedido la cuenta hace diez minutos, pero el camarero aún no la ha traído",
+        "mi tío ha pedido la cuenta hace diez minutos, pero el camarero no la ha traído todavía"
+      ],
+      "words": [
+        "la ha traido"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "bill",
+          "es": "la cuenta"
+        },
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        }
+      ],
+      "focus": "la cuenta (fem.) · la ha traído"
+    },
+    {
+      "id": "mixto-t002",
+      "en": "The waiter recommended that we try the octopus before it ran out.",
+      "answers": [
+        "el camarero nos recomendó que probáramos el pulpo antes de que se acabara",
+        "el camarero nos recomendó probar el pulpo antes de que se acabara"
+      ],
+      "words": [
+        "probáramos",
+        "se acabara"
+      ],
+      "label": "el subjuntivo",
+      "forms": [
+        "acabara",
+        "probáramos"
+      ],
+      "hints": [
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        },
+        {
+          "word": "octopus",
+          "es": "el pulpo"
+        },
+        {
+          "word": "ran out",
+          "es": "acabarse"
+        }
+      ],
+      "focus": "recomendar que · antes de que (pasado)"
+    },
+    {
+      "id": "mixto-t003",
+      "en": "My cousin studied law, but he became a chef after a trip to Peru.",
+      "answers": [
+        "mi primo estudió derecho, pero se hizo cocinero después de un viaje a perú",
+        "mi primo estudió derecho, pero se hizo cocinero tras un viaje a perú"
+      ],
+      "words": [
+        "se hizo"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "law",
+          "es": "derecho"
+        },
+        {
+          "word": "chef",
+          "es": "el cocinero"
+        }
+      ],
+      "focus": "hacerse (profesión) · indefinido"
+    },
+    {
+      "id": "mixto-t004",
+      "en": "When we arrived, the restaurant was closed because it was a holiday.",
+      "answers": [
+        "cuando llegamos, el restaurante estaba cerrado porque era festivo",
+        "el restaurante estaba cerrado cuando llegamos porque era festivo"
+      ],
+      "words": [
+        "estaba cerrado"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "holiday",
+          "es": "festivo"
+        }
+      ],
+      "focus": "estar cerrado · ser festivo"
+    },
+    {
+      "id": "mixto-t005",
+      "en": "My grandmother loves it when we cook paella for her on Sundays.",
+      "answers": [
+        "a mi abuela le encanta que le cocinemos paella los domingos",
+        "a mi abuela le encanta que le cocinemos una paella los domingos"
+      ],
+      "words": [
+        "le cocinemos"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "cook",
+          "es": "cocinar"
+        }
+      ],
+      "focus": "encantar que · le (objeto indirecto)"
+    },
+    {
+      "id": "mixto-t006",
+      "en": "If the hotel were closer to the beach, we would book it for the whole of August.",
+      "answers": [
+        "si el hotel estuviera más cerca de la playa, lo reservaríamos para todo agosto",
+        "si el hotel estuviera más cerca de la playa, lo reservaríamos para todo el mes de agosto",
+        "si el hotel estuviera más cerca de la playa, lo reservaríamos todo agosto",
+        "si el hotel estuviera más cerca de la playa, lo reservaríamos todo el mes de agosto"
+      ],
+      "words": [
+        "estuviera"
+      ],
+      "label": "ser o estar",
+      "forms": [
+        "estuviera"
+      ],
+      "hints": [
+        {
+          "word": "book",
+          "es": "reservar"
+        }
+      ],
+      "focus": "estar (lugar) · si con imperfecto de subjuntivo · lo"
+    },
+    {
+      "id": "mixto-t007",
+      "en": "My dream is that this little bar becomes the best restaurant in the city.",
+      "answers": [
+        "mi sueño es que este pequeño bar se convierta en el mejor restaurante de la ciudad",
+        "mi sueño es que este bar pequeño se convierta en el mejor restaurante de la ciudad"
+      ],
+      "words": [
+        "se convierta en"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "dream",
+          "es": "el sueño"
+        }
+      ],
+      "focus": "convertirse en · subjuntivo"
+    },
+    {
+      "id": "mixto-t008",
+      "en": "This is the restaurant my brother told us about; its croquettes are famous.",
+      "answers": [
+        "este es el restaurante del que nos habló mi hermano, sus croquetas son famosas",
+        "este es el restaurante del que nos ha hablado mi hermano, sus croquetas son famosas",
+        "este es el restaurante del que mi hermano nos habló, sus croquetas son famosas",
+        "este es el restaurante del que mi hermano nos ha hablado, sus croquetas son famosas"
+      ],
+      "words": [
+        "del que"
+      ],
+      "label": "la preposición",
+      "hints": [
+        {
+          "word": "croquettes",
+          "es": "las croquetas"
+        }
+      ],
+      "focus": "hablar de · del que · concordancia"
+    },
+    {
+      "id": "mixto-t009",
+      "en": "Tell Marta to call us as soon as she lands in Madrid.",
+      "answers": [
+        "dile a marta que nos llame en cuanto aterrice en madrid",
+        "dile a marta que nos llame cuando aterrice en madrid",
+        "dile a marta que nos llame tan pronto como aterrice en madrid"
+      ],
+      "words": [
+        "aterrice"
+      ],
+      "label": "el subjuntivo",
+      "hints": [
+        {
+          "word": "Tell",
+          "es": "decir (tú)"
+        },
+        {
+          "word": "lands",
+          "es": "aterrizar"
+        }
+      ],
+      "focus": "decir que (orden) · en cuanto con subjuntivo"
+    },
+    {
+      "id": "mixto-t010",
+      "en": "The water in the pool was very cold, although it was a sunny day.",
+      "answers": [
+        "el agua de la piscina estaba muy fría, aunque era un día soleado",
+        "el agua de la piscina estaba muy fría, aunque era un día de sol",
+        "el agua de la piscina estaba muy fría, aunque hacía sol"
+      ],
+      "words": [
+        "fria"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "pool",
+          "es": "la piscina"
+        }
+      ],
+      "focus": "el agua (fem.) · estar"
+    },
+    {
+      "id": "mixto-t011",
+      "en": "There were no taxis at the station, so we ended up walking to the hotel.",
+      "answers": [
+        "no había taxis en la estación, así que acabamos andando hasta el hotel",
+        "no había taxis en la estación, así que acabamos andando al hotel",
+        "no había taxis en la estación, así que acabamos caminando hasta el hotel",
+        "no había taxis en la estación, así que acabamos caminando al hotel"
+      ],
+      "words": [
+        "acabamos"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "ended up",
+          "es": "acabar"
+        }
+      ],
+      "focus": "acabar con gerundio"
+    },
+    {
+      "id": "mixto-t012",
+      "en": "My mother lost her ID card on the train, but the ticket inspector returned it to her.",
+      "answers": [
+        "mi madre perdió el dni en el tren, pero el revisor se lo devolvió",
+        "a mi madre se le perdió el dni en el tren, pero el revisor se lo devolvió"
+      ],
+      "words": [
+        "se lo devolvió"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "ID card",
+          "es": "el DNI"
+        },
+        {
+          "word": "ticket inspector",
+          "es": "el revisor"
+        }
+      ],
+      "focus": "el DNI (masc.) · se lo"
+    },
+    {
+      "id": "mixto-t013",
+      "en": "Laura asked us to be on the bus at eight, but two people overslept.",
+      "answers": [
+        "laura nos pidió que estuviéramos en el autobús a las ocho, pero dos personas se quedaron dormidas",
+        "laura nos pidió que estuviéramos en el autobús a las ocho, pero se quedaron dormidas dos personas"
+      ],
+      "words": [
+        "estuviéramos"
+      ],
+      "label": "el subjuntivo",
+      "forms": [
+        "estuviéramos"
+      ],
+      "hints": [
+        {
+          "word": "overslept",
+          "es": "quedarse dormido"
+        }
+      ],
+      "focus": "pedir que (pasado) · estar · personas (fem.)"
+    },
+    {
+      "id": "mixto-t014",
+      "en": "I didn't find out about the strike until we got to the airport.",
+      "answers": [
+        "no me enteré de la huelga hasta que llegamos al aeropuerto",
+        "no me enteré de la huelga hasta llegar al aeropuerto"
+      ],
+      "words": [
+        "de la huelga"
+      ],
+      "label": "la preposición",
+      "hints": [
+        {
+          "word": "find out",
+          "es": "enterarse"
+        },
+        {
+          "word": "strike",
+          "es": "la huelga"
+        }
+      ],
+      "focus": "enterarse de · hasta que (pasado: indicativo)"
+    },
+    {
+      "id": "mixto-t015",
+      "en": "The final is in the new stadium, which isn't finished yet.",
+      "answers": [
+        "la final es en el nuevo estadio, que todavía no está terminado",
+        "la final es en el nuevo estadio, que todavía no está acabado",
+        "la final es en el nuevo estadio, que aún no está terminado",
+        "la final es en el nuevo estadio, que aún no está acabado",
+        "la final es en el estadio nuevo, que todavía no está terminado",
+        "la final es en el estadio nuevo, que todavía no está acabado",
+        "la final es en el estadio nuevo, que aún no está terminado",
+        "la final es en el estadio nuevo, que aún no está acabado"
+      ],
+      "words": [
+        "es en"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "final",
+          "es": "la final"
+        },
+        {
+          "word": "stadium",
+          "es": "el estadio"
+        }
+      ],
+      "focus": "ser: lugar de un evento · estar: resultado"
+    },
+    {
+      "id": "mixto-t016",
+      "en": "My grandfather has become very forgetful since my grandmother died.",
+      "answers": [
+        "mi abuelo se ha vuelto muy olvidadizo desde que murió mi abuela",
+        "mi abuelo se ha vuelto muy olvidadizo desde que mi abuela murió"
+      ],
+      "words": [
+        "se ha vuelto"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "forgetful",
+          "es": "olvidadizo"
+        },
+        {
+          "word": "died",
+          "es": "morir"
+        }
+      ],
+      "focus": "volverse (carácter, involuntario)"
+    },
+    {
+      "id": "mixto-t017",
+      "en": "My sister asked for the trip photos and wants me to send them to her today.",
+      "answers": [
+        "mi hermana me pidió las fotos del viaje y quiere que se las mande hoy",
+        "mi hermana me pidió las fotos del viaje y quiere que se las envíe hoy",
+        "mi hermana me ha pedido las fotos del viaje y quiere que se las mande hoy",
+        "mi hermana me ha pedido las fotos del viaje y quiere que se las envíe hoy"
+      ],
+      "words": [
+        "se las"
+      ],
+      "label": "el pronombre",
+      "hints": [],
+      "focus": "las fotos (fem.) · se las · querer que"
+    },
+    {
+      "id": "mixto-t018",
+      "en": "If the road had been open, we would have arrived before dinner.",
+      "answers": [
+        "si la carretera hubiera estado abierta, habríamos llegado antes de la cena",
+        "si la carretera hubiera estado abierta, habríamos llegado antes de cenar",
+        "si la carretera hubiera estado abierta, hubiéramos llegado antes de la cena",
+        "si la carretera hubiera estado abierta, hubiéramos llegado antes de cenar"
+      ],
+      "words": [
+        "hubiera estado"
+      ],
+      "label": "ser o estar",
+      "forms": [
+        "hubiera",
+        "hubiéramos"
+      ],
+      "hints": [
+        {
+          "word": "road",
+          "es": "la carretera"
+        }
+      ],
+      "focus": "estar abierto · si con pluscuamperfecto"
+    },
+    {
+      "id": "mixto-t019",
+      "en": "My grandmother never got to see the sea, although she had always dreamed of it.",
+      "answers": [
+        "mi abuela nunca llegó a ver el mar, aunque siempre había soñado con él",
+        "mi abuela nunca llegó a ver el mar, aunque siempre soñó con él",
+        "mi abuela nunca llegó a ver el mar, aunque siempre soñaba con él"
+      ],
+      "words": [
+        "llegó a ver"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [],
+      "focus": "llegar a con infinitivo · soñar con él"
+    },
+    {
+      "id": "mixto-t020",
+      "en": "It surprised us that the bill was so low for everything we had eaten.",
+      "answers": [
+        "nos sorprendió que la cuenta fuera tan baja para todo lo que habíamos comido",
+        "nos sorprendió que la cuenta fuera tan baja para todo lo que comimos"
+      ],
+      "words": [
+        "fuera"
+      ],
+      "label": "el subjuntivo",
+      "forms": [
+        "fuera"
+      ],
+      "hints": [
+        {
+          "word": "bill",
+          "es": "la cuenta"
+        }
+      ],
+      "focus": "sorprender que (pasado) · ser · para (contraste)"
+    },
+    {
+      "id": "mixto-t021",
+      "en": "I saw Javier at the airport but didn't greet him because he was in a hurry.",
+      "answers": [
+        "vi a javier en el aeropuerto, pero no lo saludé porque tenía prisa",
+        "vi a javier en el aeropuerto, pero no le saludé porque tenía prisa"
+      ],
+      "words": [
+        "lo saludé",
+        "le saludé"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "greet",
+          "es": "saludar"
+        }
+      ],
+      "focus": "saludar (OD) · lo (o le)"
+    },
+    {
+      "id": "mixto-t022",
+      "en": "I hope the children don't get bored on such a long journey.",
+      "answers": [
+        "espero que los niños no se aburran en un viaje tan largo"
+      ],
+      "words": [
+        "se aburran"
+      ],
+      "label": "el subjuntivo",
+      "hints": [
+        {
+          "word": "journey",
+          "es": "el viaje"
+        }
+      ],
+      "focus": "esperar que · aburrirse"
+    },
+    {
+      "id": "mixto-t023",
+      "en": "The family we stayed with in Dublin still writes to us every Christmas.",
+      "answers": [
+        "la familia con la que nos alojamos en dublín todavía nos escribe cada navidad",
+        "la familia con la que nos alojamos en dublín todavía nos escribe todas las navidades",
+        "la familia con la que nos alojamos en dublín aún nos escribe cada navidad",
+        "la familia con la que nos alojamos en dublín aún nos escribe todas las navidades"
+      ],
+      "words": [
+        "con la que"
+      ],
+      "label": "la preposición",
+      "hints": [
+        {
+          "word": "stayed",
+          "es": "alojarse"
+        }
+      ],
+      "focus": "alojarse con · con la que"
+    },
+    {
+      "id": "mixto-t024",
+      "en": "Although the flat was small, it was very well located, so we booked it.",
+      "answers": [
+        "aunque el apartamento era pequeño, estaba muy bien situado, así que lo reservamos"
+      ],
+      "words": [
+        "estaba"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "flat",
+          "es": "el apartamento"
+        },
+        {
+          "word": "located",
+          "es": "situado"
+        },
+        {
+          "word": "booked",
+          "es": "reservar"
+        }
+      ],
+      "focus": "ser pequeño · estar bien situado · lo"
+    },
+    {
+      "id": "mixto-t025",
+      "en": "When the luggage arrives, the airline will send it to our hotel.",
+      "answers": [
+        "cuando llegue el equipaje, la aerolínea lo enviará a nuestro hotel",
+        "cuando llegue el equipaje, la aerolínea lo va a enviar a nuestro hotel",
+        "cuando llegue el equipaje, la aerolínea va a enviarlo a nuestro hotel",
+        "cuando el equipaje llegue, la aerolínea lo enviará a nuestro hotel",
+        "cuando el equipaje llegue, la aerolínea lo va a enviar a nuestro hotel",
+        "cuando el equipaje llegue, la aerolínea va a enviarlo a nuestro hotel"
+      ],
+      "words": [
+        "llegue"
+      ],
+      "label": "el subjuntivo",
+      "hints": [
+        {
+          "word": "luggage",
+          "es": "el equipaje"
+        },
+        {
+          "word": "airline",
+          "es": "la aerolínea"
+        },
+        {
+          "word": "send",
+          "es": "enviar"
+        }
+      ],
+      "focus": "cuando con subjuntivo · el equipaje (singular)"
+    },
+    {
+      "id": "mixto-t026",
+      "en": "I left my charger at the hotel, but the receptionist is going to send it to me.",
+      "answers": [
+        "se me olvidó el cargador en el hotel, pero el recepcionista me lo va a enviar",
+        "se me olvidó el cargador en el hotel, pero el recepcionista va a enviármelo",
+        "se me ha olvidado el cargador en el hotel, pero el recepcionista me lo va a enviar",
+        "se me ha olvidado el cargador en el hotel, pero el recepcionista va a enviármelo",
+        "me dejé el cargador en el hotel, pero el recepcionista me lo va a enviar",
+        "me dejé el cargador en el hotel, pero el recepcionista va a enviármelo",
+        "dejé el cargador en el hotel, pero el recepcionista me lo va a enviar",
+        "dejé el cargador en el hotel, pero el recepcionista va a enviármelo"
+      ],
+      "words": [
+        "me lo",
+        "enviármelo"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "charger",
+          "es": "el cargador"
+        },
+        {
+          "word": "send",
+          "es": "enviar"
+        }
+      ],
+      "focus": "se accidental · me lo"
+    },
+    {
+      "id": "mixto-t027",
+      "en": "I don't care which hotel we choose, as long as the room is clean.",
+      "answers": [
+        "me da igual qué hotel elijamos, con tal de que la habitación esté limpia",
+        "me da igual qué hotel elijamos, siempre que la habitación esté limpia",
+        "me da igual qué hotel elijamos, mientras la habitación esté limpia",
+        "me da igual el hotel que elijamos, con tal de que la habitación esté limpia",
+        "me da igual el hotel que elijamos, siempre que la habitación esté limpia",
+        "me da igual el hotel que elijamos, mientras la habitación esté limpia"
+      ],
+      "words": [
+        "esté"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "choose",
+          "es": "elegir"
+        }
+      ],
+      "focus": "con tal de que · estar limpio"
+    },
+    {
+      "id": "mixto-t028",
+      "en": "There was a problem with our booking, but the hotel solved it in five minutes.",
+      "answers": [
+        "hubo un problema con nuestra reserva, pero el hotel lo solucionó en cinco minutos",
+        "hubo un problema con nuestra reserva, pero el hotel lo resolvió en cinco minutos"
+      ],
+      "words": [
+        "lo solucionó",
+        "lo resolvió"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "booking",
+          "es": "la reserva"
+        }
+      ],
+      "focus": "el problema (masc.) · lo"
+    },
+    {
+      "id": "mixto-t029",
+      "en": "When the waiter told us the price, my mother and my aunt were left open-mouthed.",
+      "answers": [
+        "cuando el camarero nos dijo el precio, mi madre y mi tía se quedaron boquiabiertas"
+      ],
+      "words": [
+        "se quedaron"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        },
+        {
+          "word": "open-mouthed",
+          "es": "boquiabierto"
+        }
+      ],
+      "focus": "quedarse con adjetivo · concordancia (fem. pl.)"
+    },
+    {
+      "id": "mixto-t030",
+      "en": "I don't think the restaurant is expensive, but it is a bit far from the centre.",
+      "answers": [
+        "no creo que el restaurante sea caro, pero está un poco lejos del centro"
+      ],
+      "words": [
+        "sea"
+      ],
+      "label": "el subjuntivo",
+      "hints": [],
+      "focus": "no creer que · ser caro · estar lejos"
+    },
+    {
+      "id": "mixto-t031",
+      "en": "Our whole trip depended on the connecting flight, which they cancelled at the last minute.",
+      "answers": [
+        "todo nuestro viaje dependía del vuelo de conexión, que cancelaron a última hora",
+        "nuestro viaje entero dependía del vuelo de conexión, que cancelaron a última hora"
+      ],
+      "words": [
+        "del vuelo"
+      ],
+      "label": "la preposición",
+      "hints": [
+        {
+          "word": "connecting flight",
+          "es": "el vuelo de conexión"
+        },
+        {
+          "word": "at the last minute",
+          "es": "a última hora"
+        }
+      ],
+      "focus": "depender de · del"
+    },
+    {
+      "id": "mixto-t032",
+      "en": "The paella was delicious, but the beer they brought us was warm.",
+      "answers": [
+        "la paella estaba buenísima, pero la cerveza que nos trajeron estaba caliente",
+        "la paella estaba deliciosa, pero la cerveza que nos trajeron estaba caliente",
+        "la paella estaba riquísima, pero la cerveza que nos trajeron estaba caliente"
+      ],
+      "words": [
+        "estaba"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "warm",
+          "es": "caliente"
+        }
+      ],
+      "focus": "estar (sabor y temperatura)"
+    },
+    {
+      "id": "mixto-t033",
+      "en": "The owner of the bar treated us as if we were old friends of the family.",
+      "answers": [
+        "el dueño del bar nos trató como si fuéramos viejos amigos de la familia",
+        "el dueño del bar nos trataba como si fuéramos viejos amigos de la familia"
+      ],
+      "words": [
+        "fuéramos"
+      ],
+      "label": "el subjuntivo",
+      "forms": [
+        "fuéramos"
+      ],
+      "hints": [
+        {
+          "word": "owner",
+          "es": "el dueño"
+        }
+      ],
+      "focus": "como si · imperfecto de subjuntivo"
+    },
+    {
+      "id": "mixto-t034",
+      "en": "My uncle became rich selling ice cream on the beaches of Alicante.",
+      "answers": [
+        "mi tío se hizo rico vendiendo helados en las playas de alicante",
+        "mi tío se hizo rico vendiendo helado en las playas de alicante",
+        "mi tío se enriqueció vendiendo helados en las playas de alicante",
+        "mi tío se enriqueció vendiendo helado en las playas de alicante"
+      ],
+      "words": [
+        "se hizo rico",
+        "se enriqueció"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "ice cream",
+          "es": "el helado"
+        }
+      ],
+      "focus": "hacerse rico (esfuerzo propio)"
+    },
+    {
+      "id": "mixto-t035",
+      "en": "We picked up Pablo's parents at the station and took them to their hotel.",
+      "answers": [
+        "recogimos a los padres de pablo en la estación y los llevamos a su hotel"
+      ],
+      "words": [
+        "los llevamos"
+      ],
+      "label": "el pronombre",
+      "hints": [
+        {
+          "word": "picked up",
+          "es": "recoger"
+        }
+      ],
+      "focus": "llevar (OD) · los, no les"
+    },
+    {
+      "id": "mixto-t036",
+      "en": "I'll leave you the recipe on the table so that you can make it tomorrow.",
+      "answers": [
+        "te dejo la receta en la mesa para que puedas hacerla mañana",
+        "te dejo la receta en la mesa para que la puedas hacer mañana",
+        "te dejaré la receta en la mesa para que puedas hacerla mañana",
+        "te dejaré la receta en la mesa para que la puedas hacer mañana",
+        "te voy a dejar la receta en la mesa para que puedas hacerla mañana",
+        "te voy a dejar la receta en la mesa para que la puedas hacer mañana"
+      ],
+      "words": [
+        "puedas hacerla",
+        "la puedas"
+      ],
+      "label": "el subjuntivo",
+      "hints": [
+        {
+          "word": "you",
+          "es": "tú"
+        },
+        {
+          "word": "recipe",
+          "es": "la receta"
+        },
+        {
+          "word": "make",
+          "es": "hacer"
+        }
+      ],
+      "focus": "para que · la receta (fem.)"
+    },
+    {
+      "id": "mixto-t037",
+      "en": "We asked the waiter to tell us when the table was ready.",
+      "answers": [
+        "le pedimos al camarero que nos avisara cuando la mesa estuviera lista",
+        "le pedimos al camarero que nos avisara cuando estuviera lista la mesa",
+        "pedimos al camarero que nos avisara cuando la mesa estuviera lista",
+        "pedimos al camarero que nos avisara cuando estuviera lista la mesa"
+      ],
+      "words": [
+        "estuviera lista"
+      ],
+      "label": "ser o estar",
+      "forms": [
+        "avisara",
+        "estuviera"
+      ],
+      "hints": [
+        {
+          "word": "waiter",
+          "es": "el camarero"
+        },
+        {
+          "word": "tell",
+          "es": "avisar"
+        }
+      ],
+      "focus": "estar listo · cuando en estilo indirecto (pasado)"
+    },
+    {
+      "id": "mixto-t038",
+      "en": "At first I hated coriander, but I ended up getting used to the taste.",
+      "answers": [
+        "al principio odiaba el cilantro, pero acabé acostumbrándome al sabor",
+        "al principio odiaba el cilantro, pero me acabé acostumbrando al sabor",
+        "al principio odiaba el cilantro, pero terminé acostumbrándome al sabor",
+        "al principio odiaba el cilantro, pero me terminé acostumbrando al sabor",
+        "al principio odiaba el cilantro, pero acabé por acostumbrarme al sabor",
+        "al principio odiaba el cilantro, pero terminé por acostumbrarme al sabor"
+      ],
+      "words": [
+        "acabé",
+        "terminé"
+      ],
+      "label": "el verbo de cambio",
+      "hints": [
+        {
+          "word": "coriander",
+          "es": "el cilantro"
+        },
+        {
+          "word": "getting used",
+          "es": "acostumbrarse"
+        },
+        {
+          "word": "taste",
+          "es": "el sabor"
+        }
+      ],
+      "focus": "acabar con gerundio · terminar por"
+    },
+    {
+      "id": "mixto-t039",
+      "en": "We left for the airport at five because the flight was at eight.",
+      "answers": [
+        "salimos para el aeropuerto a las cinco porque el vuelo era a las ocho",
+        "salimos para el aeropuerto a las cinco porque el vuelo salía a las ocho",
+        "salimos hacia el aeropuerto a las cinco porque el vuelo era a las ocho",
+        "salimos hacia el aeropuerto a las cinco porque el vuelo salía a las ocho"
+      ],
+      "words": [
+        "para el aeropuerto",
+        "hacia el aeropuerto"
+      ],
+      "label": "la preposición",
+      "hints": [],
+      "focus": "salir para (destino) · ser (hora de un evento)"
+    },
+    {
+      "id": "mixto-t040",
+      "en": "If I had known the restaurant was so expensive, I would have booked another one.",
+      "answers": [
+        "si hubiera sabido que el restaurante era tan caro, habría reservado otro",
+        "si hubiera sabido que el restaurante era tan caro, hubiera reservado otro"
+      ],
+      "words": [
+        "hubiera sabido"
+      ],
+      "label": "el subjuntivo",
+      "forms": [
+        "hubiera"
+      ],
+      "hints": [
+        {
+          "word": "booked",
+          "es": "reservar"
+        }
+      ],
+      "focus": "si con pluscuamperfecto · ser caro"
+    }
+  ],
+  "video": {
+    "src": "video/mixto.mp4",
+    "captions": "video/mixto.vtt",
+    "poster": "video/mixto-poster.png"
+  }
+}

@@ -11,7 +11,7 @@ import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).parent
-COURSES = {name: HERE / name / "data" for name in ("preposiciones", "subjuntivo", "pronominales")}
+COURSES = {name: HERE / name / "data" for name in ("preposiciones", "subjuntivo", "pronominales", "repaso")}
 errors = []
 topic_ids = set()
 
@@ -71,18 +71,31 @@ def check_topic(root, cid, course):
         for h in x.get("hints", []):
             if h.get("word") not in x.get("en", ""):
                 errors.append(f"{where}: hint word {h.get('word')!r} not in sentence")
+        words = lambda t: " " + re.sub(r"\s+", " ", re.sub(r"[.,;:!?¿¡\"«»“”()…—]", " ", t)).strip() + " "
         stems = x.get("key") or []
         if course == "pronominales" and not stems:
             errors.append(f"{where}: missing key (verb stems)")
         if stems and not any(deaccent(w).startswith(deaccent(k)) for w in ans[0].split() for k in stems):
             errors.append(f"{where}: canonical answer has no word starting with any of {stems}")
+        if course == "repaso":
+            ws = x.get("words") or []
+            if not ws:
+                errors.append(f"{where}: missing words")
+            bad = [a for a in ans if not any(words(deaccent(w)) in words(deaccent(a)) for w in ws)]
+            if ws and bad:
+                errors.append(f"{where}: answers without any of {ws}: {bad[:3]}")
+            if not (x.get("label") or d.get("keyLabel")):
+                errors.append(f"{where}: no label and no topic keyLabel")
+            for f in x.get("forms") or []:
+                if not f.endswith(("ra", "ras", "ramos", "rais", "ran")):
+                    errors.append(f"{where}: forms are only for -ra imperfect subjunctives: {f!r}")
+            continue
         key = "forms" if subj else "prep"
         keys = x.get(key) or []
         if subj and not keys:
             errors.append(f"{where}: missing forms")
         # Subjunctive: every answer must contain a key form; prepositions: at least one answer.
         # Punctuation is ignored, as in the app (commas are allowed in answers).
-        words = lambda t: " " + re.sub(r"\s+", " ", re.sub(r"[.,;:!?¿¡\"«»“”()…—]", " ", t)).strip() + " "
         has = [any(words(p) in words(a) for p in keys) for a in ans]
         if keys and not (all(has) if subj else any(has)):
             bad = [a for a, h in zip(ans, has) if not h]

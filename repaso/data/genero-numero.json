@@ -1,0 +1,1173 @@
+{
+  "id": "genero-numero",
+  "title": "Género y número: la concordancia",
+  "description": "Sustantivos de género engañoso, plurales difíciles y la concordancia de artículos, adjetivos y participios, también con verbos de cambio y en pasiva.",
+  "keyLabel": "la concordancia",
+  "gapHelp": "Escribe la palabra con el género y el número correctos. Entre paréntesis tienes la forma base o las opciones.",
+  "rules": [
+    {
+      "title": "Género: terminaciones engañosas",
+      "items": [
+        {
+          "rule": "muchas palabras en **-ma** de origen griego son **masculinas**: el problema, el clima, el tema, el sistema, el programa, el idioma, el síntoma",
+          "examples": [
+            "**El** clima de esta zona es muy **seco**.",
+            "**Este** idioma es difícil."
+          ]
+        },
+        {
+          "rule": "también son masculinos **el planeta**, **el mapa**, **el día** y **el sofá**",
+          "examples": [
+            "Hace **un** día precioso."
+          ]
+        },
+        {
+          "rule": "son femeninos **la mano**, **la foto**, **la moto** y **la radio**",
+          "examples": [
+            "Me duele **la** mano **derecha**."
+          ]
+        },
+        {
+          "rule": "las palabras en **-ción, -sión, -dad, -tud** y **-umbre** son femeninas",
+          "examples": [
+            "**La** salud es lo primero.",
+            "Es una costumbre muy **extendida**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "El agua, el aula, el hambre",
+      "intro": "Delante de a tónica se usa el artículo el, pero la palabra sigue siendo femenina.",
+      "items": [
+        {
+          "rule": "**el** agua, **el** aula, **el** área, **el** hambre, **el** alma: artículo el, adjetivo en **femenino**",
+          "examples": [
+            "**El** agua está muy **fría**.",
+            "Tengo **mucha** hambre."
+          ]
+        },
+        {
+          "rule": "con demostrativos y en plural vuelve el femenino: **esta** área, **las** aguas",
+          "examples": [
+            "No uses el móvil en **esta** área."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mismo sustantivo, otro significado",
+      "items": [
+        {
+          "rule": "**el** capital: dinero → **la** capital: ciudad",
+          "examples": [
+            "Madrid es **la** capital.",
+            "Hace falta **un** capital enorme."
+          ]
+        },
+        {
+          "rule": "**el** orden: organización → **la** orden: mandato",
+          "examples": [
+            "El alcalde dio **la** orden de evacuar."
+          ]
+        },
+        {
+          "rule": "**el** frente: zona de guerra o de tiempo → **la** frente: parte de la cara; **el** pendiente: joya → **la** pendiente: cuesta; **el** cura: sacerdote → **la** cura: curación",
+          "examples": [
+            "Tiene **la** frente muy caliente."
+          ]
+        },
+        {
+          "rule": "muchas palabras en **-ista** y **-nte** tienen una sola forma: el artículo marca el género",
+          "examples": [
+            "**La** dentista es muy **buena**.",
+            "**La** paciente está **nerviosa**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "El plural",
+      "items": [
+        {
+          "rule": "**-z** → **-ces**",
+          "examples": [
+            "la luz → las **luces**",
+            "la voz → las **voces**",
+            "feliz → **felices**"
+          ]
+        },
+        {
+          "rule": "palabras **no agudas en -s** no cambian: la crisis, el análisis, el lunes, el paraguas",
+          "examples": [
+            "**las** crisis, **los** análisis"
+          ]
+        },
+        {
+          "rule": "la tilde puede aparecer o desaparecer: examen → **exámenes**, joven → **jóvenes**, país → **países**",
+          "examples": [
+            "**Los jóvenes** se van del pueblo."
+          ]
+        },
+        {
+          "rule": "**carácter** → **caracteres**: cambia la sílaba tónica",
+          "examples": [
+            "Tienen **caracteres** muy distintos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "La concordancia",
+      "items": [
+        {
+          "rule": "el adjetivo concuerda con su sustantivo **aunque esté lejos**",
+          "examples": [
+            "Las vacunas que me pusieron fueron bastante **dolorosas**."
+          ]
+        },
+        {
+          "rule": "masculino y femenino juntos → **masculino plural**",
+          "examples": [
+            "Mi madre y mi hermano están muy **contentos**."
+          ]
+        },
+        {
+          "rule": "**feliz, verde, alegre, exigente** solo cambian en número; **naranja** y **rosa** pueden quedarse invariables; un color con otro adjetivo es **invariable**",
+          "examples": [
+            "camisetas **naranja**",
+            "ojos **azul claro**"
+          ]
+        },
+        {
+          "rule": "**la gente** es singular y femenino; con **la mayoría de** y un plural, el verbo va en singular o plural",
+          "examples": [
+            "La gente está muy **preocupada**.",
+            "La mayoría de los pacientes **se recupera** o **se recuperan**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Participios: verbos de cambio y pasiva",
+      "items": [
+        {
+          "rule": "con **quedarse, ponerse** y **volverse**, el adjetivo o participio concuerda con el sujeto",
+          "examples": [
+            "Mi hermana **se quedó embarazada**.",
+            "Las calles **se quedaron vacías**."
+          ]
+        },
+        {
+          "rule": "en la **pasiva**, el participio concuerda con el sujeto",
+          "examples": [
+            "Mis abuelas **fueron vacunadas** en octubre."
+          ]
+        },
+        {
+          "rule": "con **estar** y **llevar**, el participio concuerda con lo que describe",
+          "examples": [
+            "Las gafas, las llevo **pegadas** con celo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Números, medio, todo, mismo y lo",
+      "items": [
+        {
+          "rule": "los cientos concuerdan: **doscientas** personas, **quinientas** hectáreas; **un millón de** habitantes",
+          "examples": [
+            "Vinieron **doscientas** personas."
+          ]
+        },
+        {
+          "rule": "**medio** delante de un sustantivo concuerda; delante de un adjetivo es invariable",
+          "examples": [
+            "Llevo **media** hora esperando.",
+            "Estaba **medio** dormida."
+          ]
+        },
+        {
+          "rule": "**todo**, **mismo** y **propio** concuerdan con el sustantivo",
+          "examples": [
+            "Tosió **toda** la noche.",
+            "Lo apagaron los **propios** vecinos."
+          ]
+        },
+        {
+          "rule": "**lo** con un adjetivo es neutro: no concuerda. Tampoco concuerdan **es necesario** y **es obligatorio** delante de que o de un infinitivo",
+          "examples": [
+            "**Lo peor** de la operación fue la recuperación.",
+            "No es **obligatorio** que lleves mascarilla."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "genero-numero-001",
+      "sentence": "Me encanta vivir en la costa, aunque ___ clima es bastante húmedo.",
+      "hint": "el/la",
+      "answers": [
+        "el"
+      ],
+      "explanation": "-ma de origen griego: masculino",
+      "verb": "el clima (masc.)"
+    },
+    {
+      "id": "genero-numero-002",
+      "sentence": "Me corté con un cuchillo y todavía me duele ___ mano izquierda.",
+      "hint": "el/la",
+      "answers": [
+        "la"
+      ],
+      "explanation": "la mano: femenina aunque termina en -o",
+      "verb": "la mano (fem.)"
+    },
+    {
+      "id": "genero-numero-003",
+      "sentence": "El agua del pantano está muy ___ por los residuos de una fábrica.",
+      "hint": "contaminado",
+      "answers": [
+        "contaminada"
+      ],
+      "explanation": "el agua es femenina: el solo por la a tónica",
+      "verb": "el agua (fem.)"
+    },
+    {
+      "id": "genero-numero-004",
+      "sentence": "Con la tormenta se apagaron todas las ___ del barrio y nos quedamos a oscuras.",
+      "hint": "luz",
+      "answers": [
+        "luces"
+      ],
+      "explanation": "-z → -ces en plural",
+      "verb": "la luz → las luces"
+    },
+    {
+      "id": "genero-numero-005",
+      "sentence": "Los ___ del pueblo se van a la ciudad porque aquí no hay trabajo.",
+      "hint": "joven",
+      "answers": [
+        "jóvenes"
+      ],
+      "explanation": "joven → jóvenes: en plural lleva tilde",
+      "verb": "joven → jóvenes"
+    },
+    {
+      "id": "genero-numero-006",
+      "sentence": "___ paciente de la habitación doce está muy nerviosa porque mañana la operan.",
+      "hint": "el/la",
+      "answers": [
+        "la"
+      ],
+      "explanation": "-nte: una sola forma; el artículo marca el género",
+      "verb": "el/la paciente"
+    },
+    {
+      "id": "genero-numero-007",
+      "sentence": "Al ver la sangre, mi hermana se puso ___ y tuvo que sentarse.",
+      "hint": "pálido",
+      "answers": [
+        "pálida"
+      ],
+      "explanation": "ponerse con adjetivo: concuerda con el sujeto",
+      "verb": "ponerse pálido"
+    },
+    {
+      "id": "genero-numero-008",
+      "sentence": "Aunque tengo tres ___ la semana que viene, el sábado iré a la boda de mi prima.",
+      "hint": "examen",
+      "answers": [
+        "exámenes"
+      ],
+      "explanation": "examen → exámenes: en plural lleva tilde",
+      "verb": "examen → exámenes"
+    },
+    {
+      "id": "genero-numero-009",
+      "sentence": "Si ___ síntomas no mejoran en tres días, pide cita en el centro de salud.",
+      "hint": "los/las",
+      "answers": [
+        "los"
+      ],
+      "explanation": "el síntoma: masculino, de origen griego",
+      "verb": "el síntoma (masc.)"
+    },
+    {
+      "id": "genero-numero-010",
+      "sentence": "Las madres suelen salir del hospital cansadas pero ___ con su bebé.",
+      "hint": "feliz",
+      "answers": [
+        "felices"
+      ],
+      "explanation": "feliz: igual en los dos géneros; plural -ces",
+      "verb": "feliz (invariable en género)"
+    },
+    {
+      "id": "genero-numero-011",
+      "sentence": "Por favor, no utilice el móvil en ___ área del hospital.",
+      "hint": "este/esta",
+      "answers": [
+        "esta"
+      ],
+      "explanation": "el área, pero esta área: demostrativo en femenino",
+      "verb": "el área (fem.)"
+    },
+    {
+      "id": "genero-numero-012",
+      "sentence": "Desde que empezó la sequía, la gente del pueblo está muy ___.",
+      "hint": "preocupado",
+      "answers": [
+        "preocupada"
+      ],
+      "explanation": "la gente: singular y femenino",
+      "verb": "la gente (fem. sing.)"
+    },
+    {
+      "id": "genero-numero-013",
+      "sentence": "Llevo ___ hora en la sala de espera y todavía no me han llamado.",
+      "hint": "medio",
+      "answers": [
+        "media"
+      ],
+      "explanation": "medio delante de sustantivo: concuerda",
+      "verb": "media hora"
+    },
+    {
+      "id": "genero-numero-014",
+      "sentence": "Después de la caminata por la sierra teníamos ___ hambre que nos comimos dos platos cada uno.",
+      "hint": "tanto",
+      "answers": [
+        "tanta"
+      ],
+      "explanation": "el hambre es femenina: tanta hambre",
+      "verb": "el hambre (fem.)"
+    },
+    {
+      "id": "genero-numero-015",
+      "sentence": "Por el incendio, el alcalde dio ___ orden de evacuar el pueblo.",
+      "hint": "el/la",
+      "answers": [
+        "la"
+      ],
+      "explanation": "la orden = mandato; el orden = organización",
+      "verb": "la orden / el orden"
+    },
+    {
+      "id": "genero-numero-016",
+      "sentence": "En los últimos veinte años hemos vivido varias ___ sanitarias.",
+      "hint": "crisis",
+      "answers": [
+        "crisis"
+      ],
+      "explanation": "no agudas en -s: invariables en plural",
+      "verb": "la crisis → las crisis"
+    },
+    {
+      "id": "genero-numero-017",
+      "sentence": "La enfermera me ha dicho que ___ análisis de sangre estarán listos el jueves.",
+      "hint": "los/las",
+      "answers": [
+        "los"
+      ],
+      "explanation": "análisis es invariable; el verbo plural marca el número",
+      "verb": "el análisis → los análisis"
+    },
+    {
+      "id": "genero-numero-018",
+      "sentence": "El niño tiene ___ frente muy caliente; creo que tiene fiebre.",
+      "hint": "el/la",
+      "answers": [
+        "la"
+      ],
+      "explanation": "la frente = parte de la cara; el frente = zona",
+      "verb": "la frente / el frente"
+    },
+    {
+      "id": "genero-numero-019",
+      "sentence": "Mi hijo se pasó ___ la noche tosiendo y no pegó ojo.",
+      "hint": "todo",
+      "answers": [
+        "toda"
+      ],
+      "explanation": "todo concuerda con el sustantivo",
+      "verb": "toda la noche"
+    },
+    {
+      "id": "genero-numero-020",
+      "sentence": "El incendio de este verano quemó más de ___ hectáreas de bosque.",
+      "hint": "500",
+      "answers": [
+        "quinientas"
+      ],
+      "explanation": "los cientos concuerdan con el sustantivo",
+      "verb": "quinientas (fem.)"
+    },
+    {
+      "id": "genero-numero-021",
+      "sentence": "En verano conviene beber ___ agua aunque no tengas sed.",
+      "hint": "mucho",
+      "answers": [
+        "mucha"
+      ],
+      "explanation": "el agua es femenina: mucha agua",
+      "verb": "el agua (fem.)"
+    },
+    {
+      "id": "genero-numero-022",
+      "sentence": "Cuando entramos a verla después de la operación, mi madre todavía estaba ___ dormida.",
+      "hint": "medio",
+      "answers": [
+        "medio"
+      ],
+      "explanation": "medio delante de adjetivo: adverbio invariable",
+      "verb": "medio dormida"
+    },
+    {
+      "id": "genero-numero-023",
+      "sentence": "La empresa ha invertido ___ capital enorme en energía solar.",
+      "hint": "un/una",
+      "answers": [
+        "un"
+      ],
+      "explanation": "el capital = dinero; la capital = ciudad",
+      "verb": "el capital / la capital"
+    },
+    {
+      "id": "genero-numero-024",
+      "sentence": "El aula estaba tan ___ que algunos alumnos tuvieron que quedarse de pie.",
+      "hint": "lleno",
+      "answers": [
+        "llena"
+      ],
+      "explanation": "el aula es femenina: el solo por la a tónica",
+      "verb": "el aula (fem.)"
+    },
+    {
+      "id": "genero-numero-025",
+      "sentence": "Me cuesta mucho pronunciar ___ idioma: tiene sonidos que no existen en el mío.",
+      "hint": "este/esta",
+      "answers": [
+        "este"
+      ],
+      "explanation": "el idioma: masculino, de origen griego",
+      "verb": "el idioma (masc.)"
+    },
+    {
+      "id": "genero-numero-026",
+      "sentence": "Mis dos hijas tienen ___ muy distintos: una es tímida y la otra, muy abierta.",
+      "hint": "carácter",
+      "answers": [
+        "caracteres"
+      ],
+      "explanation": "carácter → caracteres: cambia la sílaba tónica",
+      "verb": "carácter → caracteres"
+    },
+    {
+      "id": "genero-numero-027",
+      "sentence": "Dormir la siesta es una costumbre muy ___ en el sur de España.",
+      "hint": "extendido",
+      "answers": [
+        "extendida"
+      ],
+      "explanation": "-umbre: femenino",
+      "verb": "la costumbre (fem.)"
+    },
+    {
+      "id": "genero-numero-028",
+      "sentence": "Según los médicos, una actitud ___ ayuda a recuperarse antes.",
+      "hint": "positivo",
+      "answers": [
+        "positiva"
+      ],
+      "explanation": "-tud: femenino",
+      "verb": "la actitud (fem.)"
+    },
+    {
+      "id": "genero-numero-029",
+      "sentence": "Tanto la costa como el interior de la isla quedaron muy ___ por el incendio.",
+      "hint": "afectado",
+      "answers": [
+        "afectados"
+      ],
+      "explanation": "masculino y femenino juntos: masculino plural",
+      "verb": "concordancia mixta"
+    },
+    {
+      "id": "genero-numero-030",
+      "sentence": "Todas las personas mayores de la residencia fueron ___ contra la gripe en octubre.",
+      "hint": "vacunado",
+      "answers": [
+        "vacunadas"
+      ],
+      "explanation": "pasiva: el participio concuerda con el sujeto",
+      "verb": "pasiva con ser"
+    },
+    {
+      "id": "genero-numero-031",
+      "sentence": "Durante la ola de calor, las playas se quedaban ___ a mediodía.",
+      "hint": "vacío",
+      "answers": [
+        "vacías"
+      ],
+      "explanation": "quedarse con adjetivo: concuerda con el sujeto",
+      "verb": "quedarse vacío"
+    },
+    {
+      "id": "genero-numero-032",
+      "sentence": "Desde que la ascendieron, mi jefa se ha vuelto muy ___.",
+      "hint": "exigente",
+      "answers": [
+        "exigente"
+      ],
+      "explanation": "-nte: misma forma en masculino y femenino",
+      "verb": "volverse exigente"
+    },
+    {
+      "id": "genero-numero-033",
+      "sentence": "Subimos por ___ pendiente tan empinada que tuvimos que parar varias veces.",
+      "hint": "un/una",
+      "answers": [
+        "una"
+      ],
+      "explanation": "la pendiente = cuesta; el pendiente = joya",
+      "verb": "la pendiente / el pendiente"
+    },
+    {
+      "id": "genero-numero-034",
+      "sentence": "En el quirófano, los cirujanos llevan batas ___ o azules.",
+      "hint": "verde",
+      "answers": [
+        "verdes"
+      ],
+      "explanation": "verde: igual en los dos géneros; solo cambia en número",
+      "verb": "colores compuestos"
+    },
+    {
+      "id": "genero-numero-035",
+      "sentence": "Fueron los ___ vecinos quienes apagaron el fuego antes de que llegaran los bomberos.",
+      "hint": "propio",
+      "answers": [
+        "propios"
+      ],
+      "explanation": "propio concuerda con el sustantivo",
+      "verb": "los propios vecinos"
+    },
+    {
+      "id": "genero-numero-036",
+      "sentence": "Lo más ___ de la operación no fue el dolor, sino la recuperación.",
+      "hint": "duro",
+      "answers": [
+        "duro"
+      ],
+      "explanation": "lo con adjetivo: neutro, sin concordancia",
+      "verb": "lo más duro"
+    },
+    {
+      "id": "genero-numero-037",
+      "sentence": "Para entrar en el hospital ya no es ___ que lleves mascarilla.",
+      "hint": "obligatorio",
+      "answers": [
+        "obligatorio"
+      ],
+      "explanation": "es obligatorio que con subjuntivo: invariable",
+      "verb": "es obligatorio que"
+    },
+    {
+      "id": "genero-numero-038",
+      "sentence": "Las inyecciones que me pusieron antes del viaje a Tailandia fueron bastante ___.",
+      "hint": "doloroso",
+      "answers": [
+        "dolorosas"
+      ],
+      "explanation": "concuerda con las inyecciones, aunque estén lejos",
+      "verb": "concordancia a distancia"
+    },
+    {
+      "id": "genero-numero-039",
+      "sentence": "Busco una crema solar que sea ___ para pieles sensibles.",
+      "hint": "adecuado",
+      "answers": [
+        "adecuada"
+      ],
+      "explanation": "concuerda con crema; relativo con subjuntivo",
+      "verb": "concordancia con el antecedente"
+    },
+    {
+      "id": "genero-numero-040",
+      "sentence": "Se me han roto las gafas y, hasta que me hagan unas nuevas, las llevo ___ con celo.",
+      "hint": "pegado",
+      "answers": [
+        "pegadas"
+      ],
+      "explanation": "llevar con participio: concuerda con las gafas",
+      "verb": "llevar con un participio"
+    }
+  ],
+  "translations": [
+    {
+      "id": "genero-numero-t001",
+      "en": "These photos are from our trip to the coast.",
+      "answers": [
+        "estas fotos son de nuestro viaje a la costa",
+        "estas fotografías son de nuestro viaje a la costa"
+      ],
+      "words": [
+        "estas fotos",
+        "estas fotografías"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "la foto (fem.)"
+    },
+    {
+      "id": "genero-numero-t002",
+      "en": "The climate has become much drier.",
+      "answers": [
+        "el clima se ha vuelto mucho más seco"
+      ],
+      "words": [
+        "seco"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "become",
+          "es": "volverse"
+        }
+      ],
+      "focus": "el clima (masc.) · volverse"
+    },
+    {
+      "id": "genero-numero-t003",
+      "en": "The water in the river is very cold, even in summer.",
+      "answers": [
+        "el agua del río está muy fría incluso en verano",
+        "el agua del río está muy fría hasta en verano",
+        "el agua del río está muy fría aun en verano"
+      ],
+      "words": [
+        "fría"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "el agua (fem.): fría"
+    },
+    {
+      "id": "genero-numero-t004",
+      "en": "The new dentist is very young, but she is very good.",
+      "answers": [
+        "la nueva dentista es muy joven pero es muy buena",
+        "la dentista nueva es muy joven pero es muy buena",
+        "la nueva dentista es muy joven pero muy buena",
+        "la dentista nueva es muy joven pero muy buena"
+      ],
+      "words": [
+        "la nueva dentista",
+        "la dentista nueva"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "la dentista · joven (invariable)"
+    },
+    {
+      "id": "genero-numero-t005",
+      "en": "Pablo's motorbike is new, but it's already broken.",
+      "answers": [
+        "la moto de pablo es nueva pero ya está rota",
+        "la moto de pablo es nueva pero ya está estropeada",
+        "la moto de pablo es nueva pero ya está averiada",
+        "la moto de pablo es nueva pero ya se ha estropeado",
+        "la moto de pablo es nueva pero ya se ha roto"
+      ],
+      "words": [
+        "es nueva"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "la moto (fem.) · ser y estar"
+    },
+    {
+      "id": "genero-numero-t006",
+      "en": "The lights in the waiting room were off.",
+      "answers": [
+        "las luces de la sala de espera estaban apagadas"
+      ],
+      "words": [
+        "las luces"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "waiting room",
+          "es": "la sala de espera"
+        },
+        {
+          "word": "off",
+          "es": "apagado"
+        }
+      ],
+      "focus": "la luz → las luces · apagadas"
+    },
+    {
+      "id": "genero-numero-t007",
+      "en": "My grandparents come from two different countries.",
+      "answers": [
+        "mis abuelos son de dos países distintos",
+        "mis abuelos son de dos países diferentes",
+        "mis abuelos vienen de dos países distintos",
+        "mis abuelos vienen de dos países diferentes"
+      ],
+      "words": [
+        "países"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "el país → los países"
+    },
+    {
+      "id": "genero-numero-t008",
+      "en": "My sister got pregnant a year after the wedding.",
+      "answers": [
+        "mi hermana se quedó embarazada un año después de la boda",
+        "un año después de la boda mi hermana se quedó embarazada"
+      ],
+      "words": [
+        "embarazada"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "got pregnant",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "quedarse embarazada"
+    },
+    {
+      "id": "genero-numero-t009",
+      "en": "The city has more than a million inhabitants.",
+      "answers": [
+        "la ciudad tiene más de un millón de habitantes"
+      ],
+      "words": [
+        "un millón de habitantes"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "un millón de"
+    },
+    {
+      "id": "genero-numero-t010",
+      "en": "People are very worried about the drought.",
+      "answers": [
+        "la gente está muy preocupada por la sequía",
+        "las personas están muy preocupadas por la sequía"
+      ],
+      "words": [
+        "preocupada",
+        "preocupadas"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "drought",
+          "es": "la sequía"
+        }
+      ],
+      "focus": "la gente (fem. sing.)"
+    },
+    {
+      "id": "genero-numero-t011",
+      "en": "Marta always has cold hands, even in summer.",
+      "answers": [
+        "marta siempre tiene las manos frías incluso en verano",
+        "marta tiene siempre las manos frías incluso en verano",
+        "marta siempre tiene las manos frías hasta en verano",
+        "marta tiene siempre las manos frías hasta en verano"
+      ],
+      "words": [
+        "las manos frías"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "la mano (fem.)"
+    },
+    {
+      "id": "genero-numero-t012",
+      "en": "I've been waiting for half an hour.",
+      "answers": [
+        "llevo media hora esperando",
+        "llevo esperando media hora",
+        "estoy esperando desde hace media hora",
+        "hace media hora que espero",
+        "hace media hora que estoy esperando"
+      ],
+      "words": [
+        "media hora"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "media hora · llevar con gerundio"
+    },
+    {
+      "id": "genero-numero-t013",
+      "en": "My daughter spent the whole night coughing.",
+      "answers": [
+        "mi hija se pasó toda la noche tosiendo",
+        "mi hija pasó toda la noche tosiendo",
+        "mi hija estuvo toda la noche tosiendo"
+      ],
+      "words": [
+        "toda la noche"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "coughing",
+          "es": "toser"
+        }
+      ],
+      "focus": "toda la noche"
+    },
+    {
+      "id": "genero-numero-t014",
+      "en": "Young people in this town have to leave to find work.",
+      "answers": [
+        "los jóvenes de este pueblo tienen que irse para encontrar trabajo",
+        "los jóvenes de este pueblo se tienen que ir para encontrar trabajo",
+        "los jóvenes de este pueblo tienen que marcharse para encontrar trabajo",
+        "los jóvenes de este pueblo se tienen que marchar para encontrar trabajo"
+      ],
+      "words": [
+        "los jóvenes"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "joven → jóvenes"
+    },
+    {
+      "id": "genero-numero-t015",
+      "en": "Both blood tests were normal.",
+      "answers": [
+        "los dos análisis de sangre fueron normales",
+        "los dos análisis de sangre salieron normales",
+        "los dos análisis de sangre eran normales",
+        "ambos análisis de sangre fueron normales",
+        "ambos análisis de sangre salieron normales",
+        "ambos análisis de sangre eran normales"
+      ],
+      "words": [
+        "los dos análisis",
+        "ambos análisis"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "blood tests",
+          "es": "el análisis de sangre"
+        }
+      ],
+      "focus": "el análisis → los análisis"
+    },
+    {
+      "id": "genero-numero-t016",
+      "en": "My son has a small cut on his forehead.",
+      "answers": [
+        "mi hijo tiene un pequeño corte en la frente",
+        "mi hijo tiene un corte pequeño en la frente"
+      ],
+      "words": [
+        "la frente"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "cut",
+          "es": "el corte"
+        }
+      ],
+      "focus": "la frente (parte de la cara)"
+    },
+    {
+      "id": "genero-numero-t017",
+      "en": "Hunger is still a serious problem in many countries.",
+      "answers": [
+        "el hambre sigue siendo un problema grave en muchos países",
+        "el hambre sigue siendo un grave problema en muchos países",
+        "en muchos países el hambre sigue siendo un problema grave",
+        "en muchos países el hambre sigue siendo un grave problema"
+      ],
+      "words": [
+        "el hambre"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "is still",
+          "es": "seguir"
+        }
+      ],
+      "focus": "el hambre (fem.) · el problema (masc.)"
+    },
+    {
+      "id": "genero-numero-t018",
+      "en": "This classroom is always very cold.",
+      "answers": [
+        "esta aula siempre está muy fría",
+        "esta aula está siempre muy fría",
+        "en esta aula siempre hace mucho frío",
+        "en esta aula hace siempre mucho frío"
+      ],
+      "words": [
+        "esta aula"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "classroom",
+          "es": "el aula"
+        }
+      ],
+      "focus": "el aula, pero esta aula"
+    },
+    {
+      "id": "genero-numero-t019",
+      "en": "The problem is that the health system is overwhelmed.",
+      "answers": [
+        "el problema es que el sistema sanitario está saturado",
+        "el problema es que el sistema de salud está saturado"
+      ],
+      "words": [
+        "el problema"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "overwhelmed",
+          "es": "saturado"
+        }
+      ],
+      "focus": "el problema, el sistema (masc.)"
+    },
+    {
+      "id": "genero-numero-t020",
+      "en": "This training programme is designed for older people.",
+      "answers": [
+        "este programa de entrenamiento está pensado para personas mayores",
+        "este programa de entrenamiento está pensado para las personas mayores",
+        "este programa de entrenamiento está pensado para gente mayor",
+        "este programa de entrenamiento está pensado para la gente mayor"
+      ],
+      "words": [
+        "este programa"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "designed",
+          "es": "pensado"
+        }
+      ],
+      "focus": "el programa (masc.) · estar pensado para"
+    },
+    {
+      "id": "genero-numero-t021",
+      "en": "The air in the capital is very polluted.",
+      "answers": [
+        "el aire de la capital está muy contaminado",
+        "en la capital el aire está muy contaminado"
+      ],
+      "words": [
+        "contaminado"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "la capital (ciudad) · el aire contaminado"
+    },
+    {
+      "id": "genero-numero-t022",
+      "en": "My mother and my brother were very happy with the news.",
+      "answers": [
+        "mi madre y mi hermano estaban muy contentos con la noticia",
+        "mi madre y mi hermano se pusieron muy contentos con la noticia",
+        "mi madre y mi hermano estuvieron muy contentos con la noticia"
+      ],
+      "words": [
+        "contentos"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "happy",
+          "es": "contento"
+        }
+      ],
+      "focus": "masculino y femenino: masculino plural"
+    },
+    {
+      "id": "genero-numero-t023",
+      "en": "More than two hundred people got vaccinated on Saturday.",
+      "answers": [
+        "más de doscientas personas se vacunaron el sábado",
+        "el sábado se vacunaron más de doscientas personas",
+        "se vacunaron más de doscientas personas el sábado",
+        "el sábado más de doscientas personas se vacunaron"
+      ],
+      "words": [
+        "doscientas"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "got vaccinated",
+          "es": "vacunarse"
+        }
+      ],
+      "focus": "doscientas (fem.)"
+    },
+    {
+      "id": "genero-numero-t024",
+      "en": "Most of the patients recover in less than a week.",
+      "answers": [
+        "la mayoría de los pacientes se recupera en menos de una semana",
+        "la mayoría de los pacientes se recuperan en menos de una semana",
+        "la mayor parte de los pacientes se recupera en menos de una semana",
+        "la mayor parte de los pacientes se recuperan en menos de una semana"
+      ],
+      "words": [
+        "se recupera",
+        "se recuperan"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "recover",
+          "es": "recuperarse"
+        }
+      ],
+      "focus": "la mayoría de: verbo en singular o plural"
+    },
+    {
+      "id": "genero-numero-t025",
+      "en": "Lucía bought two orange T-shirts for the race.",
+      "answers": [
+        "lucía se compró dos camisetas naranja para la carrera",
+        "lucía se compró dos camisetas naranjas para la carrera",
+        "lucía compró dos camisetas naranja para la carrera",
+        "lucía compró dos camisetas naranjas para la carrera",
+        "lucía se compró dos camisetas de color naranja para la carrera",
+        "lucía compró dos camisetas de color naranja para la carrera"
+      ],
+      "words": [
+        "naranja",
+        "naranjas"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "naranja: color invariable o con plural"
+    },
+    {
+      "id": "genero-numero-t026",
+      "en": "In August the streets of the city became empty.",
+      "answers": [
+        "en agosto las calles de la ciudad se quedaron vacías",
+        "las calles de la ciudad se quedaron vacías en agosto"
+      ],
+      "words": [
+        "vacías"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "became",
+          "es": "quedarse"
+        }
+      ],
+      "focus": "quedarse vacío"
+    },
+    {
+      "id": "genero-numero-t027",
+      "en": "Both my grandmothers were vaccinated in October.",
+      "answers": [
+        "mis dos abuelas fueron vacunadas en octubre",
+        "en octubre mis dos abuelas fueron vacunadas"
+      ],
+      "words": [
+        "vacunadas"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "vaccinated",
+          "es": "vacunado"
+        }
+      ],
+      "focus": "pasiva: fueron vacunadas"
+    },
+    {
+      "id": "genero-numero-t028",
+      "en": "My aunt has become very demanding since she retired.",
+      "answers": [
+        "mi tía se ha vuelto muy exigente desde que se jubiló",
+        "mi tía se ha vuelto muy exigente desde que se ha jubilado"
+      ],
+      "words": [
+        "muy exigente"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "become",
+          "es": "volverse"
+        },
+        {
+          "word": "retired",
+          "es": "jubilarse"
+        }
+      ],
+      "focus": "volverse · exigente (invariable)"
+    },
+    {
+      "id": "genero-numero-t029",
+      "en": "The worst thing about the treatment is that I can't play football.",
+      "answers": [
+        "lo peor del tratamiento es que no puedo jugar al fútbol",
+        "lo peor del tratamiento es que no puedo jugar a fútbol"
+      ],
+      "words": [
+        "lo peor"
+      ],
+      "label": "la concordancia",
+      "hints": [],
+      "focus": "lo peor (neutro) · jugar a"
+    },
+    {
+      "id": "genero-numero-t030",
+      "en": "It isn't compulsory for the children to get vaccinated.",
+      "answers": [
+        "no es obligatorio que los niños se vacunen",
+        "no es obligatorio que se vacunen los niños"
+      ],
+      "words": [
+        "no es obligatorio"
+      ],
+      "label": "la concordancia",
+      "hints": [
+        {
+          "word": "get vaccinated",
+          "es": "vacunarse"
+        }
+      ],
+      "focus": "es obligatorio que con subjuntivo: invariable"
+    }
+  ],
+  "video": {
+    "src": "video/genero-numero.mp4",
+    "captions": "video/genero-numero.vtt",
+    "poster": "video/genero-numero-poster.png"
+  }
+}

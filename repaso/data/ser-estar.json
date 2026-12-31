@@ -1,0 +1,1297 @@
+{
+  "id": "ser-estar",
+  "title": "Ser y estar",
+  "description": "Ser y estar en frases complejas: eventos, participios, adjetivos que cambian de significado, expresiones con estar y ser o estar en subjuntivo.",
+  "keyLabel": "ser o estar",
+  "gapHelp": "Escribe la forma correcta de ser o estar en el tiempo y modo que pide la frase. Si entre paréntesis hay un adjetivo, escríbelo con la terminación correcta.",
+  "rules": [
+    {
+      "title": "Ser: qué es algo y cómo es",
+      "intro": "Ser identifica y define: dice qué es algo, de dónde es y cómo es.",
+      "items": [
+        {
+          "rule": "**ser**: identidad, profesión, origen, material y posesión",
+          "examples": [
+            "Mi tía **es** fotógrafa y **es** de Bilbao.",
+            "Esa mesa **es** de madera; **es** de mi abuelo."
+          ]
+        },
+        {
+          "rule": "**ser**: la hora, la fecha y el precio total",
+          "examples": [
+            "Ya **son** las diez.",
+            "En total **son** veinte euros."
+          ]
+        },
+        {
+          "rule": "**ser**: el carácter y las características",
+          "examples": [
+            "Mi jefe **es** muy exigente, pero **es** justo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Estar: dónde y cómo está algo",
+      "items": [
+        {
+          "rule": "**estar**: dónde se encuentra una persona o una cosa",
+          "examples": [
+            "Las llaves **están** en el cajón."
+          ]
+        },
+        {
+          "rule": "**estar**: un estado o un resultado, cómo está algo ahora",
+          "examples": [
+            "La sopa **está** fría.",
+            "Hoy **estoy** muy cansada."
+          ]
+        },
+        {
+          "rule": "**estar** con un gerundio: una acción en curso",
+          "examples": [
+            "**Estoy** preparando la presentación."
+          ]
+        },
+        {
+          "rule": "expresiones: **estar de** vacaciones, de baja, de camarero, de acuerdo; **estar a punto de**; **no estar para** bromas; **estar por** ver",
+          "examples": [
+            "Mi hermano **está de** camarero este verano.",
+            "Todavía **está por** ver quién gana."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Eventos, fechas y la hora",
+      "items": [
+        {
+          "rule": "un **evento** tiene lugar → **ser**: dónde y cuándo es",
+          "examples": [
+            "La boda **es** en la catedral.",
+            "El concierto **fue** en el estadio."
+          ]
+        },
+        {
+          "rule": "una **persona o cosa** se encuentra → **estar**",
+          "examples": [
+            "Los invitados ya **están** en la catedral."
+          ]
+        },
+        {
+          "rule": "la fecha: **es** lunes o **estamos a** lunes, **estamos a** 3 de mayo; la hora del día: **es** tarde, **es** pronto",
+          "examples": [
+            "Hoy **es** lunes. / Hoy **estamos a** lunes."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ser o estar con un participio",
+      "items": [
+        {
+          "rule": "**ser** con un participio: voz pasiva, la acción, a menudo con **por** y el agente",
+          "examples": [
+            "El museo **fue inaugurado** en 1992 por el rey."
+          ]
+        },
+        {
+          "rule": "**estar** con un participio: el resultado de una acción",
+          "examples": [
+            "El museo **está cerrado** los lunes."
+          ]
+        },
+        {
+          "rule": "el participio **concuerda** en género y número con el sujeto",
+          "examples": [
+            "Las salas **fueron renovadas**; ahora **están abiertas**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adjetivos que cambian de significado",
+      "items": [
+        {
+          "rule": "**ser listo**: inteligente → **estar listo**: preparado",
+          "examples": [
+            "Ana **es** muy lista.",
+            "¿**Estáis** listos? Nos vamos."
+          ]
+        },
+        {
+          "rule": "**ser rico**: tener dinero → **estar rico**: tener buen sabor; **ser malo**: mala persona o mala calidad → **estar malo**: enfermo",
+          "examples": [
+            "¡Qué rica **está** la tortilla!",
+            "Hoy no voy a clase: **estoy** malo."
+          ]
+        },
+        {
+          "rule": "**ser aburrido, atento, interesado, orgulloso, abierto, delicado** describe el carácter → con **estar** es un estado",
+          "examples": [
+            "La clase **es** aburrida, y los alumnos **están** aburridos.",
+            "**Estad** atentos, por favor."
+          ]
+        },
+        {
+          "rule": "trampas: **estar muerto** y **estar vivo**; **ser feliz** pero **estar contento**; **está bien** pero **es bueno**",
+          "examples": [
+            "Mi abuelo **está** muerto desde 2010.",
+            "La película no **está** mal."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases impersonales y subjuntivo",
+      "items": [
+        {
+          "rule": "**es importante, es necesario, es una pena que** → subjuntivo",
+          "examples": [
+            "Es necesario que **estéis** aquí a las ocho."
+          ]
+        },
+        {
+          "rule": "**está claro, es evidente, es verdad que** → indicativo; negados → subjuntivo",
+          "examples": [
+            "Está claro que **es** verdad.",
+            "No está claro que **sea** verdad."
+          ]
+        },
+        {
+          "rule": "**lo bueno es que**, **lo que pasa es que**: siempre con ser",
+          "examples": [
+            "Lo bueno **es** que el curso es gratis."
+          ]
+        },
+        {
+          "rule": "tras **ojalá, espero que, no creo que, cuando** con futuro, ser y estar van en subjuntivo",
+          "examples": [
+            "Espero que **estés** mejor.",
+            "Ojalá **estuviera** abierto."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Después de un verbo de cambio",
+      "intro": "El verbo de cambio describe el cambio; después, ser o estar describe el resultado.",
+      "items": [
+        {
+          "rule": "**ponerse** nervioso, **quedarse** sorprendido → **estar** nervioso, **estar** sorprendido",
+          "examples": [
+            "Se puso nervioso y todavía **está** nervioso."
+          ]
+        },
+        {
+          "rule": "**hacerse** famoso, **volverse** desconfiado → **ser** famoso, **ser** desconfiado",
+          "examples": [
+            "Se hizo famosa muy joven; hoy **es** muy conocida."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ser-estar-001",
+      "sentence": "Mi hermana ___ periodista y escribe sobre cultura en un periódico local.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "profesión: ser",
+      "verb": "ser (profesión)"
+    },
+    {
+      "id": "ser-estar-002",
+      "sentence": "Date prisa, que ya ___ las nueve y la clase empieza a las nueve y cuarto.",
+      "hint": "ser/estar",
+      "answers": [
+        "son"
+      ],
+      "explanation": "la hora: ser, en plural con las nueve",
+      "verb": "ser (la hora)"
+    },
+    {
+      "id": "ser-estar-003",
+      "sentence": "Llámala más tarde: ahora ___ estudiando en casa de una amiga.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "acción en curso: estar con gerundio",
+      "verb": "estar con un gerundio"
+    },
+    {
+      "id": "ser-estar-004",
+      "sentence": "Mis compañeros de trabajo ___ de vacaciones hasta el día 15, así que la oficina está casi vacía.",
+      "hint": "ser/estar",
+      "answers": [
+        "están"
+      ],
+      "explanation": "situación temporal: estar de vacaciones",
+      "verb": "estar de vacaciones"
+    },
+    {
+      "id": "ser-estar-005",
+      "sentence": "¡Qué rica ___ esta tortilla! ¿La has hecho tú?",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "estar rico: tener buen sabor",
+      "verb": "estar rico"
+    },
+    {
+      "id": "ser-estar-006",
+      "sentence": "¿Cómo ___ tu nuevo profesor de alemán? — Joven, muy simpático y bastante exigente.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "descripción del carácter: ¿cómo es?",
+      "verb": "ser (carácter)"
+    },
+    {
+      "id": "ser-estar-007",
+      "sentence": "Hoy ___ a 15 de mayo: es el último día para pagar la matrícula.",
+      "hint": "ser/estar",
+      "answers": [
+        "estamos"
+      ],
+      "explanation": "estar a con la fecha",
+      "verb": "estamos a (fecha)"
+    },
+    {
+      "id": "ser-estar-008",
+      "sentence": "Marta y su hermano están muy ___ después del viaje en autobús.",
+      "hint": "cansado",
+      "answers": [
+        "cansados"
+      ],
+      "explanation": "sujeto mixto: masculino plural",
+      "verb": "la concordancia"
+    },
+    {
+      "id": "ser-estar-009",
+      "sentence": "Mi primo es ingeniero, pero ahora ___ de camarero en un bar de la playa.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "trabajo temporal: estar de camarero",
+      "verb": "estar de (trabajo temporal)"
+    },
+    {
+      "id": "ser-estar-010",
+      "sentence": "En total ___ 48 euros, señora. ¿Paga con tarjeta?",
+      "hint": "ser/estar",
+      "answers": [
+        "son"
+      ],
+      "explanation": "precio total: ser",
+      "verb": "ser (precio total)"
+    },
+    {
+      "id": "ser-estar-011",
+      "sentence": "El cuadro más famoso del pintor ___ en la sala 3, al fondo a la izquierda.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "lugar de una cosa: estar",
+      "verb": "estar (lugar)"
+    },
+    {
+      "id": "ser-estar-012",
+      "sentence": "La entrega de premios ___ en el teatro principal; por eso han cortado la calle.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "lugar de un evento: ser",
+      "verb": "ser (evento)"
+    },
+    {
+      "id": "ser-estar-013",
+      "sentence": "Hoy no voy a ir a clase porque ___ malo: tengo fiebre y me duele la garganta.",
+      "hint": "ser/estar",
+      "answers": [
+        "estoy"
+      ],
+      "explanation": "estar malo: estar enfermo",
+      "verb": "estar malo"
+    },
+    {
+      "id": "ser-estar-014",
+      "sentence": "Vámonos ya, que ___ muy tarde y mañana tenemos que madrugar.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "es tarde: expresión impersonal con ser",
+      "verb": "ser tarde"
+    },
+    {
+      "id": "ser-estar-015",
+      "sentence": "Venga, chicos, ¿___ listos ya? El autobús os espera en la puerta.",
+      "hint": "ser/estar",
+      "answers": [
+        "estáis"
+      ],
+      "explanation": "estar listo: estar preparado",
+      "verb": "estar listo"
+    },
+    {
+      "id": "ser-estar-016",
+      "sentence": "El agua de la piscina todavía está demasiado ___ para bañarse.",
+      "hint": "frío",
+      "answers": [
+        "fría"
+      ],
+      "explanation": "el agua es femenino, aunque lleva el artículo el",
+      "verb": "el agua (fem.)"
+    },
+    {
+      "id": "ser-estar-017",
+      "sentence": "Mi abuela ___ algo delicada de salud este invierno, así que apenas sale de casa.",
+      "hint": "ser/estar",
+      "answers": [
+        "está",
+        "ha estado"
+      ],
+      "explanation": "estar delicado de salud: un estado",
+      "verb": "estar delicado"
+    },
+    {
+      "id": "ser-estar-018",
+      "sentence": "La novela ___ escrita en 1962, pero no se publicó hasta la muerte del autor.",
+      "hint": "ser/estar",
+      "answers": [
+        "fue"
+      ],
+      "explanation": "voz pasiva con fecha: ser con participio",
+      "verb": "ser con un participio"
+    },
+    {
+      "id": "ser-estar-019",
+      "sentence": "La carta ___ escrita a mano y con muy mala letra, por eso cuesta tanto leerla.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "resultado: estar con participio",
+      "verb": "estar con un participio"
+    },
+    {
+      "id": "ser-estar-020",
+      "sentence": "El nuevo auditorio ___ inaugurado por la alcaldesa en 2019 con un concierto gratuito.",
+      "hint": "ser/estar",
+      "answers": [
+        "fue"
+      ],
+      "explanation": "pasiva con agente: ser con participio",
+      "verb": "ser con un participio"
+    },
+    {
+      "id": "ser-estar-021",
+      "sentence": "Cuando llegamos al cine, las entradas para el estreno ya estaban ___.",
+      "hint": "agotado",
+      "answers": [
+        "agotadas"
+      ],
+      "explanation": "el participio concuerda con las entradas",
+      "verb": "las entradas (fem. pl.)"
+    },
+    {
+      "id": "ser-estar-022",
+      "sentence": "Lo siento, la taquilla ya ___ cerrada; vuelva usted mañana a partir de las diez.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "resultado: estar cerrado",
+      "verb": "estar con un participio"
+    },
+    {
+      "id": "ser-estar-023",
+      "sentence": "Cuando me llamaste, ___ a punto de entrar en clase, por eso no lo cogí.",
+      "hint": "ser/estar",
+      "answers": [
+        "estaba"
+      ],
+      "explanation": "estar a punto de: acción inminente",
+      "verb": "estar a punto de"
+    },
+    {
+      "id": "ser-estar-024",
+      "sentence": "Los resultados de los exámenes ___ publicados ayer en la web de la facultad.",
+      "hint": "ser/estar",
+      "answers": [
+        "fueron"
+      ],
+      "explanation": "pasiva: la acción de publicar, ayer",
+      "verb": "ser con un participio"
+    },
+    {
+      "id": "ser-estar-025",
+      "sentence": "Lo siento, hoy no ___ para bromas: acabo de suspender el examen de conducir.",
+      "hint": "ser/estar",
+      "answers": [
+        "estoy"
+      ],
+      "explanation": "no estar para algo: no tener ánimo",
+      "verb": "no estar para"
+    },
+    {
+      "id": "ser-estar-026",
+      "sentence": "Todavía ___ por ver si nos conceden la beca o no.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "estar por ver: todavía no se sabe",
+      "verb": "estar por ver"
+    },
+    {
+      "id": "ser-estar-027",
+      "sentence": "Se puso tan nervioso en el escenario que todavía ___ temblando cuando bajó.",
+      "hint": "ser/estar",
+      "answers": [
+        "estaba"
+      ],
+      "explanation": "ponerse nervioso; después, estar con gerundio",
+      "verb": "estar con un gerundio"
+    },
+    {
+      "id": "ser-estar-028",
+      "sentence": "Desde que ganó el premio, la escritora se ha hecho muy famosa; hoy ___ conocida en todo el país.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "hacerse famoso; resultado: ser conocido",
+      "verb": "ser conocido"
+    },
+    {
+      "id": "ser-estar-029",
+      "sentence": "Los padres de Irene ___ muy orgullosos de ella desde que ganó el concurso de pintura.",
+      "hint": "ser/estar",
+      "answers": [
+        "están"
+      ],
+      "explanation": "estar orgulloso de: sentimiento; ser orgulloso: soberbio",
+      "verb": "estar orgulloso de"
+    },
+    {
+      "id": "ser-estar-030",
+      "sentence": "Marcos, ¿___ seguro de que la feria del libro cierra a las ocho? Yo creía que a las nueve.",
+      "hint": "ser/estar",
+      "answers": [
+        "estás"
+      ],
+      "explanation": "estar seguro de: tener certeza",
+      "verb": "estar seguro de"
+    },
+    {
+      "id": "ser-estar-031",
+      "sentence": "Todos creían que el pintor ___ muerto, pero apareció en la inauguración de su exposición.",
+      "hint": "ser/estar",
+      "answers": [
+        "estaba"
+      ],
+      "explanation": "estar muerto: con estar, aunque sea definitivo",
+      "verb": "estar muerto"
+    },
+    {
+      "id": "ser-estar-032",
+      "sentence": "Mi compañero de piso solo me habla cuando necesita algo; ___ muy interesado.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "ser interesado: buscar su propio beneficio",
+      "verb": "ser interesado"
+    },
+    {
+      "id": "ser-estar-033",
+      "sentence": "Mi jefa ___ muy atenta: siempre se acuerda de nuestros cumpleaños.",
+      "hint": "ser/estar",
+      "answers": [
+        "es"
+      ],
+      "explanation": "ser atento: amable, considerado",
+      "verb": "ser atento"
+    },
+    {
+      "id": "ser-estar-034",
+      "sentence": "El profesor nos pidió que ___ atentos, porque iba a explicar algo que entraba en el examen.",
+      "hint": "ser/estar",
+      "answers": [
+        "estuviéramos"
+      ],
+      "explanation": "estar atento: prestar atención; pidió que con imperfecto de subjuntivo",
+      "verb": "estar atento"
+    },
+    {
+      "id": "ser-estar-035",
+      "sentence": "Lo que pasó ___ que el cantante perdió el tren y el concierto empezó con una hora de retraso.",
+      "hint": "ser/estar",
+      "answers": [
+        "fue",
+        "es"
+      ],
+      "explanation": "lo que pasó fue que: siempre con ser",
+      "verb": "lo que pasa es que"
+    },
+    {
+      "id": "ser-estar-036",
+      "sentence": "Es necesario que todos los alumnos ___ en el aula a las ocho y media en punto.",
+      "hint": "ser/estar",
+      "answers": [
+        "estén"
+      ],
+      "explanation": "es necesario que con subjuntivo; lugar: estar",
+      "verb": "es necesario que"
+    },
+    {
+      "id": "ser-estar-037",
+      "sentence": "Espero que tu madre ya ___ mejor; dale recuerdos de mi parte.",
+      "hint": "ser/estar",
+      "answers": [
+        "esté"
+      ],
+      "explanation": "espero que con subjuntivo; estado de salud: estar",
+      "verb": "esperar que"
+    },
+    {
+      "id": "ser-estar-038",
+      "sentence": "Está claro que la película ___ basada en hechos reales: el director lo ha contado en varias entrevistas.",
+      "hint": "ser/estar",
+      "answers": [
+        "está"
+      ],
+      "explanation": "está claro que con indicativo; estar basado en",
+      "verb": "está claro que"
+    },
+    {
+      "id": "ser-estar-039",
+      "sentence": "Cuando ___ mayor, quiero ser fotógrafa como mi tía.",
+      "hint": "ser/estar",
+      "answers": [
+        "sea"
+      ],
+      "explanation": "cuando con futuro: subjuntivo; ser mayor",
+      "verb": "cuando (futuro)"
+    },
+    {
+      "id": "ser-estar-040",
+      "sentence": "No es verdad que la profesora ___ enfadada contigo; simplemente es muy seria.",
+      "hint": "ser/estar",
+      "answers": [
+        "esté"
+      ],
+      "explanation": "no es verdad que con subjuntivo; estar enfadado",
+      "verb": "no es verdad que"
+    },
+    {
+      "id": "ser-estar-041",
+      "sentence": "Ojalá la biblioteca ___ abierta también los domingos; así podría estudiar allí.",
+      "hint": "ser/estar",
+      "answers": [
+        "estuviera"
+      ],
+      "explanation": "deseo poco probable: ojalá con imperfecto de subjuntivo",
+      "verb": "ojalá"
+    },
+    {
+      "id": "ser-estar-042",
+      "sentence": "Te mando el enlace por si ___ interesada en las prácticas, Lucía.",
+      "hint": "ser/estar",
+      "answers": [
+        "estás"
+      ],
+      "explanation": "por si con indicativo; estar interesado en",
+      "verb": "por si"
+    },
+    {
+      "id": "ser-estar-043",
+      "sentence": "Por muy famoso que ___, el actor sigue viviendo en el mismo piso de siempre.",
+      "hint": "ser/estar",
+      "answers": [
+        "sea"
+      ],
+      "explanation": "por muy… que con subjuntivo; ser famoso",
+      "verb": "por muy… que"
+    },
+    {
+      "id": "ser-estar-044",
+      "sentence": "Me alegro de que ___ de acuerdo con el nuevo horario, chicos.",
+      "hint": "ser/estar",
+      "answers": [
+        "estéis"
+      ],
+      "explanation": "alegrarse de que con subjuntivo; estar de acuerdo",
+      "verb": "estar de acuerdo"
+    },
+    {
+      "id": "ser-estar-045",
+      "sentence": "Si ___ una persona más organizada, no perderías siempre las llaves.",
+      "hint": "ser/estar",
+      "answers": [
+        "fueras"
+      ],
+      "explanation": "si con imperfecto de subjuntivo; ser con sustantivo",
+      "verb": "si (condición irreal)"
+    }
+  ],
+  "translations": [
+    {
+      "id": "ser-estar-t001",
+      "en": "That's thirty euros in total, sir.",
+      "answers": [
+        "son treinta euros en total, señor",
+        "en total son treinta euros, señor",
+        "son 30 euros en total, señor",
+        "en total son 30 euros, señor"
+      ],
+      "words": [
+        "son"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "ser (precio total)"
+    },
+    {
+      "id": "ser-estar-t002",
+      "en": "It's already late and the children are asleep.",
+      "answers": [
+        "ya es tarde y los niños están dormidos",
+        "ya es tarde y los niños están durmiendo",
+        "ya es tarde y los niños duermen",
+        "ya es tarde y los niños ya están dormidos"
+      ],
+      "words": [
+        "es tarde"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "es tarde · estar dormido"
+    },
+    {
+      "id": "ser-estar-t003",
+      "en": "The concert is in the main square, not in the park.",
+      "answers": [
+        "el concierto es en la plaza mayor, no en el parque"
+      ],
+      "words": [
+        "es"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "main square",
+          "es": "la plaza mayor"
+        }
+      ],
+      "focus": "ser (lugar de un evento)"
+    },
+    {
+      "id": "ser-estar-t004",
+      "en": "Today is Monday, so the museum is closed.",
+      "answers": [
+        "hoy es lunes, así que el museo está cerrado",
+        "hoy es lunes, por eso el museo está cerrado",
+        "hoy es lunes, por lo que el museo está cerrado",
+        "hoy estamos a lunes, así que el museo está cerrado",
+        "hoy estamos a lunes, por eso el museo está cerrado",
+        "hoy estamos a lunes, por lo que el museo está cerrado"
+      ],
+      "words": [
+        "está cerrado"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "es lunes · estar cerrado"
+    },
+    {
+      "id": "ser-estar-t005",
+      "en": "These apples are green, but they are already ripe.",
+      "answers": [
+        "estas manzanas son verdes, pero ya están maduras"
+      ],
+      "words": [
+        "son verdes",
+        "están maduras"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "ripe",
+          "es": "maduro"
+        }
+      ],
+      "focus": "ser verde (color) · estar maduro"
+    },
+    {
+      "id": "ser-estar-t006",
+      "en": "Carlos is very bored because the film is very boring.",
+      "answers": [
+        "carlos está muy aburrido porque la película es muy aburrida"
+      ],
+      "words": [
+        "está muy aburrido",
+        "es muy aburrida"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "estar aburrido · ser aburrido"
+    },
+    {
+      "id": "ser-estar-t007",
+      "en": "Lucía is very clever: she passed all her exams in June.",
+      "answers": [
+        "lucía es muy lista: aprobó todos los exámenes en junio",
+        "lucía es muy lista: aprobó todos sus exámenes en junio",
+        "lucía es muy inteligente: aprobó todos los exámenes en junio",
+        "lucía es muy inteligente: aprobó todos sus exámenes en junio"
+      ],
+      "words": [
+        "es muy lista",
+        "es muy inteligente"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "ser listo · aprobar"
+    },
+    {
+      "id": "ser-estar-t008",
+      "en": "Ana and her sister aren't ready yet, and the taxi is already downstairs.",
+      "answers": [
+        "ana y su hermana todavía no están listas y el taxi ya está abajo",
+        "ana y su hermana aún no están listas y el taxi ya está abajo",
+        "ana y su hermana no están listas todavía y el taxi ya está abajo",
+        "ana y su hermana no están listas aún y el taxi ya está abajo"
+      ],
+      "words": [
+        "están listas"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "estar listo (fem. pl.) · estar (lugar)"
+    },
+    {
+      "id": "ser-estar-t009",
+      "en": "The cake is very tasty, but it's quite expensive.",
+      "answers": [
+        "la tarta está muy rica, pero es bastante cara",
+        "el pastel está muy rico, pero es bastante caro",
+        "la tarta está muy buena, pero es bastante cara",
+        "el pastel está muy bueno, pero es bastante caro"
+      ],
+      "words": [
+        "está muy rica",
+        "está muy rico",
+        "está muy buena",
+        "está muy bueno"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "tasty",
+          "es": "rico"
+        }
+      ],
+      "focus": "estar rico · ser caro"
+    },
+    {
+      "id": "ser-estar-t010",
+      "en": "My grandfather was a teacher, but now he's retired.",
+      "answers": [
+        "mi abuelo era profesor, pero ahora está jubilado",
+        "mi abuelo fue profesor, pero ahora está jubilado",
+        "mi abuelo era maestro, pero ahora está jubilado",
+        "mi abuelo fue maestro, pero ahora está jubilado"
+      ],
+      "words": [
+        "está jubilado"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "retired",
+          "es": "jubilado"
+        }
+      ],
+      "focus": "ser (profesión) · estar jubilado"
+    },
+    {
+      "id": "ser-estar-t011",
+      "en": "The exhibition was opened by the king in 2015.",
+      "answers": [
+        "la exposición fue inaugurada por el rey en 2015",
+        "en 2015 la exposición fue inaugurada por el rey"
+      ],
+      "words": [
+        "fue inaugurada"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "opened",
+          "es": "inaugurar"
+        }
+      ],
+      "focus": "ser con un participio (pasiva) · concordancia"
+    },
+    {
+      "id": "ser-estar-t012",
+      "en": "The painting was bought by a Japanese collector.",
+      "answers": [
+        "el cuadro fue comprado por un coleccionista japonés",
+        "la pintura fue comprada por un coleccionista japonés"
+      ],
+      "words": [
+        "fue comprado",
+        "fue comprada"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "collector",
+          "es": "el coleccionista"
+        }
+      ],
+      "focus": "ser con un participio (pasiva con agente)"
+    },
+    {
+      "id": "ser-estar-t013",
+      "en": "When I arrived, the shop was already closed.",
+      "answers": [
+        "cuando llegué, la tienda ya estaba cerrada",
+        "la tienda ya estaba cerrada cuando llegué"
+      ],
+      "words": [
+        "estaba cerrada"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "estar con un participio (resultado)"
+    },
+    {
+      "id": "ser-estar-t014",
+      "en": "The text is badly written and full of mistakes.",
+      "answers": [
+        "el texto está mal escrito y lleno de errores",
+        "el texto está mal escrito y está lleno de errores",
+        "el texto está mal escrito y lleno de faltas",
+        "el texto está mal escrito y está lleno de faltas"
+      ],
+      "words": [
+        "está mal escrito"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "estar con un participio · estar lleno de"
+    },
+    {
+      "id": "ser-estar-t015",
+      "en": "The interview was published by a national newspaper.",
+      "answers": [
+        "la entrevista fue publicada por un periódico nacional",
+        "la entrevista fue publicada por un diario nacional"
+      ],
+      "words": [
+        "fue publicada"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "ser con un participio (pasiva con agente)"
+    },
+    {
+      "id": "ser-estar-t016",
+      "en": "Elena is on sick leave, so I'm replacing her this week.",
+      "answers": [
+        "elena está de baja, así que la estoy sustituyendo esta semana",
+        "elena está de baja, así que estoy sustituyéndola esta semana",
+        "elena está de baja, así que la sustituyo esta semana",
+        "elena está de baja, por eso la estoy sustituyendo esta semana",
+        "elena está de baja, por eso estoy sustituyéndola esta semana",
+        "elena está de baja, por eso la sustituyo esta semana"
+      ],
+      "words": [
+        "está de baja"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "sick leave",
+          "es": "la baja"
+        },
+        {
+          "word": "replacing",
+          "es": "sustituir"
+        }
+      ],
+      "focus": "estar de baja · pronombre la"
+    },
+    {
+      "id": "ser-estar-t017",
+      "en": "We're about to leave; the film starts at eight.",
+      "answers": [
+        "estamos a punto de salir; la película empieza a las ocho",
+        "estamos a punto de irnos; la película empieza a las ocho",
+        "estamos a punto de marcharnos; la película empieza a las ocho"
+      ],
+      "words": [
+        "estamos a punto de"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "estar a punto de"
+    },
+    {
+      "id": "ser-estar-t018",
+      "en": "I'm not in the mood for jokes today.",
+      "answers": [
+        "hoy no estoy para bromas",
+        "no estoy para bromas hoy",
+        "hoy no estoy de humor para bromas",
+        "no estoy de humor para bromas hoy"
+      ],
+      "words": [
+        "no estoy"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "no estar para algo"
+    },
+    {
+      "id": "ser-estar-t019",
+      "en": "The party was at Marta's house, and everyone was very happy.",
+      "answers": [
+        "la fiesta fue en casa de marta y todos estaban muy contentos",
+        "la fiesta fue en casa de marta y todo el mundo estaba muy contento",
+        "la fiesta fue en casa de marta y todos estaban muy felices",
+        "la fiesta era en casa de marta y todos estaban muy contentos",
+        "la fiesta era en casa de marta y todo el mundo estaba muy contento",
+        "la fiesta era en casa de marta y todos estaban muy felices"
+      ],
+      "words": [
+        "fue",
+        "era"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "ser (lugar de un evento) · estar contento"
+    },
+    {
+      "id": "ser-estar-t020",
+      "en": "The concert was cancelled because the singer was ill.",
+      "answers": [
+        "el concierto fue cancelado porque el cantante estaba enfermo",
+        "el concierto fue cancelado porque el cantante estaba malo",
+        "el concierto se canceló porque el cantante estaba enfermo",
+        "el concierto se canceló porque el cantante estaba malo",
+        "cancelaron el concierto porque el cantante estaba enfermo",
+        "cancelaron el concierto porque el cantante estaba malo"
+      ],
+      "words": [
+        "estaba enfermo",
+        "estaba malo"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "ser cancelado · estar enfermo / malo"
+    },
+    {
+      "id": "ser-estar-t021",
+      "en": "Marta got angry yesterday and she's still angry.",
+      "answers": [
+        "marta se enfadó ayer y todavía está enfadada",
+        "marta se enfadó ayer y aún está enfadada",
+        "marta se enfadó ayer y sigue enfadada"
+      ],
+      "words": [
+        "está enfadada",
+        "sigue enfadada"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "enfadarse → estar enfadado"
+    },
+    {
+      "id": "ser-estar-t022",
+      "en": "Although she became famous very young, she is still very humble.",
+      "answers": [
+        "aunque se hizo famosa muy joven, sigue siendo muy humilde",
+        "aunque se hizo famosa muy joven, todavía es muy humilde",
+        "aunque se hizo famosa siendo muy joven, sigue siendo muy humilde"
+      ],
+      "words": [
+        "sigue siendo",
+        "es muy humilde"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "humble",
+          "es": "humilde"
+        }
+      ],
+      "focus": "hacerse famoso → ser · seguir siendo"
+    },
+    {
+      "id": "ser-estar-t023",
+      "en": "My son is in Berlin; he's doing an internship at a newspaper.",
+      "answers": [
+        "mi hijo está en berlín; está haciendo unas prácticas en un periódico",
+        "mi hijo está en berlín; está haciendo prácticas en un periódico",
+        "mi hijo está en berlín; hace unas prácticas en un periódico",
+        "mi hijo está en berlín; hace prácticas en un periódico"
+      ],
+      "words": [
+        "está en berlín"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "internship",
+          "es": "las prácticas"
+        }
+      ],
+      "focus": "estar (lugar) · estar con un gerundio"
+    },
+    {
+      "id": "ser-estar-t024",
+      "en": "The play premiered last year and was a great success.",
+      "answers": [
+        "la obra se estrenó el año pasado y fue un gran éxito",
+        "la obra se estrenó el año pasado y fue todo un éxito"
+      ],
+      "words": [
+        "fue un gran éxito",
+        "fue todo un éxito"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "play",
+          "es": "la obra"
+        },
+        {
+          "word": "premiered",
+          "es": "estrenarse"
+        }
+      ],
+      "focus": "ser con sustantivo · estrenarse"
+    },
+    {
+      "id": "ser-estar-t025",
+      "en": "Pedro's parents are very proud of him because he has got a grant.",
+      "answers": [
+        "los padres de pedro están muy orgullosos de él porque ha conseguido una beca",
+        "los padres de pedro están muy orgullosos de él porque ha obtenido una beca",
+        "los padres de pedro están muy orgullosos de él porque le han dado una beca",
+        "los padres de pedro están muy orgullosos de él porque ha ganado una beca",
+        "los padres de pedro están muy orgullosos de él porque le han concedido una beca"
+      ],
+      "words": [
+        "están muy orgullosos"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "grant",
+          "es": "la beca"
+        }
+      ],
+      "focus": "estar orgulloso de"
+    },
+    {
+      "id": "ser-estar-t026",
+      "en": "I don't think the exam will be difficult.",
+      "answers": [
+        "no creo que el examen sea difícil",
+        "no creo que el examen vaya a ser difícil"
+      ],
+      "words": [
+        "sea",
+        "vaya a ser"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "no creo que con subjuntivo"
+    },
+    {
+      "id": "ser-estar-t027",
+      "en": "I hope Pablo is better; he's been ill all week.",
+      "answers": [
+        "espero que pablo esté mejor; ha estado malo toda la semana",
+        "espero que pablo esté mejor; ha estado enfermo toda la semana",
+        "espero que pablo esté mejor; lleva toda la semana malo",
+        "espero que pablo esté mejor; lleva toda la semana enfermo",
+        "espero que pablo esté mejor; lleva malo toda la semana",
+        "espero que pablo esté mejor; lleva enfermo toda la semana"
+      ],
+      "words": [
+        "esté mejor"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "esperar que con subjuntivo · estar malo"
+    },
+    {
+      "id": "ser-estar-t028",
+      "en": "It's clear that the director is not happy with the result.",
+      "answers": [
+        "está claro que el director no está contento con el resultado",
+        "está claro que el director no está satisfecho con el resultado"
+      ],
+      "words": [
+        "no está contento",
+        "no está satisfecho"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "está claro que con indicativo · estar contento"
+    },
+    {
+      "id": "ser-estar-t029",
+      "en": "It's not clear that the grant covers the accommodation.",
+      "answers": [
+        "no está claro que la beca cubra el alojamiento"
+      ],
+      "words": [
+        "no está claro"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "grant",
+          "es": "la beca"
+        },
+        {
+          "word": "covers",
+          "es": "cubrir"
+        },
+        {
+          "word": "accommodation",
+          "es": "el alojamiento"
+        }
+      ],
+      "focus": "no está claro que con subjuntivo"
+    },
+    {
+      "id": "ser-estar-t030",
+      "en": "It is obvious that the author is very interested in politics.",
+      "answers": [
+        "es evidente que el autor está muy interesado en la política",
+        "es evidente que el autor está muy interesado por la política",
+        "es obvio que el autor está muy interesado en la política",
+        "es obvio que el autor está muy interesado por la política",
+        "es evidente que el autor está muy interesado en política",
+        "es obvio que el autor está muy interesado en política"
+      ],
+      "words": [
+        "está muy interesado"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "es evidente que con indicativo · estar interesado en"
+    },
+    {
+      "id": "ser-estar-t031",
+      "en": "It's essential that the documents are ready before Friday.",
+      "answers": [
+        "es imprescindible que los documentos estén listos antes del viernes",
+        "es fundamental que los documentos estén listos antes del viernes"
+      ],
+      "words": [
+        "estén listos"
+      ],
+      "label": "ser o estar",
+      "hints": [
+        {
+          "word": "essential",
+          "es": "imprescindible"
+        }
+      ],
+      "focus": "es imprescindible que con subjuntivo · estar listo"
+    },
+    {
+      "id": "ser-estar-t032",
+      "en": "The good thing is that the course is free.",
+      "answers": [
+        "lo bueno es que el curso es gratis",
+        "lo bueno es que el curso es gratuito"
+      ],
+      "words": [
+        "lo bueno es que"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "lo bueno es que"
+    },
+    {
+      "id": "ser-estar-t033",
+      "en": "I wish Javier were here today.",
+      "answers": [
+        "ojalá javier estuviera aquí hoy",
+        "ojalá estuviera javier aquí hoy",
+        "ojalá hoy javier estuviera aquí",
+        "ojalá javier estuviera hoy aquí"
+      ],
+      "words": [
+        "estuviera"
+      ],
+      "label": "ser o estar",
+      "forms": [
+        "estuviera"
+      ],
+      "hints": [],
+      "focus": "ojalá con imperfecto de subjuntivo"
+    },
+    {
+      "id": "ser-estar-t034",
+      "en": "If the weather were better, we would be at the beach.",
+      "answers": [
+        "si hiciera mejor tiempo, estaríamos en la playa",
+        "si el tiempo fuera mejor, estaríamos en la playa"
+      ],
+      "words": [
+        "estaríamos"
+      ],
+      "label": "ser o estar",
+      "forms": [
+        "fuera",
+        "hiciera"
+      ],
+      "hints": [],
+      "focus": "si con imperfecto de subjuntivo · estar (lugar)"
+    },
+    {
+      "id": "ser-estar-t035",
+      "en": "The problem is that we aren't sure that the restaurant is open.",
+      "answers": [
+        "el problema es que no estamos seguros de que el restaurante esté abierto",
+        "el problema es que no estamos seguras de que el restaurante esté abierto",
+        "el problema es que no estamos seguros de si el restaurante está abierto",
+        "el problema es que no estamos seguras de si el restaurante está abierto"
+      ],
+      "words": [
+        "esté abierto",
+        "está abierto"
+      ],
+      "label": "ser o estar",
+      "hints": [],
+      "focus": "no estar seguro de que con subjuntivo · estar abierto"
+    }
+  ],
+  "video": {
+    "src": "video/ser-estar.mp4",
+    "captions": "video/ser-estar.vtt",
+    "poster": "video/ser-estar-poster.png"
+  }
+}

@@ -1,0 +1,1444 @@
+{
+  "id": "pronombres-2",
+  "title": "Pronombres: combinaciones, posición y duplicación",
+  "description": "Dos pronombres juntos (se lo, me la), su posición con infinitivo, gerundio e imperativo, y la duplicación del objeto.",
+  "keyLabel": "los pronombres",
+  "gapHelp": "Escribe el pronombre o los pronombres (por ejemplo, «se lo»). Si hay un verbo entre paréntesis, escríbelo con sus pronombres en el lugar correcto (por ejemplo, «dámelo» o «se lo digas»).",
+  "rules": [
+    {
+      "title": "Dos pronombres juntos",
+      "items": [
+        {
+          "rule": "**indirecto antes que directo**: me lo, te la, nos los, os las",
+          "examples": [
+            "¿Tu portátil? **Te lo** devuelvo mañana."
+          ]
+        },
+        {
+          "rule": "**le** y **les** se convierten en **se** delante de lo, la, los, las. Nunca «le lo» ni «les las».",
+          "examples": [
+            "Mi madre quería ver las fotos y **se las** mandé."
+          ]
+        },
+        {
+          "rule": "**se** no dice si es él, ella, usted o ellos; si hace falta, se añade **a él**, **a ella**, **a ellos**",
+          "examples": [
+            "**Se lo** expliqué **a ellos**, no a su hijo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "¿Delante o detrás del verbo?",
+      "items": [
+        {
+          "rule": "**delante** del verbo conjugado y del imperativo negativo",
+          "examples": [
+            "**Se lo** di ayer.",
+            "No **se lo** digas a nadie."
+          ]
+        },
+        {
+          "rule": "**detrás y unidos** al infinitivo, al gerundio y al imperativo afirmativo",
+          "examples": [
+            "**Dámelo**, por favor.",
+            "Estoy **explicándoselo**."
+          ]
+        },
+        {
+          "rule": "con **ir a**, **tener que**, **poder** o **estar** con gerundio: delante del verbo conjugado o unidos al infinitivo o al gerundio, pero los dos pronombres siempre juntos",
+          "examples": [
+            "**Te lo** voy a mandar. Voy a **mandártelo**.",
+            "**Lo** tengo que devolver. Tengo que **devolverlo**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "La tilde con pronombres",
+      "intro": "Al añadir pronombres, la sílaba fuerte del verbo no cambia; por eso muchas formas necesitan tilde.",
+      "items": [
+        {
+          "rule": "imperativo y gerundio con pronombres: **dámelo**, **explícaselo**, **pruébatela**, **arreglándolo**",
+          "examples": [
+            "Si no tienes su número, **pídeselo** a mi madre."
+          ]
+        },
+        {
+          "rule": "infinitivo: sin tilde con un pronombre, con tilde con dos: **devolverlo**, **devolvérmelo**",
+          "examples": [
+            "Mañana tengo que **devolvérselo**."
+          ]
+        },
+        {
+          "rule": "imperativo de nosotros: la **-s** final desaparece delante de **se** y de **nos**: **mandémoselo**",
+          "examples": [
+            "Papá no tiene la dirección: **mandémosela** ahora."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Duplicar el objeto indirecto",
+      "items": [
+        {
+          "rule": "el objeto indirecto con **a** casi siempre se repite con **le** o **les**",
+          "examples": [
+            "**Le** devolví el taladro **a mi vecino**.",
+            "**A mis padres les** encanta la aplicación."
+          ]
+        },
+        {
+          "rule": "**a mí**, **a ti**, **a él**: para dar énfasis o contrastar; el pronombre átono no desaparece",
+          "examples": [
+            "**A mí** no **me** han cobrado el envío, pero **a mi hermano** sí."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Objeto directo delante del verbo",
+      "items": [
+        {
+          "rule": "si el objeto directo va **delante del verbo**, se repite con **lo, la, los, las**",
+          "examples": [
+            "**Las facturas las** pago yo.",
+            "**El portátil lo** compramos en rebajas."
+          ]
+        },
+        {
+          "rule": "**todo** como objeto directo también se repite con **lo**",
+          "examples": [
+            "Ya **lo** sé **todo**.",
+            "Ya **lo** hemos pagado **todo**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pronombres con se",
+      "items": [
+        {
+          "rule": "**se accidental**: se, la persona afectada y el verbo, que concuerda con la cosa",
+          "examples": [
+            "**Se me** ha roto la pantalla.",
+            "A Pablo **se le** olvidaron los auriculares."
+          ]
+        },
+        {
+          "rule": "**se impersonal o pasiva**: no hay objeto indirecto, así que no es el se de se lo",
+          "examples": [
+            "Aquí **se** reparan móviles.",
+            "¿Su móvil? **Se lo** reparamos hoy."
+          ]
+        },
+        {
+          "rule": "**reflexivo con objeto directo**: con el cuerpo y la ropa, sin posesivo",
+          "examples": [
+            "El pelo **me lo** he cortado yo misma.",
+            "Tiene un reloj nuevo, pero no quiere **ponérselo**."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pronombres-2-001",
+      "sentence": "¿Me dejas tu portátil un momento? — Claro, ahora mismo ___ doy.",
+      "answers": [
+        "te lo"
+      ],
+      "explanation": "indirecto (te) antes que directo (lo)",
+      "verb": "dar algo a alguien: te lo"
+    },
+    {
+      "id": "pronombres-2-002",
+      "sentence": "Mi hermana no sabía la contraseña del wifi, así que ___ di yo.",
+      "answers": [
+        "se la"
+      ],
+      "explanation": "le + la → se la; nunca «le la»",
+      "verb": "dar algo a alguien: se la"
+    },
+    {
+      "id": "pronombres-2-003",
+      "sentence": "Ayer ___ devolví el taladro a mi vecino del quinto.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "a mi vecino: el objeto indirecto se duplica con le",
+      "verb": "duplicación del OI"
+    },
+    {
+      "id": "pronombres-2-004",
+      "sentence": "La factura de la luz ___ pago yo, y la del agua la paga mi compañera de piso.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "objeto directo delante del verbo: se repite con la",
+      "verb": "OD antepuesto"
+    },
+    {
+      "id": "pronombres-2-005",
+      "sentence": "¿Has enseñado a tus padres las fotos del piso nuevo? — Sí, ___ enseñé el domingo.",
+      "answers": [
+        "se las"
+      ],
+      "explanation": "les + las (las fotos) → se las",
+      "verb": "enseñar algo a alguien: se las"
+    },
+    {
+      "id": "pronombres-2-006",
+      "sentence": "Esta mañana se ___ ha olvidado el cargador en casa, así que voy a estar todo el día sin batería.",
+      "answers": [
+        "me"
+      ],
+      "explanation": "se accidental: se me ha olvidado (a mí)",
+      "verb": "se accidental"
+    },
+    {
+      "id": "pronombres-2-007",
+      "sentence": "¿Ya ___ has contado a tus padres lo de la mudanza?",
+      "answers": [
+        "les"
+      ],
+      "explanation": "a tus padres: objeto indirecto plural duplicado con les",
+      "verb": "duplicación del OI"
+    },
+    {
+      "id": "pronombres-2-008",
+      "sentence": "En el cartel de la tienda pone: «Aquí ___ reparan móviles y tabletas».",
+      "answers": [
+        "se"
+      ],
+      "explanation": "se pasiva: el verbo concuerda con móviles y tabletas",
+      "verb": "se impersonal/pasiva"
+    },
+    {
+      "id": "pronombres-2-009",
+      "sentence": "Si no tienes el número del técnico, mi madre lo tiene: ___.",
+      "hint": "pedir, tú",
+      "answers": [
+        "pídeselo"
+      ],
+      "explanation": "imperativo afirmativo: pronombres detrás y tilde",
+      "verb": "imperativo con se lo"
+    },
+    {
+      "id": "pronombres-2-010",
+      "sentence": "¿Quién te ha cortado el pelo? — Nadie: ___ he cortado yo misma.",
+      "answers": [
+        "me lo"
+      ],
+      "explanation": "cortarse el pelo: reflexivo (me) y directo (lo)",
+      "verb": "reflexivo con OD"
+    },
+    {
+      "id": "pronombres-2-011",
+      "sentence": "El portátil ___ compramos en rebajas, pero la impresora nos costó el precio normal.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "objeto directo delante del verbo: se repite con lo",
+      "verb": "OD antepuesto"
+    },
+    {
+      "id": "pronombres-2-012",
+      "sentence": "Juan, el contrato del seguro no lo tengo aquí, pero ___ mando esta tarde por correo.",
+      "answers": [
+        "te lo"
+      ],
+      "explanation": "te (a Juan) antes de lo (el contrato)",
+      "verb": "mandar algo a alguien: te lo"
+    },
+    {
+      "id": "pronombres-2-013",
+      "sentence": "Te dejo mi cargador para que ___ con tu móvil; a ver si así carga.",
+      "hint": "probar, tú",
+      "answers": [
+        "lo pruebes"
+      ],
+      "explanation": "para que con subjuntivo; pronombre delante del verbo conjugado",
+      "verb": "para que con pronombre"
+    },
+    {
+      "id": "pronombres-2-014",
+      "sentence": "A los vecinos de arriba se ___ estropeó la lavadora y se nos inundó el baño.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "se accidental: a los vecinos se les estropeó",
+      "verb": "se accidental"
+    },
+    {
+      "id": "pronombres-2-015",
+      "sentence": "¿Me puede dar un presupuesto por escrito? — Claro, señora, ahora mismo ___ doy.",
+      "answers": [
+        "se lo"
+      ],
+      "explanation": "le (a usted) + lo (el presupuesto) → se lo",
+      "verb": "dar algo a alguien: se lo"
+    },
+    {
+      "id": "pronombres-2-016",
+      "sentence": "No hace falta que me cuentes lo de la avería: Marta ya me ___ ha contado todo.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "todo como objeto directo: se dobla con lo",
+      "verb": "lo … todo"
+    },
+    {
+      "id": "pronombres-2-017",
+      "sentence": "Lucía, esa chaqueta te va a quedar genial: ___, que el probador está libre.",
+      "hint": "probarse, tú",
+      "answers": [
+        "pruébatela"
+      ],
+      "explanation": "probarse algo; imperativo afirmativo: pronombres detrás y tilde",
+      "verb": "reflexivo con OD"
+    },
+    {
+      "id": "pronombres-2-018",
+      "sentence": "No tengo la tableta aquí: ___ he dejado a mi hijo para sus clases online.",
+      "answers": [
+        "se la"
+      ],
+      "explanation": "le (a mi hijo) + la (la tableta) → se la",
+      "verb": "dejar algo a alguien: se la"
+    },
+    {
+      "id": "pronombres-2-019",
+      "sentence": "La fiesta de Irene es una sorpresa: si la ves, no ___.",
+      "hint": "decir, tú",
+      "answers": [
+        "se lo digas"
+      ],
+      "explanation": "imperativo negativo: pronombres delante del verbo",
+      "verb": "imperativo negativo con se lo"
+    },
+    {
+      "id": "pronombres-2-020",
+      "sentence": "¿Las facturas del piso? Ya ___ he mandado al casero por correo electrónico.",
+      "answers": [
+        "se las"
+      ],
+      "explanation": "le (al casero) + las (las facturas) → se las",
+      "verb": "mandar algo a alguien: se las"
+    },
+    {
+      "id": "pronombres-2-021",
+      "sentence": "Ese archivo no se abre en mi ordenador. ¿___ otra vez en PDF?",
+      "hint": "pasar, tú",
+      "answers": [
+        "me lo pasas"
+      ],
+      "explanation": "pasar algo a alguien: me lo, delante del verbo conjugado",
+      "verb": "pasar algo a alguien: me lo"
+    },
+    {
+      "id": "pronombres-2-022",
+      "sentence": "A mí no me han cobrado los gastos de envío, pero a mi hermano sí ___ han cobrado.",
+      "answers": [
+        "se los"
+      ],
+      "explanation": "le (a mi hermano) + los (los gastos) → se los",
+      "verb": "cobrar algo a alguien: se los"
+    },
+    {
+      "id": "pronombres-2-023",
+      "sentence": "A mis padres les cuesta entender la aplicación del banco, así que estoy ___ paso a paso.",
+      "hint": "explicar",
+      "answers": [
+        "explicándosela"
+      ],
+      "explanation": "gerundio: pronombres detrás y tilde; les + la → se la",
+      "verb": "estar con gerundio y se la"
+    },
+    {
+      "id": "pronombres-2-024",
+      "sentence": "Las llaves del buzón ___ tiene la portera; si las necesitas, pídeselas a ella.",
+      "answers": [
+        "las"
+      ],
+      "explanation": "objeto directo delante del verbo: se repite con las",
+      "verb": "OD antepuesto"
+    },
+    {
+      "id": "pronombres-2-025",
+      "sentence": "He reclamado al banco la comisión de mantenimiento. — Pues cuando ___ devuelvan, avísame.",
+      "answers": [
+        "te la"
+      ],
+      "explanation": "cuando con subjuntivo; te antes de la (la comisión)",
+      "verb": "devolver algo a alguien: te la"
+    },
+    {
+      "id": "pronombres-2-026",
+      "sentence": "Me prestaste el taladro hace un mes y todavía no he podido ___; ¿te viene bien el sábado?",
+      "hint": "devolver",
+      "answers": [
+        "devolvértelo",
+        "devolverlo"
+      ],
+      "explanation": "infinitivo con dos pronombres: detrás y con tilde",
+      "verb": "poder con infinitivo"
+    },
+    {
+      "id": "pronombres-2-027",
+      "sentence": "¿Quieres que te ayude con la mudanza? — Gracias, pero ya ___ tengo todo en cajas.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "todo como objeto directo: se dobla con lo",
+      "verb": "lo … todo"
+    },
+    {
+      "id": "pronombres-2-028",
+      "sentence": "A mi novio le encantaron los auriculares que vimos en la tienda; ___ voy a regalar por su cumpleaños.",
+      "answers": [
+        "se los"
+      ],
+      "explanation": "le (a mi novio) + los (los auriculares) → se los",
+      "verb": "ir a con se los"
+    },
+    {
+      "id": "pronombres-2-029",
+      "sentence": "¿Le has dado ya el número de cuenta al casero? — No, voy a ___ esta tarde.",
+      "hint": "dar",
+      "answers": [
+        "dárselo"
+      ],
+      "explanation": "infinitivo: pronombres detrás; con dos, tilde",
+      "verb": "ir a con se lo"
+    },
+    {
+      "id": "pronombres-2-030",
+      "sentence": "Mi casero no quiere transferencias: el alquiler quiere que ___ demos en mano el día uno.",
+      "answers": [
+        "se lo"
+      ],
+      "explanation": "el alquiler delante; le + lo → se lo, con subjuntivo",
+      "verb": "dar algo a alguien: se lo"
+    },
+    {
+      "id": "pronombres-2-031",
+      "sentence": "Como no entiendo las condiciones del seguro, quiero que el agente ___ explique punto por punto.",
+      "answers": [
+        "me las"
+      ],
+      "explanation": "querer que con subjuntivo; me antes de las (las condiciones)",
+      "verb": "explicar algo a alguien: me las"
+    },
+    {
+      "id": "pronombres-2-032",
+      "sentence": "El móvil todavía está en garantía, pero en la tienda dicen que la pantalla ___ rompí yo.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "objeto directo delante del verbo: se repite con la",
+      "verb": "OD antepuesto"
+    },
+    {
+      "id": "pronombres-2-033",
+      "sentence": "Cuando me mude, te dejo la lavadora vieja si la quieres. — ¿De verdad? ¿___ vas a regalar?",
+      "answers": [
+        "me la"
+      ],
+      "explanation": "me antes de la (la lavadora), delante de ir a",
+      "verb": "ir a con me la"
+    },
+    {
+      "id": "pronombres-2-034",
+      "sentence": "Nos han cortado la luz porque a mi compañero de piso se ___ olvidó pagar la factura.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "se accidental: a mi compañero se le olvidó",
+      "verb": "se accidental"
+    },
+    {
+      "id": "pronombres-2-035",
+      "sentence": "Si el repartidor le trae el paquete dañado, no lo acepte y ___.",
+      "hint": "devolver, usted",
+      "answers": [
+        "devuélvaselo",
+        "devuélvalo"
+      ],
+      "explanation": "imperativo afirmativo de usted: pronombres detrás y tilde",
+      "verb": "imperativo con se lo"
+    },
+    {
+      "id": "pronombres-2-036",
+      "sentence": "¿Ya ha elegido Sara el vestido? — Creo que sí; está ___ otra vez en el probador.",
+      "hint": "probarse",
+      "answers": [
+        "probándoselo"
+      ],
+      "explanation": "gerundio: pronombres detrás y tilde; probarse algo",
+      "verb": "estar con gerundio, reflexivo con OD"
+    },
+    {
+      "id": "pronombres-2-037",
+      "sentence": "¿Sabe tu hermano que el banco le ha bloqueado la tarjeta? — Sí, ___ estoy diciendo ahora mismo por WhatsApp.",
+      "answers": [
+        "se lo"
+      ],
+      "explanation": "le + lo → se lo, delante de estar con gerundio",
+      "verb": "estar con gerundio y se lo"
+    },
+    {
+      "id": "pronombres-2-038",
+      "sentence": "Mamá no tiene la dirección del piso nuevo: ___ ahora, que si no, se nos olvida.",
+      "hint": "mandar, nosotros",
+      "answers": [
+        "mandémosela"
+      ],
+      "explanation": "imperativo de nosotros: mandemos + se + la, sin -s",
+      "verb": "imperativo de nosotros con se la"
+    },
+    {
+      "id": "pronombres-2-039",
+      "sentence": "Si me hubieras dicho que necesitabas mi cargador, ___ habría dejado sin problema.",
+      "answers": [
+        "te lo"
+      ],
+      "explanation": "te antes de lo (el cargador), delante de habría",
+      "verb": "dejar algo a alguien: te lo"
+    },
+    {
+      "id": "pronombres-2-040",
+      "sentence": "Señora, sin el tique el dinero no ___ podemos devolver; solo podemos darle un vale.",
+      "answers": [
+        "se lo"
+      ],
+      "explanation": "el dinero delante; le (usted) + lo → se lo",
+      "verb": "poder con se lo antepuesto"
+    },
+    {
+      "id": "pronombres-2-041",
+      "sentence": "Mi abuelo tiene un reloj inteligente nuevo, pero no quiere ___ porque dice que no entiende los botones.",
+      "hint": "ponerse",
+      "answers": [
+        "ponérselo"
+      ],
+      "explanation": "ponerse algo: infinitivo con dos pronombres, con tilde",
+      "verb": "reflexivo con OD"
+    },
+    {
+      "id": "pronombres-2-042",
+      "sentence": "Mi compañera de piso cogió mi secador sin ___ y ahora no lo encuentro.",
+      "hint": "pedir",
+      "answers": [
+        "pedírmelo",
+        "pedirlo"
+      ],
+      "explanation": "sin con infinitivo: pronombres detrás y tilde",
+      "verb": "sin con infinitivo"
+    },
+    {
+      "id": "pronombres-2-043",
+      "sentence": "Si alguien le pide el PIN de la tarjeta por teléfono, no ___ nunca: el banco jamás lo pide.",
+      "hint": "dar, usted",
+      "answers": [
+        "se lo dé"
+      ],
+      "explanation": "imperativo negativo de usted: se lo delante del verbo",
+      "verb": "imperativo negativo con se lo"
+    },
+    {
+      "id": "pronombres-2-044",
+      "sentence": "Las fotos de la boda las tienes tú, ¿verdad? ___ cuando puedas, que queremos verlas.",
+      "hint": "mandar, tú",
+      "answers": [
+        "mándanoslas"
+      ],
+      "explanation": "imperativo afirmativo: nos antes de las, detrás y con tilde",
+      "verb": "imperativo con nos las"
+    },
+    {
+      "id": "pronombres-2-045",
+      "sentence": "Cuando dejamos el piso, le pedimos al casero que nos devolviera la fianza, pero tardó tres meses en ___.",
+      "hint": "devolver",
+      "answers": [
+        "devolvérnosla",
+        "devolverla"
+      ],
+      "explanation": "tardar en con infinitivo: nos antes de la, con tilde",
+      "verb": "tardar en con infinitivo"
+    }
+  ],
+  "translations": [
+    {
+      "id": "pronombres-2-t001",
+      "en": "Carlos wanted my old laptop, so I gave it to him.",
+      "answers": [
+        "carlos quería mi portátil viejo, así que se lo di",
+        "carlos quería mi viejo portátil, así que se lo di",
+        "carlos quería mi portátil viejo, así que se lo regalé",
+        "carlos quería mi viejo portátil, así que se lo regalé",
+        "carlos quería mi antiguo portátil, así que se lo di",
+        "carlos quería mi antiguo portátil, así que se lo regalé"
+      ],
+      "words": [
+        "se lo di",
+        "se lo regalé"
+      ],
+      "hints": [
+        {
+          "word": "laptop",
+          "es": "el portátil"
+        },
+        {
+          "word": "so",
+          "es": "así que"
+        }
+      ],
+      "focus": "le + lo → se lo (nunca «le lo»)"
+    },
+    {
+      "id": "pronombres-2-t002",
+      "en": "I need the charger: give it to me, please.",
+      "answers": [
+        "necesito el cargador, dámelo, por favor",
+        "necesito el cargador, por favor, dámelo"
+      ],
+      "words": [
+        "dámelo"
+      ],
+      "hints": [
+        {
+          "word": "charger",
+          "es": "el cargador"
+        },
+        {
+          "word": "give",
+          "es": "dar (tú)"
+        }
+      ],
+      "focus": "imperativo afirmativo: dámelo, con tilde"
+    },
+    {
+      "id": "pronombres-2-t003",
+      "en": "The party is a surprise for Marta: don't tell her!",
+      "answers": [
+        "la fiesta es una sorpresa para marta, no se lo digas"
+      ],
+      "words": [
+        "se lo digas"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir (tú)"
+        }
+      ],
+      "focus": "imperativo negativo: no se lo digas"
+    },
+    {
+      "id": "pronombres-2-t004",
+      "en": "Ana needs the rental contract; I'm going to send it to her tomorrow.",
+      "answers": [
+        "ana necesita el contrato de alquiler, se lo voy a mandar mañana",
+        "ana necesita el contrato de alquiler, voy a mandárselo mañana",
+        "ana necesita el contrato de alquiler, mañana se lo voy a mandar",
+        "ana necesita el contrato de alquiler, mañana voy a mandárselo"
+      ],
+      "words": [
+        "se lo voy a mandar",
+        "voy a mandárselo"
+      ],
+      "hints": [
+        {
+          "word": "rental contract",
+          "es": "el contrato de alquiler"
+        },
+        {
+          "word": "send",
+          "es": "mandar"
+        }
+      ],
+      "focus": "ir a: se lo voy a mandar / voy a mandárselo"
+    },
+    {
+      "id": "pronombres-2-t005",
+      "en": "The technician asked me for the password and I gave it to him.",
+      "answers": [
+        "el técnico me pidió la contraseña y se la di",
+        "el técnico me pidió la contraseña y yo se la di",
+        "el técnico me ha pedido la contraseña y se la he dado",
+        "el técnico me ha pedido la contraseña y yo se la he dado"
+      ],
+      "words": [
+        "se la di",
+        "se la he dado"
+      ],
+      "hints": [
+        {
+          "word": "technician",
+          "es": "el técnico"
+        },
+        {
+          "word": "password",
+          "es": "la contraseña"
+        }
+      ],
+      "focus": "le + la (la contraseña) → se la"
+    },
+    {
+      "id": "pronombres-2-t006",
+      "en": "My parents love the new banking app.",
+      "answers": [
+        "a mis padres les encanta la nueva aplicación del banco",
+        "a mis padres les encanta la aplicación nueva del banco"
+      ],
+      "words": [
+        "les encanta"
+      ],
+      "hints": [
+        {
+          "word": "love",
+          "es": "encantar"
+        },
+        {
+          "word": "banking app",
+          "es": "la aplicación del banco"
+        }
+      ],
+      "focus": "a mis padres les encanta: OI duplicado"
+    },
+    {
+      "id": "pronombres-2-t007",
+      "en": "That jacket? I bought it in the sales.",
+      "answers": [
+        "esa chaqueta la compré en rebajas",
+        "esa chaqueta la he comprado en rebajas",
+        "esa chaqueta la compré en las rebajas",
+        "esa chaqueta la he comprado en las rebajas"
+      ],
+      "words": [
+        "la compré",
+        "la he comprado"
+      ],
+      "hints": [
+        {
+          "word": "jacket",
+          "es": "la chaqueta"
+        },
+        {
+          "word": "in the sales",
+          "es": "en rebajas"
+        }
+      ],
+      "focus": "OD delante del verbo: esa chaqueta la compré"
+    },
+    {
+      "id": "pronombres-2-t008",
+      "en": "The washing machine broke down on us last week.",
+      "answers": [
+        "se nos estropeó la lavadora la semana pasada",
+        "la semana pasada se nos estropeó la lavadora",
+        "se nos rompió la lavadora la semana pasada",
+        "la semana pasada se nos rompió la lavadora"
+      ],
+      "words": [
+        "se nos estropeó",
+        "se nos rompió"
+      ],
+      "hints": [
+        {
+          "word": "washing machine",
+          "es": "la lavadora"
+        },
+        {
+          "word": "broke down",
+          "es": "estropearse"
+        }
+      ],
+      "focus": "se accidental: se nos estropeó"
+    },
+    {
+      "id": "pronombres-2-t009",
+      "en": "I don't understand the insurance contract; I want Elena to explain it to me.",
+      "answers": [
+        "no entiendo el contrato del seguro, quiero que elena me lo explique",
+        "no entiendo el contrato del seguro, quiero que me lo explique elena"
+      ],
+      "words": [
+        "me lo explique"
+      ],
+      "hints": [
+        {
+          "word": "insurance contract",
+          "es": "el contrato del seguro"
+        }
+      ],
+      "focus": "querer que con subjuntivo: me lo explique"
+    },
+    {
+      "id": "pronombres-2-t010",
+      "en": "I lent Hugo my drill and he still hasn't given it back to me.",
+      "answers": [
+        "le presté mi taladro a hugo y todavía no me lo ha devuelto",
+        "le presté a hugo mi taladro y todavía no me lo ha devuelto",
+        "le he prestado mi taladro a hugo y todavía no me lo ha devuelto",
+        "le he prestado a hugo mi taladro y todavía no me lo ha devuelto"
+      ],
+      "words": [
+        "me lo ha devuelto"
+      ],
+      "hints": [
+        {
+          "word": "drill",
+          "es": "el taladro"
+        },
+        {
+          "word": "still",
+          "es": "todavía"
+        },
+        {
+          "word": "given it back",
+          "es": "devolver"
+        }
+      ],
+      "focus": "le presté (OI duplicado) · me lo ha devuelto"
+    },
+    {
+      "id": "pronombres-2-t011",
+      "en": "Lucía dropped her phone in the pool.",
+      "answers": [
+        "a lucía se le cayó el móvil a la piscina",
+        "a lucía se le cayó el móvil en la piscina"
+      ],
+      "words": [
+        "se le cayó"
+      ],
+      "hints": [
+        {
+          "word": "dropped",
+          "es": "caer"
+        },
+        {
+          "word": "pool",
+          "es": "la piscina"
+        }
+      ],
+      "focus": "se accidental: a Lucía se le cayó (sin posesivo)"
+    },
+    {
+      "id": "pronombres-2-t012",
+      "en": "Grandma hasn't understood it: explain it to her again, please.",
+      "answers": [
+        "la abuela no lo ha entendido, explícaselo otra vez, por favor",
+        "la abuela no lo ha entendido, explícaselo de nuevo, por favor",
+        "la abuela no lo ha entendido, por favor, explícaselo otra vez",
+        "la abuela no lo ha entendido, por favor, explícaselo de nuevo"
+      ],
+      "words": [
+        "explícaselo"
+      ],
+      "hints": [
+        {
+          "word": "Grandma",
+          "es": "la abuela"
+        },
+        {
+          "word": "explain",
+          "es": "explicar (tú)"
+        }
+      ],
+      "focus": "imperativo afirmativo: explícaselo, con tilde"
+    },
+    {
+      "id": "pronombres-2-t013",
+      "en": "The documents? Don't send them to me by post; bring them to me tomorrow.",
+      "answers": [
+        "los documentos no me los mandes por correo, tráemelos mañana",
+        "los documentos no me los mandes por correo, mañana tráemelos"
+      ],
+      "words": [
+        "me los mandes",
+        "tráemelos"
+      ],
+      "hints": [
+        {
+          "word": "documents",
+          "es": "los documentos"
+        },
+        {
+          "word": "send",
+          "es": "mandar (tú)"
+        },
+        {
+          "word": "by post",
+          "es": "por correo"
+        },
+        {
+          "word": "bring",
+          "es": "traer (tú)"
+        }
+      ],
+      "focus": "imperativo negativo: no me los mandes · afirmativo: tráemelos"
+    },
+    {
+      "id": "pronombres-2-t014",
+      "en": "My children want to know how the app works; I'm explaining it to them now.",
+      "answers": [
+        "mis hijos quieren saber cómo funciona la aplicación, se lo estoy explicando ahora",
+        "mis hijos quieren saber cómo funciona la aplicación, estoy explicándoselo ahora",
+        "mis hijos quieren saber cómo funciona la aplicación, ahora se lo estoy explicando",
+        "mis hijos quieren saber cómo funciona la aplicación, ahora estoy explicándoselo"
+      ],
+      "words": [
+        "se lo estoy explicando",
+        "estoy explicándoselo"
+      ],
+      "hints": [
+        {
+          "word": "app",
+          "es": "la aplicación"
+        }
+      ],
+      "focus": "estar con gerundio: se lo estoy explicando / estoy explicándoselo"
+    },
+    {
+      "id": "pronombres-2-t015",
+      "en": "The photos of the flat? I've already sent them to the landlord.",
+      "answers": [
+        "las fotos del piso ya se las he mandado al casero",
+        "las fotos del piso se las he mandado ya al casero",
+        "las fotos del piso ya se las mandé al casero"
+      ],
+      "words": [
+        "se las he mandado",
+        "se las mandé"
+      ],
+      "hints": [
+        {
+          "word": "sent",
+          "es": "mandar"
+        },
+        {
+          "word": "landlord",
+          "es": "el casero"
+        }
+      ],
+      "focus": "OD delante (las fotos) · les + las → se las"
+    },
+    {
+      "id": "pronombres-2-t016",
+      "en": "I didn't give the documents to Lucía; I gave them to her parents.",
+      "answers": [
+        "no le di los documentos a lucía, se los di a sus padres",
+        "no le di a lucía los documentos, se los di a sus padres",
+        "no le he dado los documentos a lucía, se los he dado a sus padres",
+        "no le he dado a lucía los documentos, se los he dado a sus padres"
+      ],
+      "words": [
+        "se los di",
+        "se los he dado"
+      ],
+      "hints": [
+        {
+          "word": "documents",
+          "es": "los documentos"
+        }
+      ],
+      "focus": "se los di a sus padres: «a ellos» aclara el se"
+    },
+    {
+      "id": "pronombres-2-t017",
+      "en": "I'm lending Clara my coat so that she can try it on.",
+      "answers": [
+        "le dejo mi abrigo a clara para que se lo pruebe",
+        "le dejo a clara mi abrigo para que se lo pruebe",
+        "le dejo mi abrigo a clara para que se lo pueda probar",
+        "le dejo a clara mi abrigo para que se lo pueda probar",
+        "le dejo mi abrigo a clara para que pueda probárselo",
+        "le dejo a clara mi abrigo para que pueda probárselo"
+      ],
+      "words": [
+        "se lo pruebe",
+        "se lo pueda probar",
+        "pueda probárselo"
+      ],
+      "hints": [
+        {
+          "word": "lending",
+          "es": "dejar"
+        },
+        {
+          "word": "coat",
+          "es": "el abrigo"
+        },
+        {
+          "word": "try it on",
+          "es": "probarse"
+        }
+      ],
+      "focus": "para que con subjuntivo · probarse algo: se lo"
+    },
+    {
+      "id": "pronombres-2-t018",
+      "en": "Tell Marta to call me when they fix her phone.",
+      "answers": [
+        "dile a marta que me llame cuando le arreglen el móvil",
+        "dile a marta que, cuando le arreglen el móvil, me llame",
+        "dile a marta que me llame cuando le hayan arreglado el móvil"
+      ],
+      "words": [
+        "le arreglen",
+        "le hayan arreglado"
+      ],
+      "hints": [
+        {
+          "word": "Tell",
+          "es": "decir (tú)"
+        },
+        {
+          "word": "fix",
+          "es": "arreglar"
+        }
+      ],
+      "focus": "dile a Marta (OI duplicado) · cuando le arreglen: subjuntivo, sin posesivo"
+    },
+    {
+      "id": "pronombres-2-t019",
+      "en": "Here's your charger; thanks for lending it to me.",
+      "answers": [
+        "aquí tienes tu cargador, gracias por prestármelo"
+      ],
+      "words": [
+        "prestármelo"
+      ],
+      "hints": [
+        {
+          "word": "Here's",
+          "es": "aquí tienes"
+        },
+        {
+          "word": "charger",
+          "es": "el cargador"
+        },
+        {
+          "word": "lending",
+          "es": "prestar"
+        }
+      ],
+      "focus": "por con infinitivo: prestármelo, con tilde"
+    },
+    {
+      "id": "pronombres-2-t020",
+      "en": "Jorge took my headphones without asking me for them.",
+      "answers": [
+        "jorge se llevó mis auriculares sin pedírmelos",
+        "jorge se ha llevado mis auriculares sin pedírmelos"
+      ],
+      "words": [
+        "pedírmelos"
+      ],
+      "hints": [
+        {
+          "word": "took",
+          "es": "llevarse"
+        },
+        {
+          "word": "headphones",
+          "es": "los auriculares"
+        },
+        {
+          "word": "asking",
+          "es": "pedir"
+        }
+      ],
+      "focus": "sin con infinitivo: pedírmelos, con tilde"
+    },
+    {
+      "id": "pronombres-2-t021",
+      "en": "I liked the dress, but when I tried it on, it was too big for me.",
+      "answers": [
+        "me gustó el vestido, pero cuando me lo probé, me quedaba demasiado grande",
+        "me gustó el vestido, pero cuando me lo probé, me quedó demasiado grande",
+        "me gustaba el vestido, pero cuando me lo probé, me quedaba demasiado grande",
+        "me gustaba el vestido, pero cuando me lo probé, me quedó demasiado grande"
+      ],
+      "words": [
+        "me lo probé"
+      ],
+      "hints": [
+        {
+          "word": "tried it on",
+          "es": "probarse"
+        },
+        {
+          "word": "was too big",
+          "es": "quedar demasiado grande"
+        }
+      ],
+      "focus": "probarse algo: me lo probé"
+    },
+    {
+      "id": "pronombres-2-t022",
+      "en": "Mum needs the new address: let's send it to her now.",
+      "answers": [
+        "mamá necesita la nueva dirección, mandémosela ahora",
+        "mamá necesita la dirección nueva, mandémosela ahora",
+        "mamá necesita la nueva dirección, vamos a mandársela ahora",
+        "mamá necesita la dirección nueva, vamos a mandársela ahora"
+      ],
+      "words": [
+        "mandémosela",
+        "vamos a mandársela"
+      ],
+      "hints": [
+        {
+          "word": "Mum",
+          "es": "mamá"
+        },
+        {
+          "word": "address",
+          "es": "la dirección"
+        },
+        {
+          "word": "send",
+          "es": "mandar"
+        }
+      ],
+      "focus": "imperativo de nosotros: mandémosela (sin -s)"
+    },
+    {
+      "id": "pronombres-2-t023",
+      "en": "If the delivery man brings you a damaged parcel, give it back to him.",
+      "answers": [
+        "si el repartidor le trae un paquete dañado, devuélvaselo"
+      ],
+      "words": [
+        "devuélvaselo"
+      ],
+      "hints": [
+        {
+          "word": "you",
+          "es": "usted"
+        },
+        {
+          "word": "delivery man",
+          "es": "el repartidor"
+        },
+        {
+          "word": "parcel",
+          "es": "el paquete"
+        },
+        {
+          "word": "damaged",
+          "es": "dañado"
+        },
+        {
+          "word": "give it back",
+          "es": "devolver"
+        }
+      ],
+      "focus": "imperativo de usted: devuélvaselo, con tilde"
+    },
+    {
+      "id": "pronombres-2-t024",
+      "en": "The shop gave my sister a refund, but not me.",
+      "answers": [
+        "la tienda le devolvió el dinero a mi hermana, pero a mí no",
+        "la tienda le devolvió a mi hermana el dinero, pero a mí no",
+        "la tienda le ha devuelto el dinero a mi hermana, pero a mí no",
+        "la tienda le ha devuelto a mi hermana el dinero, pero a mí no"
+      ],
+      "words": [
+        "le devolvió",
+        "le ha devuelto"
+      ],
+      "hints": [
+        {
+          "word": "gave",
+          "es": "devolver"
+        },
+        {
+          "word": "refund",
+          "es": "el dinero"
+        }
+      ],
+      "focus": "OI duplicado (le … a mi hermana) · contraste: a mí no"
+    },
+    {
+      "id": "pronombres-2-t025",
+      "en": "If the salesman had explained it to me properly, I wouldn't have taken out that insurance.",
+      "answers": [
+        "si el vendedor me lo hubiera explicado bien, no habría contratado ese seguro",
+        "si el vendedor me lo hubiera explicado bien, no hubiera contratado ese seguro"
+      ],
+      "words": [
+        "me lo hubiera explicado"
+      ],
+      "forms": [
+        "hubiera"
+      ],
+      "hints": [
+        {
+          "word": "salesman",
+          "es": "el vendedor"
+        },
+        {
+          "word": "properly",
+          "es": "bien"
+        },
+        {
+          "word": "taken out",
+          "es": "contratar"
+        },
+        {
+          "word": "insurance",
+          "es": "el seguro"
+        }
+      ],
+      "focus": "si con pluscuamperfecto de subjuntivo: me lo hubiera explicado"
+    },
+    {
+      "id": "pronombres-2-t026",
+      "en": "Send me the address before my battery runs out.",
+      "answers": [
+        "mándame la dirección antes de que se me acabe la batería"
+      ],
+      "words": [
+        "se me acabe"
+      ],
+      "hints": [
+        {
+          "word": "Send",
+          "es": "mandar (tú)"
+        },
+        {
+          "word": "address",
+          "es": "la dirección"
+        },
+        {
+          "word": "runs out",
+          "es": "acabarse"
+        }
+      ],
+      "focus": "antes de que con subjuntivo · se accidental: se me acabe"
+    },
+    {
+      "id": "pronombres-2-t027",
+      "en": "If Pablo asks you for the password, don't give it to him.",
+      "answers": [
+        "si pablo te pide la contraseña, no se la des"
+      ],
+      "words": [
+        "se la des"
+      ],
+      "hints": [
+        {
+          "word": "you",
+          "es": "tú"
+        },
+        {
+          "word": "password",
+          "es": "la contraseña"
+        }
+      ],
+      "focus": "imperativo negativo: no se la des"
+    },
+    {
+      "id": "pronombres-2-t028",
+      "en": "The deposit? The landlord gave it back to us last week.",
+      "answers": [
+        "la fianza nos la devolvió el casero la semana pasada",
+        "la fianza el casero nos la devolvió la semana pasada",
+        "la fianza nos la devolvió la semana pasada el casero"
+      ],
+      "words": [
+        "nos la devolvió"
+      ],
+      "hints": [
+        {
+          "word": "deposit",
+          "es": "la fianza"
+        },
+        {
+          "word": "landlord",
+          "es": "el casero"
+        },
+        {
+          "word": "gave it back",
+          "es": "devolver"
+        }
+      ],
+      "focus": "OD delante (la fianza) · nos antes de la"
+    },
+    {
+      "id": "pronombres-2-t029",
+      "en": "We've already paid for everything: the deposit and the first month.",
+      "answers": [
+        "ya lo hemos pagado todo, la fianza y el primer mes",
+        "ya hemos pagado todo, la fianza y el primer mes",
+        "ya lo pagamos todo, la fianza y el primer mes"
+      ],
+      "words": [
+        "lo hemos pagado todo",
+        "hemos pagado todo",
+        "lo pagamos todo"
+      ],
+      "hints": [
+        {
+          "word": "deposit",
+          "es": "la fianza"
+        }
+      ],
+      "focus": "todo como objeto directo: lo hemos pagado todo"
+    },
+    {
+      "id": "pronombres-2-t030",
+      "en": "My phone is still under warranty; however, they don't want to change it for me.",
+      "answers": [
+        "mi móvil todavía está en garantía, sin embargo, no me lo quieren cambiar",
+        "mi móvil todavía está en garantía, sin embargo, no quieren cambiármelo",
+        "mi móvil aún está en garantía, sin embargo, no me lo quieren cambiar",
+        "mi móvil aún está en garantía, sin embargo, no quieren cambiármelo"
+      ],
+      "words": [
+        "me lo quieren cambiar",
+        "quieren cambiármelo"
+      ],
+      "hints": [
+        {
+          "word": "under warranty",
+          "es": "en garantía"
+        },
+        {
+          "word": "however",
+          "es": "sin embargo"
+        }
+      ],
+      "focus": "querer con infinitivo: no me lo quieren cambiar / no quieren cambiármelo"
+    },
+    {
+      "id": "pronombres-2-t031",
+      "en": "The neighbours don't mind that we have a dog.",
+      "answers": [
+        "a los vecinos no les importa que tengamos un perro",
+        "a los vecinos no les importa que tengamos perro"
+      ],
+      "words": [
+        "no les importa"
+      ],
+      "hints": [
+        {
+          "word": "mind",
+          "es": "importar"
+        }
+      ],
+      "focus": "a los vecinos no les importa · importar que con subjuntivo"
+    },
+    {
+      "id": "pronombres-2-t032",
+      "en": "These trousers are too small for me; I have to return them before Friday.",
+      "answers": [
+        "estos pantalones me quedan pequeños, tengo que devolverlos antes del viernes",
+        "estos pantalones me quedan pequeños, los tengo que devolver antes del viernes"
+      ],
+      "words": [
+        "tengo que devolverlos",
+        "los tengo que devolver"
+      ],
+      "hints": [
+        {
+          "word": "trousers",
+          "es": "los pantalones"
+        },
+        {
+          "word": "are too small",
+          "es": "quedar pequeño"
+        },
+        {
+          "word": "return",
+          "es": "devolver"
+        }
+      ],
+      "focus": "tener que: los tengo que devolver / tengo que devolverlos"
+    },
+    {
+      "id": "pronombres-2-t033",
+      "en": "Marcos has your tablet: when he gives it back to you, let me know.",
+      "answers": [
+        "marcos tiene tu tableta, cuando te la devuelva, avísame",
+        "marcos tiene tu tableta, avísame cuando te la devuelva"
+      ],
+      "words": [
+        "te la devuelva"
+      ],
+      "hints": [
+        {
+          "word": "your",
+          "es": "tu (tú)"
+        },
+        {
+          "word": "tablet",
+          "es": "la tableta"
+        },
+        {
+          "word": "gives it back",
+          "es": "devolver"
+        },
+        {
+          "word": "let me know",
+          "es": "avisar (tú)"
+        }
+      ],
+      "focus": "cuando con subjuntivo: te la devuelva"
+    },
+    {
+      "id": "pronombres-2-t034",
+      "en": "Paula's laptop broke on her right before the exam.",
+      "answers": [
+        "a paula se le rompió el portátil justo antes del examen",
+        "a paula se le estropeó el portátil justo antes del examen"
+      ],
+      "words": [
+        "se le rompió",
+        "se le estropeó"
+      ],
+      "hints": [
+        {
+          "word": "laptop",
+          "es": "el portátil"
+        },
+        {
+          "word": "right before",
+          "es": "justo antes de"
+        }
+      ],
+      "focus": "se accidental: a Paula se le rompió"
+    },
+    {
+      "id": "pronombres-2-t035",
+      "en": "I like the new flat, but my boyfriend doesn't.",
+      "answers": [
+        "a mí me gusta el piso nuevo, pero a mi novio no",
+        "a mí me gusta el nuevo piso, pero a mi novio no",
+        "me gusta el piso nuevo, pero a mi novio no",
+        "me gusta el nuevo piso, pero a mi novio no"
+      ],
+      "words": [
+        "me gusta"
+      ],
+      "hints": [
+        {
+          "word": "flat",
+          "es": "el piso"
+        }
+      ],
+      "focus": "contraste: a mí me gusta · a mi novio no"
+    }
+  ],
+  "video": {
+    "src": "video/pronombres-2.mp4",
+    "captions": "video/pronombres-2.vtt",
+    "poster": "video/pronombres-2-poster.png"
+  }
+}

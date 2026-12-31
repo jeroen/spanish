@@ -1,8 +1,8 @@
 "use strict";
-// Each course is a folder (preposiciones/, subjuntivo/, pronominales/) whose index.html sets window.COURSE: its folder name,
+// Each course is a folder (preposiciones/, subjuntivo/, pronominales/, repaso/) whose index.html sets window.COURSE: its folder name,
 // title, intro HTML and localStorage prefix. Paths to data/, audio/ and video/ are relative to that page.
 const C = window.COURSE;
-const COURSES = [["preposiciones", "Preposiciones"], ["subjuntivo", "Subjuntivo"], ["pronominales", "Pronominales"]];
+const COURSES = [["preposiciones", "Preposiciones"], ["subjuntivo", "Subjuntivo"], ["pronominales", "Pronominales"], ["repaso", "Repaso B2"]];
 const app = document.getElementById("app");
 const cache = {};
 
@@ -71,6 +71,14 @@ function checkTr(value, x) {
     const words = deaccent(v).split(" ");
     const hasKey = x.key.some(k => words.some(w => w.startsWith(deaccent(k))));
     return { status: "bad", msg: hasKey ? "✗ El verbo parece correcto; revisa el resto" : "✗ Revisa el verbo" };
+  }
+  // `words` (repaso): words or phrases a correct answer contains (the pronoun, ser/estar, the connector…);
+  // `label` (or the topic's `keyLabel`) names them in the message.
+  if (x.words && x.words.length) {
+    const padded = " " + deaccent(v) + " ";
+    const has = x.words.some(p => padded.includes(" " + deaccent(norm(p)) + " "));
+    const label = x.label || (C.topic && C.topic.keyLabel) || "la palabra clave";
+    return { status: "bad", msg: has ? `✗ ${label[0].toUpperCase() + label.slice(1)}: bien; revisa el resto` : `✗ Revisa ${label}` };
   }
   // `prep` (preposiciones) or `forms` (subjuntivo) lists the key words a correct answer contains.
   const keys = x.prep || (x.forms && withSe(x.forms));
@@ -155,6 +163,7 @@ async function renderHome() {
 
 async function renderCategory(id, mode) {
   const c = await getJSON(`data/${encodeURIComponent(id)}.json`);
+  C.topic = c;
   const voices = await getJSON(`audio/${encodeURIComponent(id)}/index.json`).catch(() => ({}));
   const audioSrc = x => `audio/${encodeURIComponent(c.id)}/${encodeURIComponent(x.id)}.mp3`;
   document.title = c.title + " · " + C.short;

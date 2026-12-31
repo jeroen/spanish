@@ -1,0 +1,1452 @@
+{
+  "id": "conectores",
+  "title": "Conectores del discurso",
+  "description": "Conectores de contraste, causa, consecuencia, condición y tiempo, y los que ordenan el discurso, con el modo que piden.",
+  "keyLabel": "el conector",
+  "gapHelp": "Escribe el conector (pista: su significado en inglés) o el verbo en el modo que pide el conector (pista: el infinitivo).",
+  "rules": [
+    {
+      "title": "Contraste: sin embargo, en cambio, mientras que",
+      "items": [
+        {
+          "rule": "**sin embargo** y **no obstante** pueden empezar una frase nueva, después de un punto; **aun así** significa «a pesar de eso»",
+          "examples": [
+            "La empresa gana mucho. **Sin embargo**, no sube los sueldos.",
+            "Estaba cansada; **aun así**, fue a votar."
+          ]
+        },
+        {
+          "rule": "**en cambio** y **mientras que** comparan dos personas o cosas distintas",
+          "examples": [
+            "Yo ahorro; mi hermano, **en cambio**, lo gasta todo.",
+            "Madrid es cara, **mientras que** Jaén es barata."
+          ]
+        },
+        {
+          "rule": "**por mucho que** y **por más que**: subjuntivo para lo posible, indicativo para un hecho real",
+          "examples": [
+            "**Por mucho que protestes**, no lo cambiarán.",
+            "**Por más que ahorramos**, no llegamos a fin de mes."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pero, sino y sino que",
+      "intro": "Después de una negación, sino corrige y sustituye la primera idea. Pero solo añade una limitación.",
+      "items": [
+        {
+          "rule": "**sino** delante de un nombre, un adjetivo o un complemento; también **no solo… sino también**",
+          "examples": [
+            "No es caro, **sino** carísimo.",
+            "Afecta no solo a los jóvenes, **sino también** a los mayores."
+          ]
+        },
+        {
+          "rule": "**sino que** delante de un verbo conjugado",
+          "examples": [
+            "No dimitió, **sino que** pidió perdón."
+          ]
+        },
+        {
+          "rule": "**pero**: las dos ideas son verdad",
+          "examples": [
+            "Es caro, **pero** merece la pena."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Causa y consecuencia",
+      "items": [
+        {
+          "rule": "**como** va al principio de la frase; **ya que**, **puesto que** y **dado que** pueden ir delante o detrás. Todos llevan indicativo",
+          "examples": [
+            "**Como** no tenía dinero, no salí.",
+            "No salí, **ya que** no tenía dinero."
+          ]
+        },
+        {
+          "rule": "**debido a**, **gracias a** y **por culpa de** van con un nombre, no con un verbo conjugado",
+          "examples": [
+            "**Gracias a** la beca, estudió fuera.",
+            "Cerró **por culpa de** la crisis."
+          ]
+        },
+        {
+          "rule": "**por eso**, **por lo tanto** y **así pues** pueden empezar una frase nueva; **así que** y **de modo que** unen dos partes de la misma frase",
+          "examples": [
+            "Subieron los precios. **Por lo tanto**, consumimos menos.",
+            "No tenía trabajo, **así que** volvió a casa de sus padres."
+          ]
+        },
+        {
+          "rule": "**de ahí que** siempre con subjuntivo",
+          "examples": [
+            "Ha bajado el paro; **de ahí que** el Gobierno **esté** contento."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Condición: con subjuntivo",
+      "items": [
+        {
+          "rule": "**con tal de que**, **a no ser que**, **a menos que** y **en caso de que** llevan siempre subjuntivo",
+          "examples": [
+            "Firmo **con tal de que** me **suban** el sueldo.",
+            "Habrá huelga **a no ser que** **lleguen** a un acuerdo."
+          ]
+        },
+        {
+          "rule": "**siempre que** y **mientras**: con subjuntivo, una condición; con indicativo, una costumbre o algo simultáneo",
+          "examples": [
+            "Te ayudo **siempre que** me lo **pidas**.",
+            "Me ayuda **siempre que** se lo **pido**."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tiempo: en cuanto, a medida que, una vez que",
+      "items": [
+        {
+          "rule": "acción **futura** → subjuntivo; acción **pasada** o habitual → indicativo",
+          "examples": [
+            "**En cuanto cobre**, te pago.",
+            "**En cuanto cobré**, te pagué."
+          ]
+        },
+        {
+          "rule": "**nada más** con infinitivo: justo después de",
+          "examples": [
+            "**Nada más llegar**, me llamó."
+          ]
+        },
+        {
+          "rule": "**desde que** con indicativo: el comienzo de algo que dura",
+          "examples": [
+            "**Desde que** perdió el trabajo, vive con sus padres."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ordenar y matizar lo que decimos",
+      "items": [
+        {
+          "rule": "añadir: **además** es neutro; **encima** suena a queja; **incluso** presenta lo más sorprendente",
+          "examples": [
+            "Es caro y, **encima**, está lejos.",
+            "**Incluso** la oposición votó a favor."
+          ]
+        },
+        {
+          "rule": "reformular: **es decir**; en la conversación, **o sea**",
+          "examples": [
+            "Es autónoma, **es decir**, no tiene jefe."
+          ]
+        },
+        {
+          "rule": "**de hecho** confirma lo anterior; **en realidad** corrige lo que parece",
+          "examples": [
+            "Está muy bien pagado; **de hecho**, gana más que yo.",
+            "Parece serio, pero **en realidad** es muy divertido."
+          ]
+        },
+        {
+          "rule": "**al fin y al cabo**, **de todos modos**, **por cierto**, **en resumen**, **por un lado… por otro**",
+          "examples": [
+            "No te quejes: **al fin y al cabo**, tienes trabajo.",
+            "**Por cierto**, ¿has votado?"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "conectores-001",
+      "sentence": "La manifestación contra los recortes no fue el sábado, ___ el domingo por la mañana.",
+      "hint": "but",
+      "answers": [
+        "sino"
+      ],
+      "explanation": "tras una negación, sino corrige la información",
+      "verb": "pero / sino"
+    },
+    {
+      "id": "conectores-002",
+      "sentence": "El Gobierno prometió bajar los impuestos. ___, este año los ha subido.",
+      "hint": "however",
+      "answers": [
+        "sin embargo",
+        "no obstante"
+      ],
+      "explanation": "contraste; puede empezar una frase nueva",
+      "verb": "sin embargo"
+    },
+    {
+      "id": "conectores-003",
+      "sentence": "___ las ayudas del Gobierno, muchos jóvenes han podido pagar la entrada de su primer piso.",
+      "hint": "thanks to",
+      "answers": [
+        "gracias a"
+      ],
+      "explanation": "causa positiva; va con un nombre",
+      "verb": "gracias a"
+    },
+    {
+      "id": "conectores-004",
+      "sentence": "En cuanto ___ la paga extra, pagaré la deuda de la tarjeta.",
+      "hint": "cobrar, yo",
+      "answers": [
+        "cobre"
+      ],
+      "explanation": "en cuanto con acción futura: subjuntivo",
+      "verb": "en cuanto (futuro)"
+    },
+    {
+      "id": "conectores-005",
+      "sentence": "Mi hermano se gasta el sueldo en cuanto lo cobra; mi hermana, ___, ahorra una parte cada mes.",
+      "hint": "in contrast",
+      "answers": [
+        "en cambio",
+        "por el contrario"
+      ],
+      "explanation": "compara dos personas distintas",
+      "verb": "en cambio"
+    },
+    {
+      "id": "conectores-006",
+      "sentence": "El nuevo puesto está mejor pagado; ___, la oficina está a diez minutos de casa.",
+      "hint": "besides",
+      "answers": [
+        "además",
+        "encima",
+        "aparte"
+      ],
+      "explanation": "añade otra ventaja",
+      "verb": "además"
+    },
+    {
+      "id": "conectores-007",
+      "sentence": "___ el ayuntamiento no ha arreglado la calefacción del colegio, los niños llevan una semana en clase con el abrigo puesto.",
+      "hint": "since",
+      "answers": [
+        "como",
+        "ya que",
+        "puesto que",
+        "dado que"
+      ],
+      "explanation": "causa al principio de la frase, con indicativo",
+      "verb": "como (causa)"
+    },
+    {
+      "id": "conectores-008",
+      "sentence": "El sindicato desconvocará la huelga con tal de que la empresa ___ los sueldos un tres por ciento.",
+      "hint": "subir",
+      "answers": [
+        "suba"
+      ],
+      "explanation": "con tal de que: siempre subjuntivo",
+      "verb": "con tal de que"
+    },
+    {
+      "id": "conectores-009",
+      "sentence": "___ bajar los impuestos, el Gobierno debería invertir más en vivienda pública.",
+      "hint": "instead of",
+      "answers": [
+        "en vez de",
+        "en lugar de"
+      ],
+      "explanation": "sustitución; va con infinitivo",
+      "verb": "en vez de"
+    },
+    {
+      "id": "conectores-010",
+      "sentence": "La gasolina ha subido un diez por ciento en un año, ___ el precio del pan se ha mantenido estable.",
+      "hint": "whereas",
+      "answers": [
+        "mientras que",
+        "mientras"
+      ],
+      "explanation": "contraste entre dos cosas distintas",
+      "verb": "mientras que"
+    },
+    {
+      "id": "conectores-011",
+      "sentence": "El paro ha bajado por tercer mes consecutivo; de ahí que el Gobierno ___ tan satisfecho.",
+      "hint": "estar",
+      "answers": [
+        "esté"
+      ],
+      "explanation": "de ahí que: siempre subjuntivo",
+      "verb": "de ahí que"
+    },
+    {
+      "id": "conectores-012",
+      "sentence": "El precio del aceite de oliva ha subido muchísimo ___ la sequía.",
+      "hint": "due to",
+      "answers": [
+        "debido a",
+        "a causa de",
+        "por",
+        "por culpa de"
+      ],
+      "explanation": "causa; va con un nombre",
+      "verb": "debido a"
+    },
+    {
+      "id": "conectores-013",
+      "sentence": "Con la crisis, ___ las grandes empresas han tenido que despedir a trabajadores.",
+      "hint": "even",
+      "answers": [
+        "incluso",
+        "hasta"
+      ],
+      "explanation": "presenta lo más sorprendente",
+      "verb": "incluso"
+    },
+    {
+      "id": "conectores-014",
+      "sentence": "En cuanto ___ los resultados de las elecciones, los militantes salieron a la calle a celebrarlo.",
+      "hint": "conocerse",
+      "answers": [
+        "se conocieron"
+      ],
+      "explanation": "en cuanto con acción pasada: indicativo",
+      "verb": "en cuanto (pasado)"
+    },
+    {
+      "id": "conectores-015",
+      "sentence": "El alquiler es bastante caro, ___ no hemos encontrado ningún piso que esté tan bien comunicado.",
+      "hint": "but",
+      "answers": [
+        "pero"
+      ],
+      "explanation": "sin negación previa: pero; las dos ideas son verdad",
+      "verb": "pero / sino"
+    },
+    {
+      "id": "conectores-016",
+      "sentence": "La inflación ha superado el cinco por ciento. ___, el Banco Central Europeo subirá los tipos de interés.",
+      "hint": "therefore",
+      "answers": [
+        "por lo tanto",
+        "por tanto",
+        "por consiguiente",
+        "por eso",
+        "así pues"
+      ],
+      "explanation": "consecuencia tras punto; así que une partes de una frase",
+      "verb": "por lo tanto"
+    },
+    {
+      "id": "conectores-017",
+      "sentence": "Puedes pedir una vivienda de protección oficial siempre que ___ al menos dos años empadronado en la ciudad.",
+      "hint": "llevar",
+      "answers": [
+        "lleves"
+      ],
+      "explanation": "siempre que como condición: subjuntivo",
+      "verb": "siempre que (condición)"
+    },
+    {
+      "id": "conectores-018",
+      "sentence": "Los impuestos indirectos, ___, los que pagamos al comprar cualquier producto, afectan más a quienes menos ganan.",
+      "hint": "that is",
+      "answers": [
+        "es decir",
+        "o sea",
+        "esto es"
+      ],
+      "explanation": "reformula o explica lo anterior",
+      "verb": "es decir"
+    },
+    {
+      "id": "conectores-019",
+      "sentence": "___ perdió su trabajo en la fábrica, mi tío vive de sus ahorros.",
+      "hint": "ever since",
+      "answers": [
+        "desde que"
+      ],
+      "explanation": "comienzo de una situación que dura; indicativo",
+      "verb": "desde que"
+    },
+    {
+      "id": "conectores-020",
+      "sentence": "Por mucho que ___, el banco no te va a bajar los intereses.",
+      "hint": "insistir, tú",
+      "answers": [
+        "insistas"
+      ],
+      "explanation": "por mucho que con algo posible: subjuntivo",
+      "verb": "por mucho que"
+    },
+    {
+      "id": "conectores-021",
+      "sentence": "La luz está carísima y, ___, ahora nos quieren cobrar más por el agua.",
+      "hint": "on top of that",
+      "answers": [
+        "encima",
+        "además",
+        "para colmo"
+      ],
+      "explanation": "añade algo negativo; tono de queja",
+      "verb": "encima"
+    },
+    {
+      "id": "conectores-022",
+      "sentence": "La huelga de metro empezará el lunes a no ser que el ayuntamiento y los trabajadores ___ a un acuerdo este fin de semana.",
+      "hint": "llegar",
+      "answers": [
+        "lleguen"
+      ],
+      "explanation": "a no ser que: siempre subjuntivo",
+      "verb": "a no ser que"
+    },
+    {
+      "id": "conectores-023",
+      "sentence": "La fábrica cerró ___ la mala gestión de los directivos, y doscientas personas se quedaron sin trabajo.",
+      "hint": "because of, blaming someone",
+      "answers": [
+        "por culpa de"
+      ],
+      "explanation": "causa negativa, con responsable; va con un nombre",
+      "verb": "por culpa de"
+    },
+    {
+      "id": "conectores-024",
+      "sentence": "___ llegar a la alcaldía, la nueva alcaldesa bajó el impuesto de circulación.",
+      "hint": "right after",
+      "answers": [
+        "nada más",
+        "justo después de",
+        "al"
+      ],
+      "explanation": "nada más con infinitivo: inmediatamente después",
+      "verb": "nada más + infinitivo"
+    },
+    {
+      "id": "conectores-025",
+      "sentence": "Mi padre se pone de mal humor siempre que ___ el ministro de Economía en la tele.",
+      "hint": "salir",
+      "answers": [
+        "sale"
+      ],
+      "explanation": "siempre que habitual (cada vez que): indicativo",
+      "verb": "siempre que (costumbre)"
+    },
+    {
+      "id": "conectores-026",
+      "sentence": "Este año la empresa ha ganado menos que el anterior; ___, ha tenido pérdidas en dos trimestres.",
+      "hint": "in fact",
+      "answers": [
+        "de hecho",
+        "es más"
+      ],
+      "explanation": "confirma y refuerza lo anterior",
+      "verb": "de hecho"
+    },
+    {
+      "id": "conectores-027",
+      "sentence": "Los vecinos llevan meses sin calefacción, ___ han decidido presentar una queja en el ayuntamiento.",
+      "hint": "so",
+      "answers": [
+        "así que",
+        "de modo que",
+        "de manera que",
+        "por eso",
+        "por lo que",
+        "por lo tanto",
+        "por tanto"
+      ],
+      "explanation": "consecuencia dentro de la misma frase",
+      "verb": "así que"
+    },
+    {
+      "id": "conectores-028",
+      "sentence": "Puesto que el banco no nos ___ la hipoteca la semana pasada, seguimos de alquiler.",
+      "hint": "dar",
+      "answers": [
+        "dio"
+      ],
+      "explanation": "puesto que: causa real, con indicativo",
+      "verb": "puesto que"
+    },
+    {
+      "id": "conectores-029",
+      "sentence": "Por un lado, la subida del salario mínimo ayuda a los trabajadores; ___, algunas pequeñas empresas no pueden asumir el coste.",
+      "hint": "on the other",
+      "answers": [
+        "por otro",
+        "por otro lado",
+        "por otra parte"
+      ],
+      "explanation": "por un lado… por otro: dos aspectos",
+      "verb": "por un lado… por otro"
+    },
+    {
+      "id": "conectores-030",
+      "sentence": "A medida que ___ la población, el gasto en pensiones irá aumentando.",
+      "hint": "envejecer",
+      "answers": [
+        "envejezca"
+      ],
+      "explanation": "a medida que con acción futura: subjuntivo",
+      "verb": "a medida que (futuro)"
+    },
+    {
+      "id": "conectores-031",
+      "sentence": "—El sábado hay una manifestación contra la subida de las tasas universitarias. —Allí estaré. ___, ¿sabes si ha dimitido el rector?",
+      "hint": "by the way",
+      "answers": [
+        "por cierto",
+        "a propósito"
+      ],
+      "explanation": "introduce un tema nuevo",
+      "verb": "por cierto"
+    },
+    {
+      "id": "conectores-032",
+      "sentence": "La subida del IVA perjudica no solo a los consumidores, ___ también a los pequeños comercios.",
+      "hint": "but",
+      "answers": [
+        "sino"
+      ],
+      "explanation": "no solo… sino también",
+      "verb": "no solo… sino también"
+    },
+    {
+      "id": "conectores-033",
+      "sentence": "En caso de que Hacienda te ___ dinero este año, ¿en qué piensas gastarlo?",
+      "hint": "devolver",
+      "answers": [
+        "devuelva"
+      ],
+      "explanation": "en caso de que: siempre subjuntivo",
+      "verb": "en caso de que"
+    },
+    {
+      "id": "conectores-034",
+      "sentence": "Todo el mundo cree que la concejala es de izquierdas, pero ___ nunca ha votado a ese partido.",
+      "hint": "actually",
+      "answers": [
+        "en realidad",
+        "realmente",
+        "en verdad"
+      ],
+      "explanation": "corrige lo que parece o se cree",
+      "verb": "en realidad"
+    },
+    {
+      "id": "conectores-035",
+      "sentence": "Una vez que se ___ la nueva ley de vivienda, los alquileres no podrán subir más que el IPC.",
+      "hint": "aprobar",
+      "answers": [
+        "apruebe",
+        "haya aprobado"
+      ],
+      "explanation": "una vez que con acción futura: subjuntivo",
+      "verb": "una vez que"
+    },
+    {
+      "id": "conectores-036",
+      "sentence": "No es que no quiera comprarme un piso, ___ con este sueldo ningún banco me da una hipoteca.",
+      "hint": "but",
+      "answers": [
+        "sino que"
+      ],
+      "explanation": "no es que… sino que: corrige con un verbo conjugado",
+      "verb": "sino que"
+    },
+    {
+      "id": "conectores-037",
+      "sentence": "No creo que mi partido gane las elecciones, pero ___ pienso ir a votar.",
+      "hint": "anyway",
+      "answers": [
+        "de todos modos",
+        "de todas formas",
+        "de todas maneras",
+        "igualmente"
+      ],
+      "explanation": "a pesar de lo dicho",
+      "verb": "de todos modos"
+    },
+    {
+      "id": "conectores-038",
+      "sentence": "Los alquileres del centro se han disparado, de ahí que cada vez más familias se ___ a vivir a las afueras.",
+      "hint": "ir",
+      "answers": [
+        "vayan"
+      ],
+      "explanation": "de ahí que: siempre subjuntivo",
+      "verb": "de ahí que"
+    },
+    {
+      "id": "conectores-039",
+      "sentence": "—Me han bajado el sueldo un veinte por ciento. —___, que este verano no te vas de vacaciones.",
+      "hint": "so, in other words",
+      "answers": [
+        "o sea",
+        "es decir"
+      ],
+      "explanation": "saca una conclusión reformulando; coloquial",
+      "verb": "o sea"
+    },
+    {
+      "id": "conectores-040",
+      "sentence": "A medida que ___ la campaña electoral, el candidato se fue poniendo más nervioso.",
+      "hint": "avanzar",
+      "answers": [
+        "avanzaba"
+      ],
+      "explanation": "a medida que en el pasado: indicativo",
+      "verb": "a medida que (pasado)"
+    },
+    {
+      "id": "conectores-041",
+      "sentence": "No te enfades con el ministro: ___, él solo cumple las órdenes del presidente.",
+      "hint": "after all",
+      "answers": [
+        "al fin y al cabo",
+        "después de todo"
+      ],
+      "explanation": "recuerda un hecho que lo explica",
+      "verb": "al fin y al cabo"
+    },
+    {
+      "id": "conectores-042",
+      "sentence": "Mientras no ___ un contrato indefinido, ningún banco te va a dar una hipoteca.",
+      "hint": "tener, tú",
+      "answers": [
+        "tengas"
+      ],
+      "explanation": "mientras con valor de condición: subjuntivo",
+      "verb": "mientras (condición)"
+    },
+    {
+      "id": "conectores-043",
+      "sentence": "___, la reforma fiscal beneficia a las grandes empresas y perjudica a la clase media.",
+      "hint": "in short",
+      "answers": [
+        "en resumen",
+        "en definitiva",
+        "en pocas palabras",
+        "en suma"
+      ],
+      "explanation": "resume lo dicho",
+      "verb": "en resumen"
+    },
+    {
+      "id": "conectores-044",
+      "sentence": "Por más que ___ el año pasado, no conseguimos reunir el dinero para la entrada del piso.",
+      "hint": "ahorrar, nosotros",
+      "answers": [
+        "ahorramos",
+        "ahorrábamos"
+      ],
+      "explanation": "por más que con un hecho real: indicativo",
+      "verb": "por más que"
+    },
+    {
+      "id": "conectores-045",
+      "sentence": "Mientras el Gobierno y la oposición ___, el precio de la vivienda no deja de subir.",
+      "hint": "discutir",
+      "answers": [
+        "discuten"
+      ],
+      "explanation": "mientras con valor temporal (al mismo tiempo): indicativo",
+      "verb": "mientras (tiempo)"
+    }
+  ],
+  "translations": [
+    {
+      "id": "conectores-t001",
+      "en": "The rent is very expensive; however, the flat is in the centre.",
+      "answers": [
+        "el alquiler es muy caro, sin embargo, el piso está en el centro",
+        "el alquiler es muy caro, no obstante, el piso está en el centro"
+      ],
+      "words": [
+        "sin embargo",
+        "no obstante"
+      ],
+      "hints": [
+        {
+          "word": "rent",
+          "es": "el alquiler"
+        }
+      ],
+      "focus": "sin embargo · ser caro · estar en un lugar"
+    },
+    {
+      "id": "conectores-t002",
+      "en": "The problem isn't the salary but the working hours.",
+      "answers": [
+        "el problema no es el sueldo sino el horario",
+        "el problema no es el salario sino el horario"
+      ],
+      "words": [
+        "sino"
+      ],
+      "hints": [
+        {
+          "word": "working hours",
+          "es": "el horario"
+        }
+      ],
+      "focus": "no… sino"
+    },
+    {
+      "id": "conectores-t003",
+      "en": "My sister doesn't work at the town hall but at a bank.",
+      "answers": [
+        "mi hermana no trabaja en el ayuntamiento sino en un banco"
+      ],
+      "words": [
+        "sino"
+      ],
+      "hints": [
+        {
+          "word": "town hall",
+          "es": "el ayuntamiento"
+        }
+      ],
+      "focus": "no… sino (con complemento)"
+    },
+    {
+      "id": "conectores-t004",
+      "en": "Since Marta lives in the centre, she doesn't need a car.",
+      "answers": [
+        "como marta vive en el centro, no necesita coche",
+        "como marta vive en el centro, no necesita un coche",
+        "ya que marta vive en el centro, no necesita coche",
+        "ya que marta vive en el centro, no necesita un coche",
+        "puesto que marta vive en el centro, no necesita coche",
+        "puesto que marta vive en el centro, no necesita un coche",
+        "dado que marta vive en el centro, no necesita coche",
+        "dado que marta vive en el centro, no necesita un coche"
+      ],
+      "words": [
+        "como",
+        "ya que",
+        "puesto que",
+        "dado que"
+      ],
+      "hints": [],
+      "focus": "como / ya que (causa al principio)"
+    },
+    {
+      "id": "conectores-t005",
+      "en": "The minister didn't resign but rather apologised.",
+      "answers": [
+        "el ministro no dimitió sino que pidió perdón",
+        "el ministro no dimitió sino que se disculpó",
+        "el ministro no ha dimitido sino que ha pedido perdón",
+        "el ministro no ha dimitido sino que se ha disculpado"
+      ],
+      "words": [
+        "sino que"
+      ],
+      "hints": [
+        {
+          "word": "resign",
+          "es": "dimitir"
+        },
+        {
+          "word": "apologised",
+          "es": "pedir perdón"
+        }
+      ],
+      "focus": "sino que (con verbo conjugado)"
+    },
+    {
+      "id": "conectores-t006",
+      "en": "Thanks to a scholarship, my brother was able to study abroad.",
+      "answers": [
+        "gracias a una beca, mi hermano pudo estudiar en el extranjero",
+        "gracias a una beca, mi hermano ha podido estudiar en el extranjero"
+      ],
+      "words": [
+        "gracias a"
+      ],
+      "hints": [
+        {
+          "word": "scholarship",
+          "es": "la beca"
+        },
+        {
+          "word": "abroad",
+          "es": "en el extranjero"
+        }
+      ],
+      "focus": "gracias a + nombre"
+    },
+    {
+      "id": "conectores-t007",
+      "en": "Yesterday there were no trains because of the strike.",
+      "answers": [
+        "ayer no hubo trenes por culpa de la huelga",
+        "ayer no hubo trenes debido a la huelga",
+        "ayer no hubo trenes a causa de la huelga",
+        "ayer no hubo trenes por la huelga",
+        "ayer no había trenes por culpa de la huelga",
+        "ayer no había trenes debido a la huelga",
+        "ayer no había trenes a causa de la huelga",
+        "ayer no había trenes por la huelga"
+      ],
+      "words": [
+        "por culpa de",
+        "debido a",
+        "a causa de",
+        "por"
+      ],
+      "hints": [
+        {
+          "word": "strike",
+          "es": "la huelga"
+        }
+      ],
+      "focus": "por culpa de / debido a + nombre"
+    },
+    {
+      "id": "conectores-t008",
+      "en": "The shop had no customers, so it closed.",
+      "answers": [
+        "la tienda no tenía clientes, así que cerró",
+        "la tienda no tenía clientes, de modo que cerró",
+        "la tienda no tenía clientes, de manera que cerró",
+        "la tienda no tenía clientes, por eso cerró",
+        "la tienda no tenía clientes, por lo que cerró"
+      ],
+      "words": [
+        "así que",
+        "de modo que",
+        "de manera que",
+        "por eso",
+        "por lo que"
+      ],
+      "hints": [
+        {
+          "word": "customers",
+          "es": "los clientes"
+        }
+      ],
+      "focus": "así que (consecuencia)"
+    },
+    {
+      "id": "conectores-t009",
+      "en": "As soon as the elections are over, the government will raise taxes.",
+      "answers": [
+        "en cuanto pasen las elecciones, el gobierno subirá los impuestos",
+        "en cuanto pasen las elecciones, el gobierno va a subir los impuestos",
+        "tan pronto como pasen las elecciones, el gobierno subirá los impuestos",
+        "tan pronto como pasen las elecciones, el gobierno va a subir los impuestos"
+      ],
+      "words": [
+        "en cuanto",
+        "tan pronto como"
+      ],
+      "hints": [
+        {
+          "word": "are over",
+          "es": "pasar"
+        },
+        {
+          "word": "raise",
+          "es": "subir"
+        }
+      ],
+      "focus": "en cuanto + subjuntivo (futuro)"
+    },
+    {
+      "id": "conectores-t010",
+      "en": "As soon as they signed the mortgage, Ana and Luis moved into the flat.",
+      "answers": [
+        "en cuanto firmaron la hipoteca, ana y luis se mudaron al piso",
+        "tan pronto como firmaron la hipoteca, ana y luis se mudaron al piso",
+        "nada más firmar la hipoteca, ana y luis se mudaron al piso"
+      ],
+      "words": [
+        "en cuanto",
+        "tan pronto como",
+        "nada más"
+      ],
+      "hints": [
+        {
+          "word": "mortgage",
+          "es": "la hipoteca"
+        },
+        {
+          "word": "moved",
+          "es": "mudarse"
+        }
+      ],
+      "focus": "en cuanto + indicativo (pasado)"
+    },
+    {
+      "id": "conectores-t011",
+      "en": "The company will hire Luis provided that he speaks English.",
+      "answers": [
+        "la empresa contratará a luis siempre que hable inglés",
+        "la empresa contratará a luis siempre y cuando hable inglés",
+        "la empresa va a contratar a luis siempre que hable inglés",
+        "la empresa va a contratar a luis siempre y cuando hable inglés",
+        "la empresa contratará a luis con tal de que hable inglés",
+        "la empresa va a contratar a luis con tal de que hable inglés"
+      ],
+      "words": [
+        "siempre que",
+        "siempre y cuando",
+        "con tal de que"
+      ],
+      "hints": [
+        {
+          "word": "hire",
+          "es": "contratar"
+        }
+      ],
+      "focus": "siempre que + subjuntivo (condición)"
+    },
+    {
+      "id": "conectores-t012",
+      "en": "Unless the government lowers taxes, small businesses will close.",
+      "answers": [
+        "a no ser que el gobierno baje los impuestos, los pequeños negocios cerrarán",
+        "a no ser que el gobierno baje los impuestos, los pequeños negocios van a cerrar",
+        "a menos que el gobierno baje los impuestos, los pequeños negocios cerrarán",
+        "a menos que el gobierno baje los impuestos, los pequeños negocios van a cerrar",
+        "salvo que el gobierno baje los impuestos, los pequeños negocios cerrarán",
+        "salvo que el gobierno baje los impuestos, los pequeños negocios van a cerrar"
+      ],
+      "words": [
+        "a no ser que",
+        "a menos que",
+        "salvo que"
+      ],
+      "hints": [
+        {
+          "word": "businesses",
+          "es": "los negocios"
+        }
+      ],
+      "focus": "a no ser que + subjuntivo"
+    },
+    {
+      "id": "conectores-t013",
+      "en": "In case the union calls a strike, the factory will close for three days.",
+      "answers": [
+        "en caso de que el sindicato convoque una huelga, la fábrica cerrará tres días",
+        "en caso de que el sindicato convoque una huelga, la fábrica cerrará durante tres días",
+        "en caso de que el sindicato convoque una huelga, la fábrica va a cerrar tres días",
+        "en caso de que el sindicato convoque una huelga, la fábrica va a cerrar durante tres días"
+      ],
+      "words": [
+        "en caso de que"
+      ],
+      "hints": [
+        {
+          "word": "union",
+          "es": "el sindicato"
+        },
+        {
+          "word": "calls",
+          "es": "convocar"
+        }
+      ],
+      "focus": "en caso de que + subjuntivo"
+    },
+    {
+      "id": "conectores-t014",
+      "en": "As prices rise, families save less and less.",
+      "answers": [
+        "a medida que suben los precios, las familias ahorran cada vez menos",
+        "a medida que los precios suben, las familias ahorran cada vez menos",
+        "conforme suben los precios, las familias ahorran cada vez menos",
+        "conforme los precios suben, las familias ahorran cada vez menos"
+      ],
+      "words": [
+        "a medida que",
+        "conforme"
+      ],
+      "hints": [],
+      "focus": "a medida que + indicativo (habitual)"
+    },
+    {
+      "id": "conectores-t015",
+      "en": "Ever since she lost her job, my aunt has been living on her savings.",
+      "answers": [
+        "desde que perdió el trabajo, mi tía vive de sus ahorros",
+        "desde que perdió su trabajo, mi tía vive de sus ahorros",
+        "desde que mi tía perdió el trabajo, vive de sus ahorros",
+        "desde que mi tía perdió su trabajo, vive de sus ahorros"
+      ],
+      "words": [
+        "desde que"
+      ],
+      "hints": [
+        {
+          "word": "savings",
+          "es": "los ahorros"
+        }
+      ],
+      "focus": "desde que + indicativo · presente para lo que dura"
+    },
+    {
+      "id": "conectores-t016",
+      "en": "Instead of buying a flat, Marta and Javi have decided to keep renting.",
+      "answers": [
+        "en vez de comprar un piso, marta y javi han decidido seguir de alquiler",
+        "en vez de comprarse un piso, marta y javi han decidido seguir de alquiler",
+        "en lugar de comprar un piso, marta y javi han decidido seguir de alquiler",
+        "en lugar de comprarse un piso, marta y javi han decidido seguir de alquiler"
+      ],
+      "words": [
+        "en vez de",
+        "en lugar de"
+      ],
+      "hints": [
+        {
+          "word": "keep renting",
+          "es": "seguir de alquiler"
+        }
+      ],
+      "focus": "en vez de + infinitivo"
+    },
+    {
+      "id": "conectores-t017",
+      "en": "In the north wages have gone up, whereas in the south they have fallen.",
+      "answers": [
+        "en el norte los sueldos han subido, mientras que en el sur han bajado",
+        "en el norte los sueldos han subido, mientras en el sur han bajado",
+        "en el norte los salarios han subido, mientras que en el sur han bajado",
+        "en el norte los salarios han subido, mientras en el sur han bajado"
+      ],
+      "words": [
+        "mientras que",
+        "mientras"
+      ],
+      "hints": [
+        {
+          "word": "wages",
+          "es": "los sueldos"
+        }
+      ],
+      "focus": "mientras que (contraste)"
+    },
+    {
+      "id": "conectores-t018",
+      "en": "Rents are very high; that's why many young people live with their parents.",
+      "answers": [
+        "los alquileres están muy altos, por eso muchos jóvenes viven con sus padres",
+        "los alquileres son muy altos, por eso muchos jóvenes viven con sus padres",
+        "los alquileres están muy altos, de ahí que muchos jóvenes vivan con sus padres",
+        "los alquileres son muy altos, de ahí que muchos jóvenes vivan con sus padres"
+      ],
+      "words": [
+        "por eso",
+        "de ahí que"
+      ],
+      "hints": [],
+      "focus": "por eso + indicativo · de ahí que + subjuntivo"
+    },
+    {
+      "id": "conectores-t019",
+      "en": "The minister has lied; hence the opposition demands his resignation.",
+      "answers": [
+        "el ministro ha mentido, de ahí que la oposición exija su dimisión",
+        "el ministro ha mentido, por eso la oposición exige su dimisión",
+        "el ministro mintió, de ahí que la oposición exija su dimisión",
+        "el ministro mintió, por eso la oposición exige su dimisión"
+      ],
+      "words": [
+        "de ahí que",
+        "por eso"
+      ],
+      "hints": [
+        {
+          "word": "demands",
+          "es": "exigir"
+        },
+        {
+          "word": "resignation",
+          "es": "la dimisión"
+        }
+      ],
+      "focus": "de ahí que + subjuntivo"
+    },
+    {
+      "id": "conectores-t020",
+      "en": "No matter how much the neighbours protest, the mayor is not going to change his mind.",
+      "answers": [
+        "por mucho que protesten los vecinos, el alcalde no va a cambiar de opinión",
+        "por mucho que los vecinos protesten, el alcalde no va a cambiar de opinión",
+        "por más que protesten los vecinos, el alcalde no va a cambiar de opinión",
+        "por más que los vecinos protesten, el alcalde no va a cambiar de opinión"
+      ],
+      "words": [
+        "por mucho que",
+        "por más que"
+      ],
+      "hints": [
+        {
+          "word": "mayor",
+          "es": "el alcalde"
+        },
+        {
+          "word": "change his mind",
+          "es": "cambiar de opinión"
+        }
+      ],
+      "focus": "por mucho que + subjuntivo"
+    },
+    {
+      "id": "conectores-t021",
+      "en": "The factory has closed; therefore, two hundred people have lost their jobs.",
+      "answers": [
+        "la fábrica ha cerrado, por lo tanto doscientas personas se han quedado sin trabajo",
+        "la fábrica ha cerrado, por tanto doscientas personas se han quedado sin trabajo",
+        "la fábrica ha cerrado, por eso doscientas personas se han quedado sin trabajo",
+        "la fábrica ha cerrado, por consiguiente doscientas personas se han quedado sin trabajo",
+        "la fábrica ha cerrado, así que doscientas personas se han quedado sin trabajo"
+      ],
+      "words": [
+        "por lo tanto",
+        "por tanto",
+        "por eso",
+        "por consiguiente",
+        "así que"
+      ],
+      "hints": [
+        {
+          "word": "lost their jobs",
+          "es": "quedarse sin trabajo"
+        }
+      ],
+      "focus": "por lo tanto · quedarse sin"
+    },
+    {
+      "id": "conectores-t022",
+      "en": "The rent has gone up and, on top of that, the landlord won't repair the heating.",
+      "answers": [
+        "el alquiler ha subido y, encima, el casero no quiere arreglar la calefacción",
+        "el alquiler ha subido y, además, el casero no quiere arreglar la calefacción",
+        "el alquiler ha subido y, para colmo, el casero no quiere arreglar la calefacción",
+        "el alquiler ha subido y, encima, el casero no va a arreglar la calefacción",
+        "el alquiler ha subido y, además, el casero no va a arreglar la calefacción",
+        "el alquiler ha subido y, para colmo, el casero no va a arreglar la calefacción"
+      ],
+      "words": [
+        "encima",
+        "además",
+        "para colmo"
+      ],
+      "hints": [
+        {
+          "word": "landlord",
+          "es": "el casero"
+        },
+        {
+          "word": "repair",
+          "es": "arreglar"
+        },
+        {
+          "word": "heating",
+          "es": "la calefacción"
+        }
+      ],
+      "focus": "encima (queja)"
+    },
+    {
+      "id": "conectores-t023",
+      "en": "Lucía is self-employed, that is, she has no boss.",
+      "answers": [
+        "lucía es autónoma, es decir, no tiene jefe",
+        "lucía es autónoma, o sea, no tiene jefe",
+        "lucía es autónoma, esto es, no tiene jefe"
+      ],
+      "words": [
+        "es decir",
+        "o sea",
+        "esto es"
+      ],
+      "hints": [
+        {
+          "word": "self-employed",
+          "es": "autónomo"
+        }
+      ],
+      "focus": "es decir · ser con profesión"
+    },
+    {
+      "id": "conectores-t024",
+      "en": "Inflation is still high; in fact, it rose again in March.",
+      "answers": [
+        "la inflación sigue alta, de hecho, volvió a subir en marzo",
+        "la inflación sigue alta, de hecho, ha vuelto a subir en marzo",
+        "la inflación sigue siendo alta, de hecho, volvió a subir en marzo",
+        "la inflación sigue siendo alta, de hecho, ha vuelto a subir en marzo"
+      ],
+      "words": [
+        "de hecho"
+      ],
+      "hints": [
+        {
+          "word": "rose again",
+          "es": "volver a subir"
+        }
+      ],
+      "focus": "de hecho · seguir alta"
+    },
+    {
+      "id": "conectores-t025",
+      "en": "We shouldn't complain: after all, we both have a job.",
+      "answers": [
+        "no deberíamos quejarnos, al fin y al cabo, los dos tenemos trabajo",
+        "no deberíamos quejarnos, después de todo, los dos tenemos trabajo",
+        "no nos deberíamos quejar, al fin y al cabo, los dos tenemos trabajo",
+        "no nos deberíamos quejar, después de todo, los dos tenemos trabajo"
+      ],
+      "words": [
+        "al fin y al cabo",
+        "después de todo"
+      ],
+      "hints": [
+        {
+          "word": "both",
+          "es": "los dos"
+        }
+      ],
+      "focus": "al fin y al cabo"
+    },
+    {
+      "id": "conectores-t026",
+      "en": "I don't think the strike will change anything; anyway, I will go to the demonstration.",
+      "answers": [
+        "no creo que la huelga cambie nada, de todos modos, iré a la manifestación",
+        "no creo que la huelga cambie nada, de todos modos, voy a ir a la manifestación",
+        "no creo que la huelga cambie nada, de todas formas, iré a la manifestación",
+        "no creo que la huelga cambie nada, de todas formas, voy a ir a la manifestación",
+        "no creo que la huelga cambie nada, de todas maneras, iré a la manifestación",
+        "no creo que la huelga cambie nada, de todas maneras, voy a ir a la manifestación",
+        "no creo que la huelga vaya a cambiar nada, de todos modos, iré a la manifestación",
+        "no creo que la huelga vaya a cambiar nada, de todos modos, voy a ir a la manifestación",
+        "no creo que la huelga vaya a cambiar nada, de todas formas, iré a la manifestación",
+        "no creo que la huelga vaya a cambiar nada, de todas formas, voy a ir a la manifestación",
+        "no creo que la huelga vaya a cambiar nada, de todas maneras, iré a la manifestación",
+        "no creo que la huelga vaya a cambiar nada, de todas maneras, voy a ir a la manifestación"
+      ],
+      "words": [
+        "de todos modos",
+        "de todas formas",
+        "de todas maneras"
+      ],
+      "hints": [
+        {
+          "word": "demonstration",
+          "es": "la manifestación"
+        }
+      ],
+      "focus": "de todos modos · no creo que + subjuntivo"
+    },
+    {
+      "id": "conectores-t027",
+      "en": "By the way, did Carlos go to vote on Sunday?",
+      "answers": [
+        "por cierto, carlos fue a votar el domingo",
+        "por cierto, fue carlos a votar el domingo",
+        "a propósito, carlos fue a votar el domingo",
+        "a propósito, fue carlos a votar el domingo"
+      ],
+      "words": [
+        "por cierto",
+        "a propósito"
+      ],
+      "hints": [],
+      "focus": "por cierto (cambio de tema)"
+    },
+    {
+      "id": "conectores-t028",
+      "en": "In short, the government has kept almost none of its promises.",
+      "answers": [
+        "en resumen, el gobierno no ha cumplido casi ninguna de sus promesas",
+        "en definitiva, el gobierno no ha cumplido casi ninguna de sus promesas",
+        "en pocas palabras, el gobierno no ha cumplido casi ninguna de sus promesas"
+      ],
+      "words": [
+        "en resumen",
+        "en definitiva",
+        "en pocas palabras"
+      ],
+      "hints": [
+        {
+          "word": "kept",
+          "es": "cumplir"
+        },
+        {
+          "word": "promises",
+          "es": "las promesas"
+        }
+      ],
+      "focus": "en resumen"
+    },
+    {
+      "id": "conectores-t029",
+      "en": "On the one hand, the new law protects tenants; on the other, it scares landlords.",
+      "answers": [
+        "por un lado, la nueva ley protege a los inquilinos, por otro, asusta a los propietarios",
+        "por un lado, la nueva ley protege a los inquilinos, por otro lado, asusta a los propietarios",
+        "por una parte, la nueva ley protege a los inquilinos, por otra, asusta a los propietarios",
+        "por una parte, la nueva ley protege a los inquilinos, por otra parte, asusta a los propietarios"
+      ],
+      "words": [
+        "por un lado",
+        "por una parte"
+      ],
+      "hints": [
+        {
+          "word": "tenants",
+          "es": "los inquilinos"
+        },
+        {
+          "word": "scares",
+          "es": "asustar"
+        },
+        {
+          "word": "landlords",
+          "es": "los propietarios"
+        }
+      ],
+      "focus": "por un lado… por otro"
+    },
+    {
+      "id": "conectores-t030",
+      "en": "Even the opposition voted in favour of the law.",
+      "answers": [
+        "incluso la oposición votó a favor de la ley",
+        "incluso la oposición ha votado a favor de la ley",
+        "hasta la oposición votó a favor de la ley",
+        "hasta la oposición ha votado a favor de la ley"
+      ],
+      "words": [
+        "incluso",
+        "hasta"
+      ],
+      "hints": [],
+      "focus": "incluso"
+    },
+    {
+      "id": "conectores-t031",
+      "en": "Jorge has a good salary; even so, he can't save anything.",
+      "answers": [
+        "jorge tiene un buen sueldo, aun así, no puede ahorrar nada",
+        "jorge tiene un buen sueldo, sin embargo, no puede ahorrar nada",
+        "jorge tiene un buen sueldo, no obstante, no puede ahorrar nada"
+      ],
+      "words": [
+        "aun así",
+        "sin embargo",
+        "no obstante"
+      ],
+      "hints": [],
+      "focus": "aun así"
+    },
+    {
+      "id": "conectores-t032",
+      "en": "Right after arriving in Madrid, my brother found a job.",
+      "answers": [
+        "nada más llegar a madrid, mi hermano encontró trabajo",
+        "nada más llegar a madrid, mi hermano encontró un trabajo",
+        "en cuanto llegó a madrid, mi hermano encontró trabajo",
+        "en cuanto llegó a madrid, mi hermano encontró un trabajo"
+      ],
+      "words": [
+        "nada más",
+        "en cuanto"
+      ],
+      "hints": [],
+      "focus": "nada más + infinitivo"
+    },
+    {
+      "id": "conectores-t033",
+      "en": "Once the budget is approved, the town hall will build a sports centre.",
+      "answers": [
+        "una vez aprobado el presupuesto, el ayuntamiento construirá un polideportivo",
+        "una vez aprobado el presupuesto, el ayuntamiento va a construir un polideportivo",
+        "una vez que se apruebe el presupuesto, el ayuntamiento construirá un polideportivo",
+        "una vez que se apruebe el presupuesto, el ayuntamiento va a construir un polideportivo",
+        "una vez que se haya aprobado el presupuesto, el ayuntamiento construirá un polideportivo",
+        "una vez que se haya aprobado el presupuesto, el ayuntamiento va a construir un polideportivo"
+      ],
+      "words": [
+        "una vez"
+      ],
+      "hints": [
+        {
+          "word": "budget",
+          "es": "el presupuesto"
+        },
+        {
+          "word": "town hall",
+          "es": "el ayuntamiento"
+        },
+        {
+          "word": "sports centre",
+          "es": "el polideportivo"
+        }
+      ],
+      "focus": "una vez que + subjuntivo (futuro)"
+    },
+    {
+      "id": "conectores-t034",
+      "en": "Given that inflation has gone up, the bank will not lower interest rates.",
+      "answers": [
+        "dado que la inflación ha subido, el banco no bajará los tipos de interés",
+        "dado que la inflación ha subido, el banco no va a bajar los tipos de interés",
+        "puesto que la inflación ha subido, el banco no bajará los tipos de interés",
+        "puesto que la inflación ha subido, el banco no va a bajar los tipos de interés",
+        "ya que la inflación ha subido, el banco no bajará los tipos de interés",
+        "ya que la inflación ha subido, el banco no va a bajar los tipos de interés"
+      ],
+      "words": [
+        "dado que",
+        "puesto que",
+        "ya que"
+      ],
+      "hints": [
+        {
+          "word": "interest rates",
+          "es": "los tipos de interés"
+        }
+      ],
+      "focus": "dado que + indicativo"
+    },
+    {
+      "id": "conectores-t035",
+      "en": "As long as interest rates don't go down, we won't buy a house.",
+      "answers": [
+        "mientras no bajen los tipos de interés, no compraremos una casa",
+        "mientras no bajen los tipos de interés, no vamos a comprar una casa",
+        "mientras los tipos de interés no bajen, no compraremos una casa",
+        "mientras los tipos de interés no bajen, no vamos a comprar una casa"
+      ],
+      "words": [
+        "mientras"
+      ],
+      "hints": [
+        {
+          "word": "interest rates",
+          "es": "los tipos de interés"
+        }
+      ],
+      "focus": "mientras + subjuntivo (condición)"
+    }
+  ],
+  "video": {
+    "src": "video/conectores.mp4",
+    "captions": "video/conectores.vtt",
+    "poster": "video/conectores-poster.png"
+  }
+}

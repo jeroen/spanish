@@ -1,0 +1,1183 @@
+{
+  "id": "pronombres-1",
+  "title": "Pronombres de objeto: lo, la, le",
+  "description": "Cuándo usar lo, la, los, las y cuándo le, les: objeto directo e indirecto, verbos como gustar, lo neutro y leísmo.",
+  "keyLabel": "el pronombre",
+  "gapHelp": "Escribe el pronombre de objeto de tercera persona: lo, la, los, las, le o les.",
+  "rules": [
+    {
+      "title": "Objeto directo: lo, la, los, las",
+      "intro": "El objeto directo responde a qué o a quién recibe la acción. El pronombre concuerda en género y número con la cosa o la persona.",
+      "items": [
+        {
+          "rule": "**lo, la, los, las** sustituyen a la cosa o a la persona que recibe la acción",
+          "examples": [
+            "¿El informe? Ya **lo** he terminado.",
+            "A mis suegros **los** invitamos a cenar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos con persona como objeto directo",
+      "intro": "Con estos verbos la persona es objeto directo, aunque lleve la preposición a. Aquí el error típico es usar le.",
+      "items": [
+        {
+          "rule": "**ayudar, llamar, invitar, visitar, acompañar, saludar, esperar, cuidar, conocer, entender, convencer, felicitar**",
+          "examples": [
+            "Mi madre **la** cuida por las noches.",
+            "**Lo** esperamos en la estación hasta las diez."
+          ]
+        },
+        {
+          "rule": "en el trabajo: **contratar, despedir, entrevistar, ascender**",
+          "examples": [
+            "**Lo** ascendieron el año pasado."
+          ]
+        },
+        {
+          "rule": "sentimientos y relaciones: **echar de menos, respetar, admirar, criticar, engañar**",
+          "examples": [
+            "Mi hermana vive en Berlín y **la** echo de menos."
+          ]
+        },
+        {
+          "rule": "**avisar a alguien** de algo: la persona es objeto directo",
+          "examples": [
+            "**Los** avisamos de que la reunión se retrasaba."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Objeto indirecto: le, les",
+      "intro": "El objeto indirecto es la persona a quien se da, se dice o se pide algo. Le no distingue género: vale para él, para ella y para usted.",
+      "items": [
+        {
+          "rule": "comunicación: **decir, contar, preguntar, contestar, responder, escribir, mentir, sonreír**",
+          "examples": [
+            "A Lucía **le** dije la verdad.",
+            "¿**Le** has contestado ya al casero?"
+          ]
+        },
+        {
+          "rule": "dar y pedir: **pedir, regalar, prestar, mandar, deber, ofrecer, agradecer, dar las gracias**",
+          "examples": [
+            "**Le** debo cincuenta euros a mi hermano."
+          ]
+        },
+        {
+          "rule": "consejos y permisos: **aconsejar, recomendar, permitir, prohibir**",
+          "examples": [
+            "El médico **le** prohibió el azúcar."
+          ]
+        },
+        {
+          "rule": "si ya hay una cosa como objeto directo, la persona es **objeto indirecto**",
+          "examples": [
+            "**Le** han subido el sueldo.",
+            "**Le** robaron la cartera en el metro."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos como gustar: siempre le, les",
+      "intro": "La persona que siente o a quien afecta algo va siempre con le o les, nunca con lo o la.",
+      "items": [
+        {
+          "rule": "**molestar, preocupar, importar, encantar, interesar, apetecer, doler, parecer**",
+          "examples": [
+            "A los vecinos **les** molesta el ruido.",
+            "A mi madre **le** duele la cabeza."
+          ]
+        },
+        {
+          "rule": "**hacer falta, faltar, sobrar, costar, tocar, dar igual**",
+          "examples": [
+            "A Iván **le** cuesta pedir ayuda.",
+            "Esta semana **le** toca cocinar a Sara."
+          ]
+        },
+        {
+          "rule": "**caer bien o mal, quedar bien o mal, sentar bien o mal, dar miedo, pena o vergüenza**",
+          "examples": [
+            "Ese pantalón **le** queda grande.",
+            "A Pedro **le** da pena dejar el barrio."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lo neutro",
+      "items": [
+        {
+          "rule": "**lo** sustituye a una idea o a una frase entera",
+          "examples": [
+            "¿Cuándo empieza? — No **lo** sé.",
+            "Ya **lo** sabía."
+          ]
+        },
+        {
+          "rule": "con **ser, estar y parecer**, lo sustituye al atributo, también si es femenino o plural",
+          "examples": [
+            "¿Está cansada? — Sí, **lo** está.",
+            "Parecen tranquilos, pero no **lo** están."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leísmo y otras trampas",
+      "items": [
+        {
+          "rule": "**le** como objeto directo se acepta solo para un hombre, en singular",
+          "examples": [
+            "A Mario **lo** vi ayer. A Mario **le** vi ayer."
+          ]
+        },
+        {
+          "rule": "con cosas y con mujeres, **nunca le**; en plural, mejor **los**",
+          "examples": [
+            "El contrato **lo** firmé ayer.",
+            "A Elena **la** llamé anoche."
+          ]
+        },
+        {
+          "rule": "y al revés: con verbos de objeto indirecto, **le** también para mujeres",
+          "examples": [
+            "A mi jefa **le** dije que estaba enfermo."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pronombres-1-001",
+      "sentence": "Mi madrina vive sola desde que se jubiló, así que ___ llamo casi todos los días.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "llamar a alguien: objeto directo, femenino",
+      "verb": "llamar (OD)"
+    },
+    {
+      "id": "pronombres-1-002",
+      "sentence": "Los nuevos vecinos del cuarto parecen majos; ayer ___ saludé en el portal.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "saludar a alguien: objeto directo, masculino plural",
+      "verb": "saludar (OD)"
+    },
+    {
+      "id": "pronombres-1-003",
+      "sentence": "Las croquetas de mi suegra son increíbles: cada vez que ___ hace, se me olvida la dieta.",
+      "answers": [
+        "las"
+      ],
+      "explanation": "las croquetas: cosa, objeto directo femenino plural",
+      "verb": "hacer algo (OD)"
+    },
+    {
+      "id": "pronombres-1-004",
+      "sentence": "Carlos está agobiado con la mudanza; si quiere, mañana ___ ayudamos a llevar las cajas.",
+      "answers": [
+        "lo",
+        "le"
+      ],
+      "explanation": "ayudar a alguien: objeto directo; le por leísmo aceptado",
+      "verb": "ayudar (OD)"
+    },
+    {
+      "id": "pronombres-1-005",
+      "sentence": "Mi sobrina cumple dieciocho años el sábado y todavía no sé qué ___ voy a regalar.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "regalar algo a alguien: la persona es objeto indirecto",
+      "verb": "regalar (OI)"
+    },
+    {
+      "id": "pronombres-1-006",
+      "sentence": "¿Sabes cuándo empieza el horario de verano en la oficina? — No, no ___ sé; todavía no nos han dicho nada.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "lo neutro: sustituye a toda la pregunta",
+      "verb": "lo neutro"
+    },
+    {
+      "id": "pronombres-1-007",
+      "sentence": "A mi padre ___ duele el cuello desde que empezó a teletrabajar en la mesa de la cocina.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "doler funciona como gustar: siempre le",
+      "verb": "doler (como gustar)"
+    },
+    {
+      "id": "pronombres-1-008",
+      "sentence": "¿Has terminado el informe para el cliente? — Sí, ___ terminé anoche, antes de acostarme.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "el informe: cosa, nunca le",
+      "verb": "terminar algo (OD)"
+    },
+    {
+      "id": "pronombres-1-009",
+      "sentence": "Las nuevas becarias trabajan muchísimo, y ayer la directora ___ felicitó delante de todo el equipo.",
+      "answers": [
+        "las"
+      ],
+      "explanation": "felicitar a alguien: objeto directo, femenino plural",
+      "verb": "felicitar (OD)"
+    },
+    {
+      "id": "pronombres-1-010",
+      "sentence": "Mis padres no soportan a mi cuñado: ___ cae fatal desde el día de la boda.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "caer mal a alguien: como gustar, les = a mis padres",
+      "verb": "caer mal (como gustar)"
+    },
+    {
+      "id": "pronombres-1-011",
+      "sentence": "La abogada es muy amable: cada vez que no entiendo algo del contrato, ___ pregunto y me lo explica con paciencia.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "preguntar a alguien: objeto indirecto, también para mujeres",
+      "verb": "preguntar (OI)"
+    },
+    {
+      "id": "pronombres-1-012",
+      "sentence": "Mi tía Rosa está en el hospital; mi madre ___ cuida por las noches y yo por las mañanas.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "cuidar a alguien: objeto directo, femenino",
+      "verb": "cuidar (OD)"
+    },
+    {
+      "id": "pronombres-1-013",
+      "sentence": "Mis primos viven en Canadá desde hace años y ___ echo mucho de menos.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "echar de menos a alguien: objeto directo plural",
+      "verb": "echar de menos (OD)"
+    },
+    {
+      "id": "pronombres-1-014",
+      "sentence": "A Bea y a su marido no ___ apetece nada ir a la cena de empresa.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "apetecer funciona como gustar: les = a Bea y a su marido",
+      "verb": "apetecer (como gustar)"
+    },
+    {
+      "id": "pronombres-1-015",
+      "sentence": "Rubén llevaba quince años en la empresa, y ___ despidieron con un simple correo electrónico.",
+      "answers": [
+        "lo",
+        "le"
+      ],
+      "explanation": "despedir a alguien: objeto directo; le por leísmo aceptado",
+      "verb": "despedir (OD)"
+    },
+    {
+      "id": "pronombres-1-016",
+      "sentence": "Mi novio tiene una relación complicada con su madre: nunca ___ cuenta nada de su vida.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "contar algo a alguien: la madre es objeto indirecto",
+      "verb": "contar (OI)"
+    },
+    {
+      "id": "pronombres-1-017",
+      "sentence": "La novia de mi hermano es muy tímida; cuando ___ conocí, apenas abría la boca.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "conocer a alguien: objeto directo, femenino",
+      "verb": "conocer (OD)"
+    },
+    {
+      "id": "pronombres-1-018",
+      "sentence": "A mi compañero de mesa ___ toca trabajar este fin de semana, y no está nada contento.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "tocar (ser el turno de alguien): como gustar, siempre le",
+      "verb": "tocar (como gustar)"
+    },
+    {
+      "id": "pronombres-1-019",
+      "sentence": "¿Es verdad que tu jefe es muy exigente? — Sí, ___ es, pero también es muy justo.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "lo neutro con ser: sustituye a «muy exigente»",
+      "verb": "lo neutro (ser)"
+    },
+    {
+      "id": "pronombres-1-020",
+      "sentence": "Los empleados más jóvenes están descontentos porque la empresa no ___ permite trabajar desde casa más de un día a la semana.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "permitir algo a alguien: objeto indirecto plural",
+      "verb": "permitir (OI)"
+    },
+    {
+      "id": "pronombres-1-021",
+      "sentence": "Los candidatos llegarán a las diez y ___ entrevistará la directora de Recursos Humanos.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "entrevistar a alguien: objeto directo, masculino plural",
+      "verb": "entrevistar (OD)"
+    },
+    {
+      "id": "pronombres-1-022",
+      "sentence": "No entiendo a mi hermano: ___ han ofrecido un ascenso y lo ha rechazado.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "ofrecer algo a alguien: el ascenso es OD, la persona OI",
+      "verb": "ofrecer (OI)"
+    },
+    {
+      "id": "pronombres-1-023",
+      "sentence": "Mis suegros son encantadores; ___ invitamos a cenar casi todos los sábados.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "invitar a alguien: objeto directo, masculino plural",
+      "verb": "invitar (OD)"
+    },
+    {
+      "id": "pronombres-1-024",
+      "sentence": "Ayer llamé a la recepcionista del gimnasio y ___ pedí que me dieran de baja.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "pedir algo a alguien: objeto indirecto, también para mujeres",
+      "verb": "pedir (OI)"
+    },
+    {
+      "id": "pronombres-1-025",
+      "sentence": "¿Te acuerdas de Sonia, la que trabajaba contigo? — Claro, pero hace años que no ___ veo.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "ver a alguien: objeto directo, femenino",
+      "verb": "ver (OD)"
+    },
+    {
+      "id": "pronombres-1-026",
+      "sentence": "Dicen que Lucía está enfadada conmigo, pero yo no creo que ___ esté.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "lo neutro con estar: sustituye a «enfadada»",
+      "verb": "lo neutro (estar)"
+    },
+    {
+      "id": "pronombres-1-027",
+      "sentence": "Mi madre fue a la médica y esta ___ aconsejó que caminara media hora al día.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "aconsejar algo a alguien: objeto indirecto",
+      "verb": "aconsejar (OI)"
+    },
+    {
+      "id": "pronombres-1-028",
+      "sentence": "Álvaro dice una cosa y luego hace otra; de verdad, no ___ entiendo.",
+      "answers": [
+        "lo",
+        "le"
+      ],
+      "explanation": "entender a alguien: objeto directo; le por leísmo aceptado",
+      "verb": "entender (OD)"
+    },
+    {
+      "id": "pronombres-1-029",
+      "sentence": "A mi hija ___ da vergüenza hablar en público, aunque luego lo hace muy bien.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "dar vergüenza funciona como gustar: siempre le",
+      "verb": "dar vergüenza (como gustar)"
+    },
+    {
+      "id": "pronombres-1-030",
+      "sentence": "Mi mejor amiga lo está pasando muy mal con la separación; ayer ___ acompañé a ver al abogado.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "acompañar a alguien: objeto directo, femenino",
+      "verb": "acompañar (OD)"
+    },
+    {
+      "id": "pronombres-1-031",
+      "sentence": "A Pablo ___ ha cambiado mucho el carácter desde que se divorció; se ha vuelto muy desconfiado.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "cambiar el carácter a alguien: la persona es objeto indirecto",
+      "verb": "cambiar algo a alguien (OI)"
+    },
+    {
+      "id": "pronombres-1-032",
+      "sentence": "A los vecinos del tercero ___ molesta que los niños jueguen en el patio a la hora de la siesta.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "molestar algo a alguien: como gustar, les",
+      "verb": "molestar (como gustar)"
+    },
+    {
+      "id": "pronombres-1-033",
+      "sentence": "Los niños se portaron muy mal en el bautizo, pero nadie ___ regañó.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "regañar a alguien: objeto directo, masculino plural",
+      "verb": "regañar (OD)"
+    },
+    {
+      "id": "pronombres-1-034",
+      "sentence": "Mi jefa estaba reunida, así que ___ avisé por mensaje de que me encontraba mal.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "avisar a alguien de algo: la persona es objeto directo",
+      "verb": "avisar a alguien de algo (OD)"
+    },
+    {
+      "id": "pronombres-1-035",
+      "sentence": "Estos zapatos ___ quedan pequeños a mi hijo; tendré que comprar otros.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "quedar pequeño a alguien: como gustar, siempre le",
+      "verb": "quedar (como gustar)"
+    },
+    {
+      "id": "pronombres-1-036",
+      "sentence": "Rocío está convencida de que su novio ___ engaña con otra, pero no tiene pruebas.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "engañar a alguien: objeto directo, femenino",
+      "verb": "engañar (OD)"
+    },
+    {
+      "id": "pronombres-1-037",
+      "sentence": "Mi hermano no quería ir a la entrevista, pero al final ___ convencimos de que fuera.",
+      "answers": [
+        "lo",
+        "le"
+      ],
+      "explanation": "convencer a alguien de algo: objeto directo; le aceptado",
+      "verb": "convencer (OD)"
+    },
+    {
+      "id": "pronombres-1-038",
+      "sentence": "Desde que ascendieron a Sergio, sus antiguos compañeros ya no ___ invitan a tomar algo después del trabajo.",
+      "answers": [
+        "lo",
+        "le"
+      ],
+      "explanation": "invitar a alguien: objeto directo; le por leísmo aceptado",
+      "verb": "invitar (OD)"
+    },
+    {
+      "id": "pronombres-1-039",
+      "sentence": "La directora ha preguntado por ti: quiere que ___ llames antes del mediodía.",
+      "answers": [
+        "la"
+      ],
+      "explanation": "llamar a alguien: objeto directo, femenino",
+      "verb": "llamar (OD)"
+    },
+    {
+      "id": "pronombres-1-040",
+      "sentence": "¿Sabe tu jefe que estás embarazada? — Todavía no ___ he dicho nada; prefiero esperar a que pase el primer trimestre.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "decir algo a alguien: «nada» es OD, la persona OI",
+      "verb": "decir (OI)"
+    },
+    {
+      "id": "pronombres-1-041",
+      "sentence": "Los invitados van a llegar tarde, así que no hace falta que ___ esperemos para empezar a cenar.",
+      "answers": [
+        "los"
+      ],
+      "explanation": "esperar a alguien: objeto directo, masculino plural",
+      "verb": "esperar (OD)"
+    },
+    {
+      "id": "pronombres-1-042",
+      "sentence": "Mi padre se ha jubilado y, aunque no ___ reconozca, echa de menos el trabajo.",
+      "answers": [
+        "lo"
+      ],
+      "explanation": "lo neutro: sustituye a la idea «que echa de menos el trabajo»",
+      "verb": "lo neutro"
+    },
+    {
+      "id": "pronombres-1-043",
+      "sentence": "Mi prima temía que la empresa no ___ renovara el contrato.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "renovar algo a alguien: el contrato es OD, la persona OI",
+      "verb": "renovar (OI)"
+    },
+    {
+      "id": "pronombres-1-044",
+      "sentence": "Lo que más ___ importa a mis abuelos es que toda la familia esté unida.",
+      "answers": [
+        "les"
+      ],
+      "explanation": "importar funciona como gustar: les = a mis abuelos",
+      "verb": "importar (como gustar)"
+    },
+    {
+      "id": "pronombres-1-045",
+      "sentence": "A mi marido ___ da igual dónde vayamos de vacaciones, siempre que haya playa.",
+      "answers": [
+        "le"
+      ],
+      "explanation": "dar igual funciona como gustar: siempre le",
+      "verb": "dar igual (como gustar)"
+    }
+  ],
+  "translations": [
+    {
+      "id": "pronombres-1-t001",
+      "en": "I saw my neighbour Clara at the market, but I didn't greet her.",
+      "answers": [
+        "vi a mi vecina clara en el mercado, pero no la saludé",
+        "en el mercado vi a mi vecina clara, pero no la saludé"
+      ],
+      "words": [
+        "la saludé"
+      ],
+      "hints": [],
+      "focus": "saludar (OD: la)"
+    },
+    {
+      "id": "pronombres-1-t002",
+      "en": "My grandparents live alone, so we visit them every Sunday.",
+      "answers": [
+        "mis abuelos viven solos, así que los visitamos todos los domingos",
+        "mis abuelos viven solos, por eso los visitamos todos los domingos",
+        "mis abuelos viven solos, así que los visitamos cada domingo",
+        "mis abuelos viven solos, por eso los visitamos cada domingo"
+      ],
+      "words": [
+        "los visitamos"
+      ],
+      "hints": [],
+      "focus": "visitar (OD: los) · así que"
+    },
+    {
+      "id": "pronombres-1-t003",
+      "en": "Marcos needed money, so his sister lent him two hundred euros.",
+      "answers": [
+        "marcos necesitaba dinero, así que su hermana le prestó doscientos euros",
+        "marcos necesitaba dinero, por eso su hermana le prestó doscientos euros",
+        "marcos necesitaba dinero, así que su hermana le dejó doscientos euros",
+        "marcos necesitaba dinero, por eso su hermana le dejó doscientos euros"
+      ],
+      "words": [
+        "le prestó",
+        "le dejó"
+      ],
+      "hints": [],
+      "focus": "prestar algo a alguien (OI: le)"
+    },
+    {
+      "id": "pronombres-1-t004",
+      "en": "My grandmother is very old, but she doesn't look it.",
+      "answers": [
+        "mi abuela es muy mayor, pero no lo parece",
+        "mi abuela es muy vieja, pero no lo parece"
+      ],
+      "words": [
+        "no lo parece"
+      ],
+      "hints": [],
+      "focus": "lo neutro con parecer"
+    },
+    {
+      "id": "pronombres-1-t005",
+      "en": "My son's back hurts because he spends all day in front of the computer.",
+      "answers": [
+        "a mi hijo le duele la espalda porque pasa todo el día delante del ordenador",
+        "a mi hijo le duele la espalda porque se pasa todo el día delante del ordenador",
+        "a mi hijo le duele la espalda porque pasa todo el día frente al ordenador",
+        "a mi hijo le duele la espalda porque se pasa todo el día frente al ordenador",
+        "a mi hijo le duele la espalda porque está todo el día delante del ordenador"
+      ],
+      "words": [
+        "le duele"
+      ],
+      "hints": [],
+      "focus": "doler (como gustar: le)"
+    },
+    {
+      "id": "pronombres-1-t006",
+      "en": "The new intern is very shy, and nobody has invited her to the Christmas dinner.",
+      "answers": [
+        "la nueva becaria es muy tímida y nadie la ha invitado a la cena de navidad",
+        "la becaria nueva es muy tímida y nadie la ha invitado a la cena de navidad"
+      ],
+      "words": [
+        "la ha invitado"
+      ],
+      "hints": [
+        {
+          "word": "intern",
+          "es": "el becario"
+        }
+      ],
+      "focus": "invitar (OD: la) · concordancia de género"
+    },
+    {
+      "id": "pronombres-1-t007",
+      "en": "It's Nacho's turn to wash the dishes, but he has disappeared.",
+      "answers": [
+        "a nacho le toca fregar los platos, pero ha desaparecido",
+        "a nacho le toca lavar los platos, pero ha desaparecido",
+        "a nacho le toca fregar, pero ha desaparecido",
+        "le toca a nacho fregar los platos, pero ha desaparecido",
+        "le toca a nacho lavar los platos, pero ha desaparecido"
+      ],
+      "words": [
+        "le toca"
+      ],
+      "hints": [
+        {
+          "word": "turn",
+          "es": "tocar"
+        }
+      ],
+      "focus": "tocar (como gustar: le)"
+    },
+    {
+      "id": "pronombres-1-t008",
+      "en": "My neighbour Pilar has broken her leg, so I help her with the shopping.",
+      "answers": [
+        "mi vecina pilar se ha roto la pierna, así que la ayudo con la compra",
+        "mi vecina pilar se ha roto la pierna, por eso la ayudo con la compra",
+        "mi vecina pilar se ha roto la pierna, así que la ayudo a hacer la compra",
+        "mi vecina pilar se ha roto la pierna, por eso la ayudo a hacer la compra"
+      ],
+      "words": [
+        "la ayudo"
+      ],
+      "hints": [],
+      "focus": "ayudar (OD: la) · romperse la pierna"
+    },
+    {
+      "id": "pronombres-1-t009",
+      "en": "My sister's children are very naughty, but she never punishes them.",
+      "answers": [
+        "los hijos de mi hermana son muy traviesos, pero nunca los castiga",
+        "los hijos de mi hermana son muy traviesos, pero no los castiga nunca",
+        "los hijos de mi hermana son muy traviesos, pero ella nunca los castiga",
+        "los hijos de mi hermana son muy traviesos, pero ella no los castiga nunca"
+      ],
+      "words": [
+        "los castiga"
+      ],
+      "hints": [
+        {
+          "word": "naughty",
+          "es": "travieso"
+        }
+      ],
+      "focus": "castigar (OD: los)"
+    },
+    {
+      "id": "pronombres-1-t010",
+      "en": "Everyone thinks that Elena is the boss, but she isn't.",
+      "answers": [
+        "todos creen que elena es la jefa, pero no lo es",
+        "todo el mundo cree que elena es la jefa, pero no lo es",
+        "todos piensan que elena es la jefa, pero no lo es",
+        "todo el mundo piensa que elena es la jefa, pero no lo es"
+      ],
+      "words": [
+        "no lo es"
+      ],
+      "hints": [],
+      "focus": "lo neutro con ser"
+    },
+    {
+      "id": "pronombres-1-t011",
+      "en": "My parents don't like my sister's new boyfriend at all.",
+      "answers": [
+        "a mis padres no les cae nada bien el nuevo novio de mi hermana",
+        "a mis padres no les cae nada bien el novio nuevo de mi hermana",
+        "a mis padres no les gusta nada el nuevo novio de mi hermana",
+        "a mis padres no les gusta nada el novio nuevo de mi hermana"
+      ],
+      "words": [
+        "les cae",
+        "les gusta"
+      ],
+      "hints": [
+        {
+          "word": "like",
+          "es": "caer bien"
+        }
+      ],
+      "focus": "caer bien (como gustar: les)"
+    },
+    {
+      "id": "pronombres-1-t012",
+      "en": "Andrés was angry because they had fired him over the phone.",
+      "answers": [
+        "andrés estaba enfadado porque lo habían despedido por teléfono",
+        "andrés estaba enfadado porque le habían despedido por teléfono"
+      ],
+      "words": [
+        "lo habían despedido",
+        "le habían despedido"
+      ],
+      "hints": [],
+      "focus": "despedir (OD: lo, también le)"
+    },
+    {
+      "id": "pronombres-1-t013",
+      "en": "This jacket looks very good on my sister, but it's too expensive.",
+      "answers": [
+        "esta chaqueta le queda muy bien a mi hermana, pero es demasiado cara",
+        "a mi hermana le queda muy bien esta chaqueta, pero es demasiado cara",
+        "esta chaqueta le sienta muy bien a mi hermana, pero es demasiado cara",
+        "a mi hermana le sienta muy bien esta chaqueta, pero es demasiado cara"
+      ],
+      "words": [
+        "le queda",
+        "le sienta"
+      ],
+      "hints": [],
+      "focus": "quedar bien (como gustar: le) · concordancia"
+    },
+    {
+      "id": "pronombres-1-t014",
+      "en": "I saw Teresa yesterday, but I didn't recognise her: she has changed a lot.",
+      "answers": [
+        "ayer vi a teresa, pero no la reconocí: ha cambiado mucho",
+        "vi a teresa ayer, pero no la reconocí: ha cambiado mucho"
+      ],
+      "words": [
+        "la reconocí"
+      ],
+      "hints": [],
+      "focus": "reconocer (OD: la)"
+    },
+    {
+      "id": "pronombres-1-t015",
+      "en": "My brother-in-law doesn't need the car because he works from home.",
+      "answers": [
+        "a mi cuñado no le hace falta el coche porque teletrabaja",
+        "a mi cuñado no le hace falta el coche porque trabaja desde casa",
+        "a mi cuñado no le hace falta el coche porque trabaja en casa"
+      ],
+      "words": [
+        "le hace falta"
+      ],
+      "hints": [
+        {
+          "word": "brother-in-law",
+          "es": "el cuñado"
+        },
+        {
+          "word": "need",
+          "es": "hacer falta"
+        }
+      ],
+      "focus": "hacer falta (como gustar: le)"
+    },
+    {
+      "id": "pronombres-1-t016",
+      "en": "The candidates are waiting outside; we will interview them one by one.",
+      "answers": [
+        "los candidatos están esperando fuera; los entrevistaremos uno a uno",
+        "los candidatos están esperando fuera; los entrevistaremos uno por uno",
+        "los candidatos esperan fuera; los entrevistaremos uno a uno",
+        "los candidatos esperan fuera; los entrevistaremos uno por uno"
+      ],
+      "words": [
+        "los entrevistaremos"
+      ],
+      "hints": [],
+      "focus": "entrevistar (OD: los)"
+    },
+    {
+      "id": "pronombres-1-t017",
+      "en": "If you see Carmen, tell her that I miss her.",
+      "answers": [
+        "si ves a carmen, dile que la echo de menos",
+        "si ves a carmen, dile que la extraño"
+      ],
+      "words": [
+        "la echo de menos",
+        "la extraño"
+      ],
+      "hints": [
+        {
+          "word": "you",
+          "es": "tú"
+        }
+      ],
+      "focus": "echar de menos (OD: la) · decir (OI: dile)"
+    },
+    {
+      "id": "pronombres-1-t018",
+      "en": "If my boss calls, tell him that I'm in a meeting.",
+      "answers": [
+        "si llama mi jefe, dile que estoy en una reunión",
+        "si mi jefe llama, dile que estoy en una reunión",
+        "si me llama mi jefe, dile que estoy en una reunión"
+      ],
+      "words": [
+        "dile"
+      ],
+      "hints": [
+        {
+          "word": "tell",
+          "es": "decir (tú)"
+        }
+      ],
+      "focus": "decir algo a alguien (OI: le)"
+    },
+    {
+      "id": "pronombres-1-t019",
+      "en": "Ana's colleagues admire her a lot, even though she is very demanding.",
+      "answers": [
+        "los compañeros de ana la admiran mucho, aunque es muy exigente",
+        "los compañeros de ana la admiran mucho, aunque sea muy exigente"
+      ],
+      "words": [
+        "la admiran"
+      ],
+      "hints": [
+        {
+          "word": "demanding",
+          "es": "exigente"
+        }
+      ],
+      "focus": "admirar (OD: la) · aunque"
+    },
+    {
+      "id": "pronombres-1-t020",
+      "en": "My grandfather doesn't feel like going out because his knee hurts.",
+      "answers": [
+        "a mi abuelo no le apetece salir porque le duele la rodilla",
+        "a mi abuelo no le apetece salir, ya que le duele la rodilla"
+      ],
+      "words": [
+        "le apetece"
+      ],
+      "hints": [
+        {
+          "word": "feel like",
+          "es": "apetecer"
+        }
+      ],
+      "focus": "apetecer y doler (como gustar: le)"
+    },
+    {
+      "id": "pronombres-1-t021",
+      "en": "Marta seems calm, but she isn't: she is very worried about the exam.",
+      "answers": [
+        "marta parece tranquila, pero no lo está: está muy preocupada por el examen"
+      ],
+      "words": [
+        "no lo está"
+      ],
+      "hints": [],
+      "focus": "lo neutro con estar"
+    },
+    {
+      "id": "pronombres-1-t022",
+      "en": "Paula didn't like the interview at all, but they hired her anyway.",
+      "answers": [
+        "a paula no le gustó nada la entrevista, pero la contrataron de todos modos",
+        "a paula no le gustó nada la entrevista, pero la contrataron de todas formas",
+        "a paula no le gustó nada la entrevista, pero la contrataron de todas maneras",
+        "a paula no le gustó nada la entrevista, pero la contrataron igualmente"
+      ],
+      "words": [
+        "la contrataron"
+      ],
+      "hints": [],
+      "focus": "gustar (le) · contratar (OD: la)"
+    },
+    {
+      "id": "pronombres-1-t023",
+      "en": "The plumber said he would come at ten, and we waited for him all morning.",
+      "answers": [
+        "el fontanero dijo que vendría a las diez y lo esperamos toda la mañana",
+        "el fontanero dijo que vendría a las diez y le esperamos toda la mañana",
+        "el fontanero dijo que venía a las diez y lo esperamos toda la mañana",
+        "el fontanero dijo que venía a las diez y le esperamos toda la mañana"
+      ],
+      "words": [
+        "lo esperamos",
+        "le esperamos"
+      ],
+      "hints": [
+        {
+          "word": "plumber",
+          "es": "el fontanero"
+        }
+      ],
+      "focus": "esperar (OD: lo, también le)"
+    },
+    {
+      "id": "pronombres-1-t024",
+      "en": "The workers wrote to the director, but he didn't answer them.",
+      "answers": [
+        "los trabajadores escribieron al director, pero no les contestó",
+        "los trabajadores le escribieron al director, pero no les contestó",
+        "los trabajadores escribieron al director, pero no les respondió",
+        "los trabajadores le escribieron al director, pero no les respondió",
+        "los trabajadores escribieron al director, pero él no les contestó",
+        "los trabajadores escribieron al director, pero él no les respondió"
+      ],
+      "words": [
+        "les contestó",
+        "les respondió"
+      ],
+      "hints": [],
+      "focus": "contestar (OI: les)"
+    },
+    {
+      "id": "pronombres-1-t025",
+      "en": "Our daughter is afraid of the dark, so we leave the light on.",
+      "answers": [
+        "a nuestra hija le da miedo la oscuridad, así que dejamos la luz encendida",
+        "a nuestra hija le da miedo la oscuridad, por eso dejamos la luz encendida",
+        "a nuestra hija le da miedo la oscuridad, así que dejamos la luz puesta",
+        "a nuestra hija le da miedo la oscuridad, por eso dejamos la luz puesta"
+      ],
+      "words": [
+        "le da miedo"
+      ],
+      "hints": [
+        {
+          "word": "is afraid of",
+          "es": "dar miedo"
+        }
+      ],
+      "focus": "dar miedo (como gustar: le)"
+    },
+    {
+      "id": "pronombres-1-t026",
+      "en": "Pedro has become very bitter since they fired him.",
+      "answers": [
+        "pedro se ha vuelto muy amargado desde que lo despidieron",
+        "pedro se ha vuelto muy amargado desde que le despidieron"
+      ],
+      "words": [
+        "lo despidieron",
+        "le despidieron"
+      ],
+      "hints": [
+        {
+          "word": "become",
+          "es": "volverse"
+        },
+        {
+          "word": "bitter",
+          "es": "amargado"
+        }
+      ],
+      "focus": "despedir (OD: lo) · volverse"
+    },
+    {
+      "id": "pronombres-1-t027",
+      "en": "My cousin Lola lied to her parents and told them that she was at the library.",
+      "answers": [
+        "mi prima lola les mintió a sus padres y les dijo que estaba en la biblioteca",
+        "mi prima lola mintió a sus padres y les dijo que estaba en la biblioteca"
+      ],
+      "words": [
+        "les dijo"
+      ],
+      "hints": [],
+      "focus": "mentir y decir (OI: les)"
+    },
+    {
+      "id": "pronombres-1-t028",
+      "en": "The boss wants us to send him the report before Friday.",
+      "answers": [
+        "el jefe quiere que le mandemos el informe antes del viernes",
+        "el jefe quiere que le enviemos el informe antes del viernes"
+      ],
+      "words": [
+        "le mandemos",
+        "le enviemos"
+      ],
+      "hints": [
+        {
+          "word": "report",
+          "es": "el informe"
+        }
+      ],
+      "focus": "mandar algo a alguien (OI: le) · querer que"
+    },
+    {
+      "id": "pronombres-1-t029",
+      "en": "Tell Raúl that I'm sorry, but I can't lend him the car this weekend.",
+      "answers": [
+        "dile a raúl que lo siento, pero no puedo prestarle el coche este fin de semana",
+        "dile a raúl que lo siento, pero no le puedo prestar el coche este fin de semana",
+        "dile a raúl que lo siento, pero no puedo dejarle el coche este fin de semana",
+        "dile a raúl que lo siento, pero no le puedo dejar el coche este fin de semana"
+      ],
+      "words": [
+        "prestarle",
+        "le puedo prestar",
+        "dejarle",
+        "le puedo dejar"
+      ],
+      "hints": [
+        {
+          "word": "Tell",
+          "es": "decir (tú)"
+        }
+      ],
+      "focus": "prestar algo a alguien (OI: le)"
+    },
+    {
+      "id": "pronombres-1-t030",
+      "en": "Jorge doesn't trust anyone since his partner cheated on him.",
+      "answers": [
+        "jorge no confía en nadie desde que su pareja lo engañó",
+        "jorge no confía en nadie desde que su pareja le engañó",
+        "jorge no confía en nadie desde que su pareja le puso los cuernos",
+        "jorge no confía en nadie desde que su pareja le fue infiel"
+      ],
+      "words": [
+        "lo engañó",
+        "le engañó",
+        "le puso los cuernos",
+        "le fue infiel"
+      ],
+      "hints": [
+        {
+          "word": "partner",
+          "es": "la pareja"
+        }
+      ],
+      "focus": "engañar (OD: lo, también le) · confiar en"
+    },
+    {
+      "id": "pronombres-1-t031",
+      "en": "My parents care a lot about what the neighbours say.",
+      "answers": [
+        "a mis padres les importa mucho lo que dicen los vecinos",
+        "a mis padres les importa mucho lo que digan los vecinos"
+      ],
+      "words": [
+        "les importa"
+      ],
+      "hints": [
+        {
+          "word": "care",
+          "es": "importar"
+        }
+      ],
+      "focus": "importar (como gustar: les) · lo que"
+    },
+    {
+      "id": "pronombres-1-t032",
+      "en": "My colleagues didn't know anything because nobody had told them anything.",
+      "answers": [
+        "mis compañeros no sabían nada porque nadie les había dicho nada",
+        "mis compañeros no sabían nada porque nadie les había contado nada"
+      ],
+      "words": [
+        "les había dicho",
+        "les había contado"
+      ],
+      "hints": [],
+      "focus": "decir algo a alguien (OI: les)"
+    },
+    {
+      "id": "pronombres-1-t033",
+      "en": "I would like Sofía to come to the party, but I haven't invited her yet.",
+      "answers": [
+        "me gustaría que sofía viniera a la fiesta, pero todavía no la he invitado",
+        "me gustaría que sofía viniera a la fiesta, pero aún no la he invitado",
+        "me gustaría que sofía viniera a la fiesta, pero no la he invitado todavía",
+        "me gustaría que sofía viniera a la fiesta, pero no la he invitado aún"
+      ],
+      "words": [
+        "la he invitado"
+      ],
+      "forms": [
+        "viniera"
+      ],
+      "hints": [],
+      "focus": "invitar (OD: la) · me gustaría que"
+    },
+    {
+      "id": "pronombres-1-t034",
+      "en": "It worries my mother that my brother never calls her.",
+      "answers": [
+        "a mi madre le preocupa que mi hermano nunca la llame",
+        "a mi madre le preocupa que mi hermano no la llame nunca",
+        "le preocupa a mi madre que mi hermano nunca la llame",
+        "le preocupa a mi madre que mi hermano no la llame nunca"
+      ],
+      "words": [
+        "la llame"
+      ],
+      "hints": [],
+      "focus": "preocupar (le) · llamar (OD: la) · subjuntivo"
+    },
+    {
+      "id": "pronombres-1-t035",
+      "en": "My boss told me to call him before ten.",
+      "answers": [
+        "mi jefe me dijo que lo llamara antes de las diez",
+        "mi jefe me dijo que le llamara antes de las diez",
+        "mi jefe me pidió que lo llamara antes de las diez",
+        "mi jefe me pidió que le llamara antes de las diez"
+      ],
+      "words": [
+        "lo llamara",
+        "le llamara"
+      ],
+      "forms": [
+        "llamara"
+      ],
+      "hints": [],
+      "focus": "llamar (OD: lo, también le) · decir que con subjuntivo"
+    }
+  ],
+  "video": {
+    "src": "video/pronombres-1.mp4",
+    "captions": "video/pronombres-1.vtt",
+    "poster": "video/pronombres-1-poster.png"
+  }
+}
