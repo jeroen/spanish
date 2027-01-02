@@ -93,7 +93,9 @@
   .hint::after { content: attr(data-es); position: absolute; left: 0; bottom: 100%; z-index: 1;
                  background: var(--fg); color: var(--bg); padding: 1px 8px; border-radius: 3px;
                  font-size: .85rem; white-space: nowrap; visibility: hidden; }
-  .hint:hover::after, .hint.open::after, li.hints-on .hint::after { visibility: visible; }
+  /* Only real hover devices use :hover; on touch screens it sticks after a tap. */
+  @media (hover: hover) { .hint:hover::after { visibility: visible; } }
+  .hint.open::after, li.hints-on .hint::after { visibility: visible; }
 
   video.lesson { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; margin: 16px 0;
                  background: var(--card); border: 1px solid var(--line); border-radius: 6px; }

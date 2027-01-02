@@ -356,7 +356,7 @@ async function renderCategory(id, mode) {
 
   // Touch screens have no hover: tapping a hint word toggles its gloss.
   list.addEventListener("click", e => {
-    if (e.target.classList.contains("hint")) e.target.classList.toggle("open");
+    if (e.target.classList.contains("hint")) { closeHints(e.target); e.target.classList.toggle("open"); }
   });
 
   const only = document.getElementById("onlyMistakes");
@@ -400,6 +400,12 @@ async function renderCategory(id, mode) {
 
   updateStats();
 }
+
+// Any other tap, focus change or keypress closes open hint glosses so they don't linger.
+const closeHints = except => document.querySelectorAll(".hint.open").forEach(h => h !== except && h.classList.remove("open"));
+document.addEventListener("pointerdown", e => { if (!e.target.classList?.contains("hint")) closeHints(); });
+document.addEventListener("focusin", () => closeHints());
+document.addEventListener("keydown", () => closeHints());
 
 window.addEventListener("hashchange", route);
 route();
